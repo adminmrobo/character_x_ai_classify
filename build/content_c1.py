@@ -1,7 +1,7 @@
 FOOT = ("자료: 참고 그림 567장(제공 폴더, 원본 비공개 — 페이지에는 모자이크 카드만), 연구실 그림 1,447장(자료 A). 특징: ResNet-50(He 외 2016, ImageNet 가중치·timm), 픽셀 주성분(Pearson 1901). "
         "무리 짓기: k-평균(MacQueen 1967). 이상 탐지 채점: AUROC. 모든 숫자는 실제로 계산한 값입니다. 참고 그림의 약 99%는 생성 AI 그림입니다(제공자 확인).")
 EP = dict(
- dir="01_unsupervised", slug="c1", no=1, track_name="분류편", judge="가르기 · 이름표 없이", tagclass="split",
+ dir="01_unsupervised", slug="c1", repo="character_x_ai_classify", no=1, track_name="분류편", judge="가르기 · 이름표 없이", tagclass="split",
  title="모아서 정리하기 — 이름표 없이 그림을 가르는 눈", sub="참고 그림 567장을 숫자로 바꾸고, 같은 그림을 지우고, 비슷한 것끼리 묶고, 튀는 그림을 찾는다",
  scripts=["assets/js/space3d.js", "assets/js/refs_data.js"], scenes_js="c1_scenes.js", engine_name="보는 눈 엔진",
  three=["이름표 없는 그림 567장을 숫자로 바꿔 공간에 놓고, 같은 그림 지우기 · 무리 짓기 · 튀는 그림 찾기를 직접 돌려 봅니다.",

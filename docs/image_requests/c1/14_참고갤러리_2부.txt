@@ -1,0 +1,42 @@
+# 대화 14 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: jupanbot_ref_genspark_v0.png, R016.jpg, sia_anime_base.png, sia_sheet.png, R156.jpg, moa_anime_base.png, moa_sheet.png, R200.jpg
+
+==================== g2_06.webp (참고 갤러리 · 2부)
+그림 설명: 참고 R016의 구도·포즈·화풍 — 긴 주황 머리의 흰 고양이 마스코트가 눈을 감고 두 손 모아 돈을 비는 장면
+
+Illustration, square 1:1.
+Use the attached reference image 'R016.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 셀 채색 만화풍, 굵은 검은 외곽선, 단순하고 선명한 원색, 머리카락에 결선 묘사, 반짝이 효과
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 정사각 화면 중앙에 1인물 단독 배치, 머리카락이 오른쪽 위로 크게 휘날림, 주위에 지폐가 흩날림, 하단 중앙에 자막 / 눈높이, 전신(2~3등신 치비 비율) / 정면으로 서서 가슴 앞에 두 손을 깍지 끼고 기도하는 자세, 고개를 살짝 숙임 / 눈을 감은 간절하고 경건한 표정, 코믹한 느낌 / 노랑·하늘·연보라 파스텔이 섞인 흐린 배경, 앞뒤로 지폐가 날아다님 / 정면에서 오는 부드럽고 밝은 빛, 파스텔 무지개 배경과 반짝임으로 몽환적·축복받는 분위기 / 소품: 흩날리는 5만 원권 지폐(고양이 얼굴 그림), 반짝이 효과 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Keep the reference's own art style as described above (this gallery collects many different styles).
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g2_07.webp (참고 갤러리 · 2부)
+그림 설명: 참고 R156의 구도·포즈·화풍 — 아래에서 올려다본 각도의 은발 엘프 여성 상반신 그림. 목이 과하게 길게 그려진 '각도 실패' 밈 스크린숏
+
+Illustration, square 1:1.
+Use the attached reference image 'R156.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 디지털 셀풍. 얇은 선과 평면 채색, 음영은 최소한. 아마추어 스케치 느낌
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인. 인물이 화면 오른쪽 아래에 치우쳐 있고 왼쪽 위는 넓게 비어 있음. 가로가 약간 긴 화면 / 아래에서 올려다봄, 상반신(목·얼굴 중심) / 고개를 들고 턱을 치켜든 채 시선만 아래로 내림. 목이 비정상적으로 길게 늘어나 있음 / 무심하고 덤덤함, 살짝 내려다보는 느낌 / 단색 하늘색 배경. 바깥은 레딧 게시글 화면(제목, 버튼, 숫자) / 평면적인 균일광, 강한 그림자 없음, 담담한 분위기 / 소품: 붉은 물방울 귀걸이, 금색 테두리 흰 옷깃, 양갈래 긴 머리 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above (this gallery collects many different styles).
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g2_08.webp (참고 갤러리 · 2부)
+그림 설명: 참고 R200의 구도·포즈·화풍 — 다다미방 유리문 옆에 서서 눈을 감고 창밖 쪽을 향한 후드티 차림의 여성
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R200.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 반실사풍 애니 일러스트, 부드러운 칠, 옅은 선, 차분한 녹색·민트 계열 색감
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인, 매우 긴 세로 화면, 인물은 왼쪽, 오른쪽은 유리문과 바깥 풍경 / 눈높이에서 약간 위, 측면에 가까운 전신 / 똑바로 선 채 두 손을 후드티 앞주머니에 넣고 고개를 살짝 든 자세 / 눈을 감은 평온하고 편안한 표정 / 나무 기둥과 장지문이 있는 다다미방, 미닫이 유리문 너머 목재 툇마루와 초록 숲 / 오른쪽 창에서 들어오는 부드러운 자연광, 바닥에 햇빛 띠, 조용하고 상쾌한 아침 분위기 / 소품: 오버사이즈 민트색 후드티, 짧은 운동용 반바지, 민트색 운동화, 얇은 커튼 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above (this gallery collects many different styles).
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

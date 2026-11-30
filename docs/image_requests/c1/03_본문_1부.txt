@@ -1,0 +1,67 @@
+# 대화 03 · 본문 · 6장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, fruitfly_sprites_6.png, moa_anime_base.png, moa_sheet.png, jupanbot_ref_genspark_v0.png, doctor_sheet.png, haru_anime_base.png, haru_sheet.png
+
+==================== s1_1.webp (본문 · 1부)
+그림 설명: 그림을 확대하면 작은 색 네모가 보인다
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: the classifying track — field-guide cards, sorting trays, an inspection desk, calm cool colors; white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: Sia holds a giant magnifying glass over a large drawing of a flower on an easel; inside the lens the drawing becomes clearly visible square color tiles; the Fruit Fly sits on the rim of the lens
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m1_1b.webp (직접 만들기 B · 1부)
+그림 설명: 확대하지 않으면 네모가 보이지 않는다
+(바로 위 s1_1.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 네모가 사라졌나 · 같은 꽃 그림인가 · 시아 외형 그대로인가)
+
+Same image. Change only: Sia removes the magnifying glass, so the drawing looks smooth with no visible square tiles. Keep the same characters, framing, outfits and art style.
+
+==================== s1_2.webp (본문 · 1부)
+그림 설명: 두 픽셀 옮겼을 뿐인데 모든 점이 어긋난다
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: the classifying track — field-guide cards, sorting trays, an inspection desk, calm cool colors; white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: two identical transparent drawings of a cat face laid on top of each other on a light box, the top one shifted slightly to the right; AbaBot looks confused because every tiny square is now mismatched; Moa slides the sheet with one finger
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s1_3.webp (본문 · 1부)
+그림 설명: 미리 배운 눈은 모양과 종류를 본다
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: the classifying track — field-guide cards, sorting trays, an inspection desk, calm cool colors; white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the Professor puts on Haru a pair of large brass goggles with many small lenses; through the goggles, cards of drawings appear tagged with simple glowing shape icons (circle, ear shape, wheel) instead of colors
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s1_4.webp (본문 · 1부)
+그림 설명: 두 지도 — 밝기로 모인 지도와 종류로 모인 지도
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: the classifying track — field-guide cards, sorting trays, an inspection desk, calm cool colors; white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: two big floor maps side by side: on the left the picture cards are lined up from dark to bright like a gradient; on the right the cards form groups of similar kinds (people, animals, robots); Sia stands on the left map, Moa on the right, comparing
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m1_2b.webp (직접 만들기 B · 1부)
+그림 설명: 두 지도를 바꾸어 놓기
+(바로 위 s1_4.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 두 지도의 배치가 바뀌었나 · 카드 수가 같은가 · 시아·모아 자리는 그대로인가)
+
+Same image. Change only: swap the two floor maps: the gradient map is now on the right and the grouped map on the left. Keep the same characters, framing, outfits and art style.
