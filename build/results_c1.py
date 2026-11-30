@@ -33,6 +33,11 @@ CAP = {
  "g7_31": "박사 선화 상반신과 아래쪽 남색 곡선 띠",
  "g7_32": "멜빵 차림 시아의 연필 스케치와 붉은 도장",
  "g7_33": "박사의 흑백 옆얼굴 선화와 아래쪽 검은 띠",
+ "g3_12": "회색 카디건 차림 하루의 위아래 두 컷 — 손을 내젓다가 활짝 웃는다(그림 안에 영어 밈 문구가 들어감)",
+ "g3_14": "회색 재킷과 짧은 치마 차림으로 허리에 손을 얹은 모아의 전신",
+ "g5_22": "흰 백합 사이에서 이마를 맞대고 손을 잡은 시아와 하루",
+ "g5_23": "붓글씨 같은 무늬 사이에 그린 시아의 흑백 먹선 초상",
+ "g7_34": "붓글씨 같은 무늬와 붉은 도장 옆에 그린 시아의 먹선 초상",
 }
 RESULT = {
  "m1_1b": "돋보기가 사라지자 꽃 그림이 매끈한 그림으로 보인다. 같은 꽃, 같은 시아 그대로 — 원하는 차이가 잘 나왔다.",
@@ -50,7 +55,7 @@ RESULT = {
  "m7_1b": "달라지지 않았다. A에서도 이름표가 모두 흰색 빈 이름표였기 때문에 '같은 색으로 바꾸기'가 보이지 않는다. 흔들림 표시만 더해졌다.",
  "m7_2b": "초파리가 카드 더미 전체를 시아의 책상으로 가져왔다. 시아의 표정은 크게 바뀌지 않았다.",
 }
-HOLD = {
+REVIEW = {  # 2026-12-01 회원님 결정: 일단 그대로 싣고 사후 검토 (원래 보류 까닭)
  "g3_12": "그림 안에 영어 글자가 들어갔고, 유명 게임 밈 문구를 그대로 옮겼다",
  "g3_14": "짧은 치마·스타킹·허리에 손 — 몸을 강조하는 자세",
  "g5_22": "두 인물이 이마를 맞대고 손을 잡은 연애 분위기 — 연구실 인물에 쓰지 않는 장면",
@@ -72,3 +77,5 @@ REDO = {
  "r6_11": "Moa must wear her lab outfit: camel cardigan, white blouse, white frilled apron and a LONG navy skirt reaching the ankles; no short skirt, no white socks.",
  "r7_13": "Moa must wear her lab outfit: camel cardigan, white blouse, white frilled apron and a LONG navy skirt reaching the ankles; no short skirt, no white socks.",
 }
+
+HOLD = {}   # 싣지 않을 그림 없음 — REVIEW 목록은 사후 검토 대상
