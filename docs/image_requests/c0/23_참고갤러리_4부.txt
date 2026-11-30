@@ -1,0 +1,42 @@
+# 대화 23 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png, R163.jpg, doctor_sheet.png, R086.jpg, sia_anime_base.png, sia_sheet.png, R557.jpg
+
+==================== g4_33.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R163의 구도·포즈·화풍 — 같은 단발 분홍 머리 여성을 80·90·2000·2010년대 애니 화풍으로 나눠 그린 4컷 비교 그림
+
+Illustration, vertical 2:3.
+Use the attached reference image 'R163.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 셀 애니 화풍의 연대별 변화. 80년대는 굵은 선, 진한 그림자, 해칭. 90년대는 광택 하이라이트와 큰 눈. 2000년대는 깔끔한 선과 단순한 음영. 2010년대는 가는 선과 부드러운 파스텔 색
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 2×2 격자 4컷, 컷마다 연대 제목, 맨 위 큰 제목 띠, 세로로 긴 화면, 컷마다 인물 한 명을 중앙에 배치 / 눈높이, 가슴 위 상반신, 얼굴 위주 / 몸을 살짝 비스듬히 돌리고 고개를 약간 기울여 정면을 바라봄, 4컷 모두 같은 자세 / 눈썹을 살짝 내린 수줍고 곤란한 미소, 입을 조금 벌림 / 흰 단색 배경, 검은 컷 테두리 / 앞쪽 위에서 오는 평평한 빛, 예전 화풍일수록 명암 대비가 강함 / 소품: 노란 리본 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g4_34.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R086의 구도·포즈·화풍 — 프로그래밍 언어 기호가 단계별로 복잡해질수록 한 남성의 반응이 점점 과장되는 5단 리액션 밈
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R086.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 실사 사진 밈 콜라주. 마지막 두 컷에 빛나는 눈 효과와 색 반전 필터를 써서 과장함. 왼쪽 기호는 흰색 단순 선화
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로로 긴 5단 패널. 왼쪽 컷에 텍스트 기호(C, C++, C#, 입체 격자 #, 테서랙트), 오른쪽 컷에 같은 인물의 반응 사진. 아래로 갈수록 반응이 커짐 / 눈높이, 상반신에서 얼굴 클로즈업으로 점점 가까워짐 / 관중석 가죽 의자에 앉아 있음. 처음엔 몸을 뒤로 젖히고 무심하게 보다가, 점점 몸을 앞으로 내밀고 고개를 젖히며 압도당하는 몸짓 / 시큰둥함 → 놀람 → 입을 크게 벌린 경탄 → 눈에서 빛이 나는 황홀 → 초월한 듯한 절규 / 오른쪽은 흐릿한 관중석과 경기장 조명, 왼쪽은 단색 회색 바탕에 흰 선 구분 / 앞쪽에서 오는 경기장 조명. 4번째 컷은 붉은 눈빛 글로우, 5번째 컷은 청록색 반전 광으로 비현실적 분위기 / 소품: 가죽 관람석 의자, 정장 재킷과 셔츠, 빛나는 눈 효과, 단계별 기호 그림(C, ++, #, 입체 격자, 테서랙트) (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g4_35.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R557의 구도·포즈·화풍 — SNS 화면 속 녹색 눈빛의 인물이 앉아 있는 그림 밈
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R557.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): SNS 화면 캡처
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 휴대폰 화면 캡처 / — / 소품: 휴대폰 화면 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

@@ -1,0 +1,16 @@
+# 대화 29 · 참고 갤러리 · 1장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, R077.jpg
+
+==================== g5_49.webp (참고 갤러리 · 5부)
+그림 설명: 참고 R077의 구도·포즈·화풍 — 야경 창가의 작업 책상 위에 앉아 정면을 응시하는 흰 원피스 차림의 긴 흑발 여성
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R077.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 반실사 AI 사진풍, 매끈한 피부 표현, 높은 광택, 선 없음, 화이트와 블랙 대비
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인 중앙 배치, 세로형 화면, 인물이 화면 대부분을 차지하고 좌측에 모니터, 우측에 창과 스탠드 / 약간 위에서 내려다보는 시점, 머리부터 무릎까지 / 책상 위에 걸터앉아 다리를 앞으로 모으고, 오른손을 옆 책상 면에 짚어 몸을 기울임 / 무표정에 가까운 차분한 정면 응시, 살짝 도도한 느낌 / 목재 벽과 대형 스피커가 있는 작업실, 큰 창밖으로 고층 빌딩 야경 / 정면에서 부드러운 확산광, 우측 스탠드의 따뜻한 빛과 창밖 야경의 차가운 푸른빛이 대비되는 밤 실내 분위기 / 소품: 흰 헤어밴드, 후프 귀걸이, 흰 홀터넥 원피스, 레이스 허벅지 밴드, 모니터, 키보드 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

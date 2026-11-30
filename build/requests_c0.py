@@ -93,14 +93,14 @@ def prefer(r, m):
     fam = any("유명 작품" in f for f in (r.get("flags") or []))
     txt = " ".join(str(r.get(k, "")) for k in ("summary", "pose", "expression", "background", "composition"))
     return 2 * sum(k in txt for k in KEY) + ("구도" in (r.get("use") or [])) - 5 * fam
-picks = P.pick_refs(41, prefer, no_famous=True)
-if len(picks) < 41:   # 새 후보가 모자라면 생성 1에서 쓰고 눈으로 확인한 참고 그림을 다시 쓴다(다른 트랙)
-    picks = P.pick_refs(41, prefer, reuse_from=("g1",))
+picks = P.pick_refs(58, prefer)   # 갤러리는 모두 참고 그림으로(2026-12-01), 모자라면 다른 트랙 그림 → 다시 그리기
+if len(picks) < 58:
+    picks = P.pick_refs(58, prefer, reuse_from=("g1",))
 P.add_gallery(picks, [1, 2, 3, 4, 5, 6], "Keep the reference's own art style as described above.")
 lab = list(csv.DictReader(open("/home/claude/character_x_ai/data/ahnboat_dataset/labels.csv", encoding="utf-8-sig")))
 src = [r["file"] for r in lab if r["kind"] in ("sheet", "scene") and r["character"] in ("haru", "sia", "doctor")]
 NREM = 58 - len(picks)
-rem = src[5::max(1, len(src) // NREM)][:NREM]
+rem = src[5::max(1, len(src) // max(1, NREM))][:NREM]
 P.add_remakes(rem, [1, 2, 3, 4, 5, 6], ["calm", "rough", "watercolor", "flat", "manga_bw", "retro80"], "교본 삽화 화풍으로")
 
 if __name__ == "__main__":

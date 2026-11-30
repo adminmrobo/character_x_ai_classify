@@ -1,0 +1,43 @@
+# 대화 26 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, R346.jpg, doctor_sheet.png, jupanbot_ref_genspark_v0.png, R456.jpg, moa_anime_base.png, moa_sheet.png, R181.jpg
+
+==================== g5_40.webp (참고 갤러리 · 5부)
+그림 설명: 참고 R346의 구도·포즈·화풍 — 바닷가 산책로 벤치에 앉아 고개를 기울이고 미소 짓는 여성 한 명
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R346.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 고품질 애니메이션 셀풍, 깔끔한 선, 머리카락 광택 하이라이트, 선명한 하늘색과 검정 대비, 반짝이는 물결 표현
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로로 긴 화면, 인물 한 명이 중앙에서 약간 오른쪽, 화면 전체가 기울어진 대각 구도 / 약간 위에서 내려다봄, 전신 / 벤치에 앉아 무릎을 모으고 두 손을 무릎 사이에 가지런히 얹음, 고개를 옆으로 갸웃 / 수줍고 부드러운 미소, 볼 홍조, 정면 응시 / 푸른 바다와 수평선의 도시, 금속 난간, 보도블록, 뭉게구름 낀 하늘 / 맑은 낮 햇빛, 뒤쪽 위에서 들어오는 역광 기미, 수면 반사광, 밝고 상쾌한 분위기 / 소품: 오버사이즈 검은 후드티, 흰 플리츠 스커트, 체크무늬 머리 리본, 검은 토트백, 검은 워커 부츠, 흰 양말 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g5_41.webp (참고 갤러리 · 5부)
+그림 설명: 참고 R456의 구도·포즈·화풍 — 남성이 울타리를 칠하고 옆에서 로봇이 지켜보는 세 컷 만화
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R456.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 깔끔한 웹툰 셀
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 눈높이, 전신 가로 컷 / 쪼그려 앉아 붓질, 로봇은 서서 가리킴 / 소품: 붓, 페인트 통, 울타리 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g5_42.webp (참고 갤러리 · 5부)
+그림 설명: 참고 R181의 구도·포즈·화풍 — 햇살 비치는 돌길에서 위를 올려다보며 미소 짓는 긴 머리 여성
+
+Illustration, vertical 2:3.
+Use the attached reference image 'R181.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 셀 기반 애니풍에 부드러운 그라데이션 칠, 머리카락과 피부에 광택 하이라이트, 따뜻한 베이지와 청록 대비
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인 중앙 배치, 세로로 긴 화면, 인물이 대각선으로 화면을 채움 / 위에서 내려다봄, 머리부터 정강이까지 보이는 전신에 가까운 거리 / 한 손으로 옆머리를 만지고 다른 손은 가슴께에서 카디건 자락을 쥠, 고개를 들어 카메라를 올려다봄 / 수줍고 부드러운 미소, 볼에 홍조 / 돌 포장 보도, 낮은 연석과 나무 울타리, 가장자리의 초록 풀 / 오른쪽 위에서 들어오는 햇살, 나뭇잎 그림자가 얼룩지는 밝고 따스한 분위기 / 소품: 카디건, 리본 타이, 주름치마, 로퍼, 머리 리본 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

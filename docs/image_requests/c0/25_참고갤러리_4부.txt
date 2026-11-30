@@ -1,0 +1,16 @@
+# 대화 25 · 참고 갤러리 · 1장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: moa_anime_base.png, moa_sheet.png, R296.jpg
+
+==================== g4_39.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R296의 구도·포즈·화풍 — 얼음 동굴 속 난간에 앉은 정장 차림 여성을 아래에서 올려다본 그림
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R296.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니메이션 셀 채색에 광택 표현을 더함, 깔끔한 선, 하늘색·흰색 위주의 차가운 색감
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인, 세로로 긴 화면, 인물이 화면을 꽉 채우고 다리가 앞쪽으로 크게 나온 대각선 배치 / 아래에서 올려다봄(강한 로우앵글), 상반신부터 다리까지 / 금속 난간에 걸터앉아 무릎을 세우고 몸을 살짝 뒤로 기댐, 팔은 뒤로 짚음 / 무표정에 가까운 차분한 얼굴, 볼이 살짝 붉고 입을 조금 삐죽임 / 격자 천창이 있는 실내 공간에 얼음 기둥과 물방울이 흩어진 얼음 동굴 느낌 / 위쪽 천창에서 들어오는 밝은 역광, 차갑고 맑은 분위기, 스타킹과 구두에 강한 하이라이트 / 소품: 사원증과 파란 목걸이 줄, 회색 재킷, 하늘색 셔츠, 검은 펜슬 스커트, 갈색 스타킹, 발목 끈 검은 구두 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

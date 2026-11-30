@@ -1,44 +1,43 @@
 # 대화 11 · 참고 갤러리 · 3장
 Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
-첨부: doctor_sheet.png, sia_anime_base.png, sia_sheet.png, R403.jpg, jupanbot_ref_genspark_v0.png, R456.jpg, moa_anime_base.png, moa_sheet.png, R475.jpg
+첨부: moa_anime_base.png, moa_sheet.png, R260.jpg, doctor_sheet.png, R431.jpg, R277.jpg
 
 ==================== g1_01.webp (참고 갤러리 · 1부)
-그림 설명: 참고 R403의 구도·포즈·화풍 — 후드티 차림 남성 개발자의 역할이 연도별로 바뀌다 결국 주황 별 모양 마스코트들에게 일을 빼앗기는 5컷 풍자 만화
+그림 설명: 참고 R260의 구도·포즈·화풍 — 밝은 사무실 의자에 다리를 꼬고 앉은 정장 차림 여성
 
-Illustration, square 1:1.
-Use the attached reference image 'R403.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 치비 비율의 귀여운 셀 일러스트, 깔끔한 검은 외곽선, 단순한 평면 채색. 아이보리 바탕에 검정·베이지·주황의 차분한 색 조합
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R260.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 반실사 애니풍, 부드러운 그라데이션 채색, 얇은 선, 파스텔 톤의 밝은 색감
 Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 정사각형 화면, 위 3컷·아래 2컷(오른쪽 컷이 넓음)의 5컷. 컷마다 위쪽에 제목 띠. 인물은 대체로 왼쪽, 마스코트 무리는 오른쪽·아래로 늘어나며 점선 화살표로 이어짐 / 약간 위에서 내려다보는 3/4 시점, 전신 또는 무릎 위 중거리 / 턱 괴고 타자 → 빈백에 기대 노트북 → 의자에 앉아 손가락으로 지시 → 대장 마스코트와 서로 가리킴 → 벽 구석에 무릎 감싸고 쪼그려 앉음. 마스코트들은 작은 책상에서 노트북 작업 / 진지한 고민 → 느긋한 미소 → 자신감 → 만족 → 시무룩한 낙담. 마스코트는 내내 해맑은 미소 / 아이보리 단색 실내 벽과 바닥, 최소한의 가구만 있음. 마지막 컷은 방 구석 벽 / 부드럽고 고른 실내광, 그림자 약함. 첫 컷만 스탠드 조명이 은은하게 비춤. 반짝이 효과로 가벼운 분위기 / 소품: 데스크톱 모니터, 키보드, 커피 머그, 책상 스탠드, 화분, 빈백 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
-Characters:
-  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
-  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
-Keep the reference's own art style as described above.
-Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
-
-==================== g1_02.webp (참고 갤러리 · 1부)
-그림 설명: 참고 R456의 구도·포즈·화풍 — 남성이 울타리를 칠하고 옆에서 로봇이 지켜보는 세 컷 만화
-
-Illustration, vertical 3:4.
-Use the attached reference image 'R456.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 깔끔한 웹툰 셀
-Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 눈높이, 전신 가로 컷 / 쪼그려 앉아 붓질, 로봇은 서서 가리킴 / 소품: 붓, 페인트 통, 울타리 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
-Characters:
-  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
-  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
-Keep the reference's own art style as described above.
-Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
-
-==================== g1_03.webp (참고 갤러리 · 1부)
-그림 설명: 참고 R475의 구도·포즈·화풍 — 금발 땋은 머리 여성이 코트 차림으로 벤치에 앉은 실사풍
-
-Illustration, vertical 2:3.
-Use the attached reference image 'R475.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 반실사 3D 렌더
-Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 눈높이, 전신 / 벤치에 앉아 손을 무릎에 / 소품: 트렌치코트, 벤치 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Scene: 1인 중앙 배치, 세로로 긴 화면, 인물이 화면 대부분을 차지 / 아래에서 올려다봄, 전신 / 회전 의자에 다리를 꼬고 앉아 두 손을 무릎 위에 모음, 상체를 살짝 기울임 / 잔잔한 미소, 정면을 차분히 응시 / 창가 쪽 사무실 책상 주변, 벽 게시판과 서랍장 / 오른쪽 창에서 들어오는 부드러운 자연광, 화사하고 따뜻한 분위기 / 소품: 사무용 회전 의자, 사원증, 모니터, 책상, 화분, 게시판 사진 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
 Characters:
   - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
 Keep the reference's own art style as described above.
-Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g1_02.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R431의 구도·포즈·화풍 — 세계사 수업 끝에 질문을 받던 여교사가 남학생의 '영국이 어느 나라를 침략했나요?' 질문에 경악하는 4컷 만화
+
+Illustration, square 1:1.
+Use the attached reference image 'R431.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 흑백 웹툰 개그 만화. 굵고 단순한 선, 큰 원형 눈의 데포르메, 검은 머리 베타 칠, 집중선과 흔들림 선으로 충격을 연출한다
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 2x2 네 컷, 정사각형에 가까운 컷. 1·2컷은 교사 단독, 3컷은 성인 단독, 4컷은 교사 얼굴 클로즈업 / 눈높이. 1컷 상반신, 2컷 가슴 위, 3컷 앉은 상반신, 4컷 얼굴 클로즈업 / 교사가 한 손을 펴 내밀며 수업을 마무리하고, 성인은 책상에 앉아 한 손을 번쩍 든다 / 교사는 눈을 감고 온화하게 웃다가 마지막 컷에서 눈이 커다란 검은 원이 되며 충격을 받는다. 성인은 둥근 큰 눈으로 무표정하게 질문한다 / 교실. 1컷에 칠판 일부, 나머지는 거의 흰 배경 / 명암 없이 평면적이다. 4컷은 방사형 집중선으로 충격 효과를 준다 / 소품: 교탁 위 펼친 책, 칠판, 성인 책상과 의자, 공책 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g1_03.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R277의 구도·포즈·화풍 — 창가 사무 공간에서 쪼그려 앉아 수줍게 고개를 갸웃하는 금발 여성 한 명
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R277.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 셀 채색 기반 애니 화풍, 고운 선과 강한 하이라이트, 광택 있는 질감, 밝고 선명한 색
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로로 긴 화면에 인물 한 명을 중앙에 크게 배치, 왼쪽에 책상 일부, 뒤로 창밖 고층 빌딩 / 약간 아래에서 비스듬히 기울여 올려다봄, 전신 / 쪼그려 앉아 무릎을 모으고 한 손을 주먹 쥐어 가슴 앞에 둠, 고개를 옆으로 기울임 / 볼이 붉고 입을 다문 수줍고 살짝 토라진 표정, 정면 응시 / 통유리창 너머 고층 빌딩이 보이는 밝은 실내, 반사되는 대리석 바닥 / 뒤쪽 창에서 들어오는 밝은 자연광의 역광, 머리카락 가장자리와 바닥 반사가 빛남, 화사한 분위기 / 소품: 나무 상판 금속 책상, 화분 식물, 에나멜 하이힐, 작은 목걸이·귀걸이 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
