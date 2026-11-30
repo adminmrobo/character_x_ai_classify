@@ -1,0 +1,68 @@
+# 대화 07 · 본문 · 6장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: fruitfly_sprites_6.png, haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png, jupanbot_ref_genspark_v0.png, moa_anime_base.png, moa_sheet.png, doctor_sheet.png, teacher_sheet.png
+
+==================== s4_1.webp (본문 · 4부)
+그림 설명: 규칙 상자 밖은 '모름'
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a drawing textbook — notebooks, a blackboard with blank formula boxes (no writing), rulers and calm cool colors; white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the Fruit Fly holds a black-and-white manga-style card that floats outside three colored boxes; Haru tilts her head
+Characters:
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m4_1b.webp (직접 만들기 B · 4부)
+그림 설명: 컬러 카드라면
+(바로 위 s4_1.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 카드가 컬러가 됐나 · 상자 안에 들어갔나)
+
+Same image. Change only: the card the Fruit Fly holds is now a full-color picture and it fits inside the pink box. Keep the same characters, framing, outfits and art style.
+
+==================== s4_2.webp (본문 · 4부)
+그림 설명: 상자를 넓히면 겹친다
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a drawing textbook — notebooks, a blackboard with blank formula boxes (no writing), rulers and calm cool colors; white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: AbaBot stretches the pink box wider with both arms until it overlaps the golden and dark boxes; Sia warns him with a raised hand
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m4_2b.webp (직접 만들기 B · 4부)
+그림 설명: 상자를 좁히면
+(바로 위 s4_2.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 겹침이 사라지고 밖으로 떨어진 카드가 늘었나)
+
+Same image. Change only: AbaBot squeezes the pink box smaller so it no longer overlaps any other box, and many cards fall outside it. Keep the same characters, framing, outfits and art style.
+
+==================== s4_3.webp (본문 · 4부)
+그림 설명: 예외 규칙에 또 예외
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a drawing textbook — notebooks, a blackboard with blank formula boxes (no writing), rulers and calm cool colors; white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: Moa adds a small extra box onto the side of a big box, and another tiny box onto that, like a growing chain; the Fruit Fly brings yet another strange card
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s4_4.webp (본문 · 4부)
+그림 설명: 규칙은 출발점
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a drawing textbook — notebooks, a blackboard with blank formula boxes (no writing), rulers and calm cool colors; white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the Professor, Haru and the Drawing Teacher stand at a door that opens to a room full of picture piles; the rule boxes stay on a shelf behind them
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+  - the Drawing Teacher (adult woman in her late thirties, short dark navy bob haircut, one yellow pencil tucked behind her right ear, gray work shirt with rolled-up sleeves, dark trousers, holding a croquis sketchbook, calm warm eyes; she has NO white hair, NO round glasses and a normal slim adult build)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

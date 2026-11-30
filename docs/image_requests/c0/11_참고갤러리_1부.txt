@@ -1,0 +1,44 @@
+# 대화 11 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: doctor_sheet.png, sia_anime_base.png, sia_sheet.png, R403.jpg, jupanbot_ref_genspark_v0.png, R456.jpg, moa_anime_base.png, moa_sheet.png, R475.jpg
+
+==================== g1_01.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R403의 구도·포즈·화풍 — 후드티 차림 남성 개발자의 역할이 연도별로 바뀌다 결국 주황 별 모양 마스코트들에게 일을 빼앗기는 5컷 풍자 만화
+
+Illustration, square 1:1.
+Use the attached reference image 'R403.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 치비 비율의 귀여운 셀 일러스트, 깔끔한 검은 외곽선, 단순한 평면 채색. 아이보리 바탕에 검정·베이지·주황의 차분한 색 조합
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 정사각형 화면, 위 3컷·아래 2컷(오른쪽 컷이 넓음)의 5컷. 컷마다 위쪽에 제목 띠. 인물은 대체로 왼쪽, 마스코트 무리는 오른쪽·아래로 늘어나며 점선 화살표로 이어짐 / 약간 위에서 내려다보는 3/4 시점, 전신 또는 무릎 위 중거리 / 턱 괴고 타자 → 빈백에 기대 노트북 → 의자에 앉아 손가락으로 지시 → 대장 마스코트와 서로 가리킴 → 벽 구석에 무릎 감싸고 쪼그려 앉음. 마스코트들은 작은 책상에서 노트북 작업 / 진지한 고민 → 느긋한 미소 → 자신감 → 만족 → 시무룩한 낙담. 마스코트는 내내 해맑은 미소 / 아이보리 단색 실내 벽과 바닥, 최소한의 가구만 있음. 마지막 컷은 방 구석 벽 / 부드럽고 고른 실내광, 그림자 약함. 첫 컷만 스탠드 조명이 은은하게 비춤. 반짝이 효과로 가벼운 분위기 / 소품: 데스크톱 모니터, 키보드, 커피 머그, 책상 스탠드, 화분, 빈백 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g1_02.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R456의 구도·포즈·화풍 — 남성이 울타리를 칠하고 옆에서 로봇이 지켜보는 세 컷 만화
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R456.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 깔끔한 웹툰 셀
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 눈높이, 전신 가로 컷 / 쪼그려 앉아 붓질, 로봇은 서서 가리킴 / 소품: 붓, 페인트 통, 울타리 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g1_03.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R475의 구도·포즈·화풍 — 금발 땋은 머리 여성이 코트 차림으로 벤치에 앉은 실사풍
+
+Illustration, vertical 2:3.
+Use the attached reference image 'R475.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 반실사 3D 렌더
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 눈높이, 전신 / 벤치에 앉아 손을 무릎에 / 소품: 트렌치코트, 벤치 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

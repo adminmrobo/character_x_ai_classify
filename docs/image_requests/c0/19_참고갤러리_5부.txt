@@ -1,0 +1,42 @@
+# 대화 19 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, R467.jpg, moa_anime_base.png, moa_sheet.png, R339.jpg, R455.jpg
+
+==================== g5_25.webp (참고 갤러리 · 5부)
+그림 설명: 참고 R467의 구도·포즈·화풍 — 청록 머리 인물의 여러 표정·자세를 모은 4컷 콜라주
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R467.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 진한 애니 일러스트
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 여러 각도, 상반신 / 웃기·놀람·뒤돌아보기 / 소품: 넥타이 정장 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g5_26.webp (참고 갤러리 · 5부)
+그림 설명: 참고 R339의 구도·포즈·화풍 — 꽃 화분 옆 문 앞 벽돌 계단에 앉아 미소 짓는 갈색 긴 머리 여성
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R339.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 부드러운 애니 셀 채색에 반실사 질감 배경, 가는 선, 밝은 파스텔 색감, 빛 번짐과 반짝이 입자
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인, 세로로 긴 화면, 인물이 중앙에 전신으로 배치, 왼쪽 위 꽃 덤불과 오른쪽 위 나무 문이 프레임 역할 / 약간 위에서 내려다봄, 전신 / 계단 턱에 앉아 양손을 옆 바닥에 짚고 상체를 살짝 기울임, 다리는 앞으로 뻗어 가볍게 모음, 고개를 약간 갸웃함 / 부드럽고 편안한 미소, 살짝 벌린 입 / 흰 벽과 나무 문이 있는 집 앞, 붉은 타일 계단, 갈라진 돌바닥, 분홍·보라 꽃 덤불 / 따뜻한 햇살이 위쪽에서 들어옴, 나뭇잎 그림자가 얼룩지게 드리움, 화사하고 나른한 여름 오후 분위기 / 소품: 물방울무늬 프릴 원피스, 흰 리본 머리핀, 검은 에나멜 메리제인 구두, 꽃 화분, 나무 문과 황동 손잡이 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g5_27.webp (참고 갤러리 · 5부)
+그림 설명: 참고 R455의 구도·포즈·화풍 — 한 인물의 감정 아홉 가지를 일본어 의성어와 함께 정리한 표정 시트
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R455.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): SD 셀, 파스텔
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 눈높이, 얼굴 아홉 컷 / 표정마다 손짓 / 소품: 벚꽃 장식 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
