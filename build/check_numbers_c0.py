@@ -67,6 +67,24 @@ chk['3!·10!'] = (6, 3628800) == (6, 3628800)
 chk['덮는 비율 0.125/0.5/0.7'] = (round((0.55 - 0.15) / 0.8 * (0.04 + 0.06) / 0.4, 3), round((0.16 - 0.02) / 0.28, 3), round((0.34 - 0.06) / 0.4, 3)) == (0.125, 0.5, 0.7)
 f17 = F[14]; chk['f_0017 노란기 0.046 붉은기 0.072'] = d['name'][14] == 'f_0017.webp' and (round(f17[2], 3), round(f17[1], 3)) == (0.046, 0.072)
 
+
+# ── 3부
+px = json.loads(open(os.path.join(R0, 'assets/js/c0_pixel_data.js')).read().split('var C0PX=')[1].rstrip(';\n'))
+chk['조합 1,024/4,096/9.8%/2.4%'] = (4 ** 5, 4 ** 6, round(100 / 1024 * 100, 1), round(100 / 4096 * 100, 1)) == (1024, 4096, 9.8, 2.4)
+chk['2^40 ≈ 1조 1천억'] = 1.09e12 < 2 ** 40 < 1.1e12
+chk['짝 3/45/4,950/190 · 나무 1,365'] = ([n * (n - 1) // 2 for n in (3, 10, 100, 20)], sum(4 ** k for k in range(6))) == ([3, 45, 4950, 190], 1365)
+chk['후보 4,800 × 268'] = 4800 * 268 == 1286400 and px['ntr'] == 269 and px['nte'] == 268
+chk['고른 점 (38,8) 초록 0.563'] = (px['pixel'], px['chname'], px['t']) == ([38, 8], '초록', 0.563)
+chk['점 하나 87.4/85.4 · 머리 영역 71.7/78.4 · 기준 68.3'] = (px['res']['pix']['train'], px['res']['pix']['test'], px['res']['reg']['train'], px['res']['reg']['test'], px['base']) == (87.4, 85.4, 71.7, 78.4, 68.3)
+sh = px['shifts']; P_ = px['res']
+chk['좌 3점 64.6 · 좌 4점 62.7'] = (P_['pix']['dx'][sh.index(-3)], P_['pix']['dx'][sh.index(-4)]) == (64.6, 62.7)
+chk['머리 영역 좌우 77.2~81.3 · 위 4점 69.8'] = (min(P_['reg']['dx']), max(P_['reg']['dx']), P_['reg']['dy'][sh.index(-4)]) == (77.2, 81.3, 69.8)
+import numpy as _np
+from PIL import Image as _I
+Xp = _np.stack([_np.asarray(_I.open(os.path.join(R0, 'assets/faces', n)).convert('RGB').resize((40, 40)), dtype=_np.float32) / 255 for n in d['name']])
+g = Xp[:, 8, 38, 1]; La = _np.array(L)
+chk['(38,8) 초록 평균 하루 0.445 · 시아 0.926 · 모아 0.840'] = [round(float(g[La == w].mean()), 3) for w in ('haru', 'sia', 'moa')] == [0.445, 0.926, 0.84]
+
 bad = [k for k, v in chk.items() if not v]
 for k, v in chk.items(): print('✔' if v else '✘', k)
 sys.exit(1 if bad else 0)

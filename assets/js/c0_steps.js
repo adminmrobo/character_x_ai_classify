@@ -205,5 +205,62 @@
     draw();
   };
 
+
+  /* ── 3부 ── */
+  function fmt(n) { return n >= 1e12 ? (n / 1e12).toFixed(2) + '조' : n >= 1e8 ? (n / 1e8).toFixed(1) + '억' : Math.round(n).toLocaleString(); }
+  /* 3-1 규칙 폭발 계산기 */
+  S.c0s_combo = function (h) {
+    var o = out(h), c = ctl(h), nf = 5, v = 4, R = 100, FEATS = ['머리색', '눈색', '머리 장식', '의상', '화풍', '표정', '각도', '배경'];
+    rng(c, '특징 수', 1, 8, 1, nf, function (x) { nf = x; draw(); }); rng(c, '값의 가짓수', 2, 6, 1, v, function (x) { v = x; draw(); }); rng(c, '규칙 수', 10, 1000, 10, R, function (x) { R = x; draw(); });
+    function draw() { var tot = Math.pow(v, nf), cov = Math.min(1, R / tot), steps = [];
+      for (var k = 1; k <= nf; k++) steps.push(FEATS[k - 1] + ' ' + Math.pow(v, k).toLocaleString());
+      o.innerHTML = '특징 <b>' + nf + '</b>개(' + FEATS.slice(0, nf).join(' · ') + ') × 값 <b>' + v + '</b>가지 = ' + v + '<sup>' + nf + '</sup> = <b>' + tot.toLocaleString() + '</b>가지' +
+        '<br><span class="small">특징을 하나씩 더할 때: ' + steps.join(' → ') + '</span>' +
+        '<br>규칙 ' + R + '줄이 한 가지씩 덮으면 <b>' + (cov * 100).toFixed(1) + '%</b>' + bar([[Math.min(R, tot), '#0f8f84', '덮음'], [Math.max(0, tot - R), '#d5dbe1', '규칙 없음']]) +
+        '예/아니오 조건 40개면 2<sup>40</sup> = <b>' + fmt(Math.pow(2, 40)) + '</b>가지'; }
+    draw();
+  };
+  /* 3-2 짝과 질문 나무 */
+  S.c0s_pairs = function (h) {
+    var o = out(h), c = ctl(h), n = 10, b = 4, dd = 5;
+    rng(c, '규칙 수', 2, 200, 1, n, function (x) { n = x; draw(); }); rng(c, '갈래 b', 2, 6, 1, b, function (x) { b = x; draw(); }); rng(c, '깊이 d', 1, 10, 1, dd, function (x) { dd = x; draw(); });
+    function draw() { var pr = n * (n - 1) / 2, tree = 0, parts = []; for (var k = 0; k <= dd; k++) { tree += Math.pow(b, k); if (k <= 5) parts.push(Math.pow(b, k).toLocaleString()); }
+      o.innerHTML = '규칙 <b>' + n + '</b>줄 → 부딪칠 수 있는 짝 ' + n + ' × ' + (n - 1) + ' ÷ 2 = <b>' + pr.toLocaleString() + '</b>쌍 (규칙 3줄이면 3쌍, 그중 1부에서 실제로 부딪친 짝 2쌍)' +
+        '<br>질문 나무 갈래 <b>' + b + '</b> × 깊이 <b>' + dd + '</b> → 마디 ' + parts.join(' + ') + (dd > 5 ? ' + …' : '') + ' = <b>' + fmt(tree) + '</b>개 · 맨 아래 잎 ' + b + '<sup>' + dd + '</sup> = <b>' + fmt(Math.pow(b, dd)) + '</b>개'; }
+    draw();
+  };
+  /* 3-3 점 하나 규칙: 열지도 + 고른 점 */
+  S.c0s_pixrule = function (h) {
+    var P = C0PX, row = el('div', null, 'mrow'), cv = el('canvas'), side = el('div'), o = out(h); cv.width = 240; cv.height = 240; cv.className = 'mcv'; cv.style.imageRendering = 'pixelated';
+    row.appendChild(cv); row.appendChild(side); h.insertBefore(row, o);
+    var x = cv.getContext('2d'), mn = 1, mx = 0; P.heat.forEach(function (v) { mn = Math.min(mn, v); mx = Math.max(mx, v); });
+    for (var k = 0; k < 1600; k++) { var t = (P.heat[k] - mn) / (mx - mn), g = Math.round(255 * t); x.fillStyle = 'rgb(' + g + ',' + g + ',' + Math.round(g * 0.8 + 40) + ')'; x.fillRect((k % 40) * 6, Math.floor(k / 40) * 6, 6, 6); }
+    x.strokeStyle = '#e8590c'; x.lineWidth = 3; x.strokeRect(P.pixel[0] * 6 - 2, P.pixel[1] * 6 - 2, 10, 10); x.strokeStyle = '#0f8f84'; x.lineWidth = 2; x.strokeRect(6 * 6, 2 * 6, 28 * 6, 10 * 6);
+    side.innerHTML = '<span class="small">열지도: 그 점 하나로 가장 잘 맞힐 때의 학습 맞힌 비율(' + (mn * 100).toFixed(0) + '% 어두움 ~ ' + (mx * 100).toFixed(0) + '% 밝음)<br>주황 = 기계가 고른 점 · 청록 = 1부의 머리 영역</span>';
+    var g = el('div', null, 'grid'); P.test_idx.slice(0, 12).forEach(function (i) { var f = el('figure'), c2 = el('canvas'); c2.width = 40; c2.height = 40; var im = new Image(); im.onload = function () { var q = c2.getContext('2d'); q.drawImage(im, 0, 0, 40, 40); q.strokeStyle = '#e8590c'; q.lineWidth = 1; q.strokeRect(P.pixel[0] - 1.5, P.pixel[1] - 1.5, 3, 3); }; im.src = CARD + D.name[i]; f.appendChild(c2); f.appendChild(el('figcaption', NM[L[i]])); g.appendChild(f); }); h.appendChild(g);
+    var r = P.res;
+    o.innerHTML = '기계가 고른 규칙: <b>점 (' + P.pixel[0] + ', ' + P.pixel[1] + ')의 ' + P.chname + ' ' + (P.dir < 0 ? '<' : '≥') + ' ' + P.t + '이면 하루</b> — 후보 최대 4,800 × ' + P.ntr + ' 중에서 학습 그림으로 고름' +
+      '<table class="small"><tr><th>규칙</th><th>학습 ' + P.ntr + '장</th><th>시험 ' + P.nte + '장</th></tr><tr><td>점 하나 규칙(기계가 고름)</td><td>' + r.pix.train + '%</td><td><b>' + r.pix.test + '%</b></td></tr><tr><td>머리 영역 붉은기 ≥ 0.06(1부, 사람이 고름)</td><td>' + r.reg.train + '%</td><td><b>' + r.reg.test + '%</b></td></tr><tr><td>아무것도 안 보고 \'하루 아님\'</td><td>—</td><td>' + P.base + '%</td></tr></table>' +
+      '<span class="small">아래 카드: 시험 그림 몇 장과 기계가 고른 점(주황). 하루 그림에서는 번·머리카락, 다른 그림에서는 대개 흰 배경에 놓입니다.</span>';
+  };
+  /* 3-4 옮겨 보기 */
+  S.c0s_shift = function (h) {
+    var P = C0PX, row = el('div', null, 'mrow'), cv = el('canvas'), o = out(h), c = ctl(h), axis = 'dx', dv = -3, face = P.test_idx[0];
+    cv.width = 200; cv.height = 200; cv.className = 'mcv'; row.appendChild(cv); h.insertBefore(row, o);
+    var s0 = el('select'); [['dx', '좌우로'], ['dy', '위아래로']].forEach(function (a) { var op = el('option', a[1]); op.value = a[0]; s0.appendChild(op); }); var lb = el('label', '방향 '); lb.appendChild(s0); c.appendChild(lb);
+    s0.addEventListener('change', function () { axis = s0.value; draw(); });
+    rng(c, '옮긴 점 수(− 왼쪽·위 / + 오른쪽·아래)', -4, 4, 1, dv, function (x) { dv = x; draw(); });
+    var img = new Image(); img.onload = draw; img.src = CARD + D.name[face];
+    function draw() { var k = P.shifts.indexOf(dv), a = P.res.pix[axis][k], b2 = P.res.reg[axis][k], q = cv.getContext('2d');
+      q.imageSmoothingEnabled = false; q.fillStyle = '#fff'; q.fillRect(0, 0, 200, 200); var t = document.createElement('canvas'); t.width = 40; t.height = 40; var tx = t.getContext('2d'); tx.drawImage(img, 0, 0, 40, 40);
+      var sx = axis === 'dx' ? dv : 0, sy = axis === 'dy' ? dv : 0; for (var ox = -1; ox <= 1; ox++) for (var oy = -1; oy <= 1; oy++) q.drawImage(t, (sx + ox * 40) * 5, (sy + oy * 40) * 5, 200, 200);
+      q.strokeStyle = '#e8590c'; q.lineWidth = 3; q.strokeRect(P.pixel[0] * 5 - 2, P.pixel[1] * 5 - 2, 9, 9); q.strokeStyle = '#0f8f84'; q.lineWidth = 2; q.strokeRect(30, 10, 140, 50);
+      var rows = P.shifts.map(function (s, i) { return '<td' + (s === dv ? ' style="background:#fff1e6"' : '') + '>' + (s > 0 ? '+' : '') + s + '</td>'; }).join('');
+      function line(arr) { return P.shifts.map(function (s, i) { return '<td' + (s === dv ? ' style="background:#fff1e6"' : '') + (arr[i] < P.base ? ' class="fail"' : '') + '>' + arr[i] + '</td>'; }).join(''); }
+      o.innerHTML = (axis === 'dx' ? '좌우' : '위아래') + '로 <b>' + (dv > 0 ? '+' : '') + dv + '</b>점 옮긴 시험 그림 ' + P.nte + '장: 점 하나 규칙 <b>' + a + '%</b> · 머리 영역 규칙 <b>' + b2 + '%</b> · 기준 맞힘 ' + P.base + '%' +
+        '<table class="small"><tr><th>옮긴 점</th>' + rows + '</tr><tr><td>점 하나</td>' + line(P.res.pix[axis]) + '</tr><tr><td>머리 영역</td>' + line(P.res.reg[axis]) + '</tr></table>' +
+        '<span class="small">붉은 숫자 = 아무것도 안 보고 찍는 ' + P.base + '%보다 낮음. 그림의 주황 = 점 하나 규칙이 보는 자리, 청록 = 머리 영역.</span>'; }
+  };
+
   document.querySelectorAll('[data-step]').forEach(function (h) { var f = S[h.dataset.step]; if (f) f(h); });
 })();
