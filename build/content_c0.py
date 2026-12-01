@@ -99,9 +99,9 @@ EP["goals_ep"] = [
 ]
 EP["reading"] = "읽는 순서: 1부 → 6부. 부마다 읽기 25~35분, 실험·퀴즈 10~15분. 연습장(6부)은 20분 안팎입니다. 수식 상자는 건너뛰어도 실험으로 따라갈 수 있습니다."
 EP["sources_ep"] = [
- ("이론", "rule base에서 agent까지 · 1편 1장 '태엽 기계: 플로우차트와 rule base'", "https://adminmrobo.github.io/rulebase_to_agent/1-1_rulebase.html", "플로우차트, 물리 기호 시스템 가설, 전문가 시스템, IF-THEN·전방 추론·확신도, 탐색, 규칙 폭발·프레임 문제·지식 획득 병목, 퍼지"),
- ("적용", "AI는 이미지를 어떻게 구분할까? · 미션 4-1 도미 vs 빙어", "https://adminmrobo.github.io/AI_image_classification/4-1_bream_smelt.html", "변수와 특징, 샘플·특징·타겟, 규칙 한 줄 찾기, 픽셀은 변수?"),
- ("적용", "AI는 이미지를 어떻게 구분할까? · 미션 4-2 · 4-4", "https://adminmrobo.github.io/AI_image_classification/", "픽셀 거리의 함정(3부), 낮은 수준과 높은 수준 특징(5부)"),
+ ("이론적 배경", "rule base에서 agent까지 · 1편 1장 '태엽 기계: 플로우차트와 rule base'", "https://adminmrobo.github.io/rulebase_to_agent/1-1_rulebase.html", "플로우차트, 물리 기호 시스템 가설, 전문가 시스템, IF-THEN·전방 추론·확신도, 탐색, 규칙 폭발·프레임 문제·지식 획득 병목, 퍼지"),
+ ("적용 대상", "AI는 이미지를 어떻게 구분할까? · 미션 4-1 도미 vs 빙어", "https://adminmrobo.github.io/AI_image_classification/4-1_bream_smelt.html", "변수와 특징, 샘플·특징·타겟, 규칙 한 줄 찾기, 픽셀은 변수?"),
+ ("적용 대상", "AI는 이미지를 어떻게 구분할까? · 미션 4-2 · 4-4", "https://adminmrobo.github.io/AI_image_classification/", "픽셀 거리의 함정(3부), 낮은 수준과 높은 수준 특징(5부)"),
 ]
 EP["flow"] = [
  ("1부 규칙 한 줄", "사람이 쓴 규칙으로 그림이 누구 것인지 가를 수 있나", "규칙 세 줄로 537장 중 425장. 이유가 한 줄로 보인다", "같은 그림에 두 규칙이 맞으면?"),
