@@ -60,4 +60,4 @@ EP = dict(
 
 # 1부 본문(기준 페이지)
 import content_c0_p1 as _P1
-EP["parts"][0].update(goals=_P1.GOALS, points=_P1.POINTS, steps_rich=_P1.STEPS, steps_js="c0_steps.js", eval=_P1.EVAL, summary=_P1.SUMMARY, next=_P1.NEXT, kg=_P1.KG, bib=_P1.BIB)
+EP["parts"][0].update(cast=_P1.CAST, talk=_P1.TALK, goals=_P1.GOALS, points=_P1.POINTS, steps_rich=_P1.STEPS, steps_js="c0_steps.js", eval=_P1.EVAL, summary=_P1.SUMMARY, next=_P1.NEXT, kg=_P1.KG, bib=_P1.BIB)
