@@ -387,5 +387,36 @@
     draw();
   };
 
+
+  /* ── 그림으로 보는 예: 받은 그림을 판정기로 잰 결과 ── */
+  function galRender() {
+    if (typeof C0GAL === 'undefined') return;
+    var HUMAN = { haru: 1, sia: 1, moa: 1 }, CH = { haru: '하루', sia: '시아', moa: '모아', doctor: '박사', fly: '초파리', bot: '주판봇' };
+    document.querySelectorAll('.exfig[data-gal]').forEach(function (fig) { var g = C0GAL[fig.dataset.gal], w = fig.querySelector('.exwrap'); if (!g || !w) return;
+      g.faces.forEach(function (f, n) { var d = el('div', '<b>' + (n + 1) + '</b>', 'exbox'); d.style.left = (f.box[0] * 100) + '%'; d.style.top = (f.box[1] * 100) + '%'; d.style.width = (f.box[2] * 100) + '%'; d.style.height = (f.box[3] * 100) + '%'; w.appendChild(d); }); });
+    document.querySelectorAll('.exmeas[data-gal]').forEach(function (m) { var g = C0GAL[m.dataset.gal]; if (!g) return;
+      var people = g.chars.map(function (c) { return CH[c] || c; }).join(' · '), only = g.chars.filter(function (c) { return HUMAN[c]; });
+      if (!g.faces.length) { m.innerHTML = '<span class="small">그림 속 인물: ' + people + '</span><br><span class="un">얼굴을 찾지 못함</span> — 판정기에 들어가지 못했습니다.'; return; }
+      m.innerHTML = '<span class="small">그림 속 인물: ' + people + ' · 찾은 얼굴 ' + g.faces.length + '개</span><table class="small"><tr><th>얼굴</th><th>밝기</th><th>붉은기</th><th>노란기</th><th>판정</th></tr>' + g.faces.map(function (f, n) {
+        var cls = f.who === 'unknown' ? 'un' : (only.length === 1 ? (f.who === only[0] ? 'ok' : 'no') : '');
+        return '<tr><td>' + (n + 1) + '</td><td>' + f.f[0].toFixed(3) + '</td><td>' + f.f[1].toFixed(3) + '</td><td>' + f.f[2].toFixed(3) + '</td><td class="' + cls + '">' + NM[f.who] + (f.rule ? ' (규칙 ' + f.rule + ')' : '') + '</td></tr>'; }).join('') + '</table>'; });
+  }
+  galRender();
+
+  /* 1-1 같은 모아, 두 그림의 숫자 표 비교 */
+  S.c0s_cmp = function (h) {
+    var A = C0GAL.g1_06, B = C0GAL.g5_47, row = el('div', null, 'mrow'), ca = el('canvas'), cb = el('canvas'), o = out(h), sel = [20, 10];
+    [ca, cb].forEach(function (c) { c.width = 200; c.height = 200; c.className = 'mcv'; c.style.cursor = 'crosshair'; row.appendChild(c); }); h.insertBefore(row, o);
+    function paint(c, g) { var x = c.getContext('2d'); for (var k = 0; k < 1600; k++) { x.fillStyle = 'rgb(' + g.thumb[k * 3] + ',' + g.thumb[k * 3 + 1] + ',' + g.thumb[k * 3 + 2] + ')'; x.fillRect((k % 40) * 5, Math.floor(k / 40) * 5, 5, 5); } x.strokeStyle = '#e8590c'; x.lineWidth = 2; x.strokeRect(sel[0] * 5, sel[1] * 5, 5, 5); }
+    [ca, cb].forEach(function (c) { c.addEventListener('click', function (e) { var r = c.getBoundingClientRect(); sel = [Math.floor((e.clientX - r.left) / r.width * 40), Math.floor((e.clientY - r.top) / r.height * 40)]; draw(); }); });
+    var diff = 0; for (var k = 0; k < 4800; k++) diff += Math.abs(A.thumb[k] - B.thumb[k]) / 255; diff /= 4800;
+    function draw() { paint(ca, A); paint(cb, B); var k = (sel[1] * 40 + sel[0]) * 3, a = [A.thumb[k], A.thumb[k + 1], A.thumb[k + 2]], b = [B.thumb[k], B.thumb[k + 1], B.thumb[k + 2]], fa = A.faces[0].f, fb = B.faces[0].f;
+      o.innerHTML = '왼쪽 클로즈업 · 오른쪽 전신 — 둘 다 40×40으로 줄인 숫자 표입니다.<br>점 (' + sel[0] + ', ' + sel[1] + '): 클로즈업 (' + a.join(', ') + ') · 전신 (' + b.join(', ') + ')' +
+        '<br>숫자 4,800개를 점마다 빼서 평균 낸 차이: <b>' + diff.toFixed(3) + '</b>(0~1)' +
+        '<table class="small"><tr><th></th><th>밝기</th><th>붉은기</th><th>노란기</th><th>판정</th></tr><tr><td>클로즈업의 머리 자리</td><td>' + fa[0].toFixed(3) + '</td><td>' + fa[1].toFixed(3) + '</td><td>' + fa[2].toFixed(3) + '</td><td>' + NM[A.faces[0].who] + '</td></tr><tr><td>전신의 머리 자리</td><td>' + fb[0].toFixed(3) + '</td><td>' + fb[1].toFixed(3) + '</td><td>' + fb[2].toFixed(3) + '</td><td>' + NM[B.faces[0].who] + '</td></tr></table>' +
+        '<span class="small">그림 전체 표는 평균 ' + diff.toFixed(3) + '씩 다르지만, 얼굴을 찾아 머리 자리만 잰 세 숫자는 평균 ' + ((Math.abs(fa[0] - fb[0]) + Math.abs(fa[1] - fb[1]) + Math.abs(fa[2] - fb[2])) / 3).toFixed(3) + '씩만 다릅니다.</span>'; }
+    draw();
+  };
+
   document.querySelectorAll('[data-step]').forEach(function (h) { var f = S[h.dataset.step]; if (f) f(h); });
 })();

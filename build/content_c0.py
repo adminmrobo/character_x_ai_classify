@@ -114,3 +114,9 @@ EP["flow"] = [
 
 import content_c0_examples as _EX
 _EX.attach(EP)
+
+# 그림으로 보는 예 — 분석 자료는 모든 부에서 쓴다
+for _p in EP["parts"]:
+    _p["extra_js"] = list(dict.fromkeys((_p.get("extra_js") or []) + ["c0_gallery_data.js"]))
+    _p.setdefault("steps_js", "c0_steps.js")
+EP["parts"][0]["steps_rich"][0]["ex_panel"] = ("c0s_cmp", "같은 모아, 두 그림의 숫자 표 비교", "두 그림의 같은 점을 눌러 숫자를 비교합니다. 아래 표는 얼굴을 찾아 머리 자리만 잰 세 숫자입니다")

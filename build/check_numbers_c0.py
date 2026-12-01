@@ -132,6 +132,24 @@ chk['데이터 기준값 0.148 · 학습 92.9 · 시험 94.0'] = (round(bt, 3), 
 chk['사람 0.06 · 학습 71.7 · 시험 78.0'] = (round(((Fa[tr_, 1] >= 0.06) == y_[tr_]).mean() * 100, 1), round(((Fa[te_, 1] >= 0.06) == y_[te_]).mean() * 100, 1)) == (71.7, 78.0)
 chk['0.148: 하루 149 · 모아 8'] = Counter(_n.array(L)[Fa[:, 1] >= bt]) == Counter({'haru': 149, 'moa': 8})
 
+
+# ── 그림으로 보는 예(받은 그림 58장)
+GA = json.loads(open(os.path.join(R0, 'assets/js/c0_gallery_data.js')).read().split('var C0GAL=')[1].rstrip(';\n'))
+sys.path.insert(0, os.path.join(R0, 'build'))
+import content_c0_examples as _X
+used = [k for v in _X.EX.values() for k, _ in v]
+chk['예 58장 · 겹침 없음'] = len(used) == 58 and len(set(used)) == 58 and set(used) == set(GA)
+fa_ = GA['g1_06']['faces'][0]['f']; fb_ = GA['g5_47']['faces'][0]['f']
+ta = _np.array(GA['g1_06']['thumb']) / 255; tb = _np.array(GA['g5_47']['thumb']) / 255
+chk['1-1 비교 0.195 · 0.042'] = (round(float(_np.abs(ta - tb).mean()), 3), round(sum(abs(a - b) for a, b in zip(fa_, fb_)) / 3, 3)) == (0.195, 0.042)
+chk['1-1 평균색·흰 배경'] = (GA['g1_06']['mean'], GA['g5_47']['mean'], GA['g5_47']['white']) == ([0.779, 0.647, 0.549], [0.883, 0.818, 0.764], 0.376)
+chk['노을 하루 → 모아(노란기 0.027)'] = (GA['g6_52']['faces'][0]['who'], GA['g6_52']['faces'][0]['f'][2]) == ('moa', 0.027)
+chk['흑백 4컷 얼굴 3 · 모두 모름'] = [f['who'] for f in GA['g1_02']['faces']] == ['unknown'] * 3
+chk['하루 시트 경계 0.060'] = GA['g6_50']['faces'][0]['f'][1] == 0.06 and GA['g6_50']['faces'][0]['who'] == 'unknown'
+chk['야경 시아 넓히면 모아'] = j(widen(0.01), GA['g5_49']['faces'][0]['f']) == 'moa'
+chk['노란 벽 하루 → 모아'] = (GA['g6_58']['faces'][0]['who'], GA['g6_58']['faces'][0]['f'][2]) == ('moa', 0.037)
+chk['얼굴 못 찾은 그림 수'] = sum(1 for v in GA.values() if not v['faces']) == 9
+
 bad = [k for k, v in chk.items() if not v]
 for k, v in chk.items(): print('✔' if v else '✘', k)
 sys.exit(1 if bad else 0)
