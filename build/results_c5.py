@@ -127,11 +127,12 @@ HOLD = {}
 REVIEW = {
  "m1_2b": "도장 안에 글자가 들어갔다", "m2_2b": "영어 'APPROVED' 글자", "m5_2b": "영어 글자 카드", "m5_1b": "영어 글자 액자",
  "g3_21": "담배·연기 → 커피 컵으로 바꿀 예정(오른손과 왼쪽 위 작은 그림 두 곳)", "g2_09": "맨다리로 앉은 모아 — 수위 확인 대상", "g6_45": "얇은 실내복 차림의 모아 — 수위 확인 대상",
- "g3_16": "박사가 시아를 끌어안는 연출 — 그대로 유지", "g2_12": "인물 뒷모습을 강조한 구도",
+ "g3_16": "끌어안기 → 박사가 시아 어깨에 손을 얹어 위로하는 장면으로 바꿀 예정", "g2_12": "인물 뒷모습을 강조한 구도",
 }
 REDO = {
  "m5_1b": "Same image. Change only: the empty frame now holds a card with the Professor's simple face icon; no letters. Keep the same framing.",
  "m5_2b": "Same image. Change only: the new rule cards show simple colored geometric icons, clearly different from the old formula sheet; no letters. Keep the same framing.",
+ "g3_16": "Extra (important): this is a comforting scene between a mentor and his intern, not a romantic one. They do NOT hug or embrace. Upper panel: Sia stands with her head slightly lowered, looking down; the Professor stands beside her and rests one hand lightly on her shoulder, with a calm, kind expression. Lower panel: over-the-shoulder view, Sia looks up with a small relieved face while the Professor's hand stays on her shoulder. Keep a respectful distance between their bodies.",
  "g3_21": "Same image. Change only: in both her right hand and the small top-left inset, replace the cigarette with a white paper coffee cup; remove all smoke. Keep the same pose, outfit and framing.",
  "g6_45": "Cozy cardigan and long skirt, sitting on a sofa.",
 }
