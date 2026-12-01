@@ -1,0 +1,43 @@
+# 대화 16 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, R152.jpg, moa_anime_base.png, moa_sheet.png, R102.jpg, doctor_sheet.png, R107.jpg
+
+==================== g3_13.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R152의 구도·포즈·화풍 — 같은 여성 인물이 하늘을 올려다보는 장면을 여러 화풍으로 그린 콜라주
+
+Illustration, wide 3:2.
+Use the attached reference image 'R152.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 화풍 비교 모음: 연한 셀 채색, 스크린톤을 쓴 흑백 만화, 연필 러프 스케치, 굵은 외곽선의 데포르메, 과장된 반실사 패러디, 픽셀아트, 파스텔 수채 느낌
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 3행 격자, 약 17컷에 한 인물씩 배치, 컷마다 세로형 또는 정사각형에 가까운 비율, 얼굴과 목이 화면 대부분을 차지 / 아래에서 올려다보는 강한 로우앵글, 얼굴부터 상반신까지 / 고개를 뒤로 젖혀 위를 올려다봄, 대부분 정면이나 사선 3/4 방향, 한 컷은 가슴 앞에서 손을 모음 / 무심하고 담담하게 멍한 표정, 입을 다묾, 일부는 살짝 미소짓거나 과장된 개그 표정 / 대부분 파란 하늘 또는 흰 단색, 일부 컷에 작은 새, 별이 있는 어두운 배경 한 컷 / 맑은 낮의 하늘빛, 위쪽에서 오는 부드러운 확산광, 턱 아래에 옅은 그림자, 밝고 시원한 분위기 / 소품: 빨간 물방울 모양 귀걸이, 금색 테두리의 하이넥 흰 망토 옷, 가로 줄무늬 상의, 빨간 보석 단추 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g3_14.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R102의 구도·포즈·화풍 — 흰 머리 애니메이션 여성 캐릭터 9명의 얼굴을 3x3 격자로 모은 비교 이미지
+
+Illustration, square 1:1.
+Use the attached reference image 'R102.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니메이션 셀화. 선이 깔끔하고 큰 눈에 하이라이트가 많음. 흰 머리에 푸른·보랏빛 그림자, 파스텔 톤
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 정사각형 화면을 9컷으로 나눈 격자. 컷마다 한 명이 중앙에 있고, 왼쪽 위에 번호 숫자가 있음 / 대부분 눈높이. 얼굴부터 가슴까지 담은 근접 상반신 / 정면이나 살짝 돌린 얼굴. 손끝을 맞대고 깍지 낀 자세(3), 턱을 괴는 자세(7), 고개를 기울인 자세(5) / 대체로 잔잔한 미소. 놀라 입을 벌린 얼굴(4), 무표정(9), 장난스러운 미소(6·7) / 컷마다 다름. 실내 나무벽, 창문, 단색 하늘, 흐린 실내 / 주로 정면의 부드러운 확산광. 창가 역광(3·7), 밝은 하늘 배경(5) / 소품: 리본, 머리핀, 꽃 머리장식, 넥타이, 귀걸이 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g3_15.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R107의 구도·포즈·화풍 — 별이 뜬 원형 배경 속 남성 인물이 오른손을 들어 축복 손짓을 하고, 옆에 손 모양 선화와 설명 글이 있는 정보형 이미지
+
+Illustration, square 1:1.
+Use the attached reference image 'R107.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 고전 유화풍 반실사(종교화). 두꺼운 칠, 짙은 적색·청색·금색 대비. 오른쪽은 단순한 흑백 선화
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 좌우 2분할. 왼쪽은 원형 틀 안의 인물 1명이 중앙 정면, 오른쪽은 손 선화와 영어 설명. 위아래에 주황 띠 / 눈높이 정면, 허리 위 상반신 / 오른팔을 어깨 위로 들고 손가락을 특정 모양으로 접어 축복하는 손짓, 왼팔에는 펼친 책을 받침 / 차분하고 엄숙하며 정면을 응시하는 진지한 표정 / 별이 박힌 짙은 남색 원형 하늘, 아래쪽 구름, 가장자리 금색 날개 장식, 오른쪽은 흰 바탕 / 정면에서 오는 부드러운 빛, 금색 원형 광배가 머리 뒤를 밝히는 장엄한 분위기 / 소품: 펼친 책, 머리 뒤 금색 원형 광배, 흘러내리는 푸른 망토, 손 모양 선화 도해 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

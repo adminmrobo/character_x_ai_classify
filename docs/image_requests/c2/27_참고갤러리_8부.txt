@@ -1,0 +1,43 @@
+# 대화 27 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png, fruitfly_sprites_6.png, R256.jpg, R563.jpg, sia_anime_base.png, sia_sheet.png, R392.jpg
+
+==================== g8_46.webp (참고 갤러리 · 8부)
+그림 설명: 참고 R256의 구도·포즈·화풍 — 어두운 기지 안에서 주황 긴 머리 여성이 무릎 꿇고 앉아 두 팔을 머리 뒤로 올리고, 옆에 펭귄이 서 있는 반실사 그림
+
+Illustration, vertical 2:3.
+Use the attached reference image 'R256.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 반실사 디지털 페인팅, 젖은 듯한 광택 질감, 붉은색·주황 위주의 채도 높은 색, 가는 머리카락 묘사가 촘촘함
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로 화면, 인물이 중앙에서 약간 왼쪽에 크게 배치되고 오른쪽 가장자리에 펭귄이 작게 있음, 대각선 흐름 / 약간 낮은 눈높이, 측면 3/4 각도, 무릎까지 오는 거의 전신 / 바닥에 무릎 꿇고 앉아 상체를 세우고, 두 팔을 머리 뒤로 올려 머리카락을 잡음, 얼굴은 정면 쪽으로 돌림 / 무표정에 가까운 도도하고 차분한 시선 / 어두운 공업 시설 내부, 금속 벽, 경고 줄무늬, 붉은 램프, 젖은 바닥 반사 / 뒤와 위에서 들어오는 붉은 경고등 빛, 어두운 배경에 강한 반사광과 하이라이트, 긴장감 있는 분위기 / 소품: 초커, 십자·물방울 귀걸이, 광택 있는 빨간 슈트 바지, 숫자 적힌 크롭 상의, 목걸이 찬 펭귄 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g8_47.webp (참고 갤러리 · 8부)
+그림 설명: 참고 R563의 구도·포즈·화풍 — SNS 화면 속 애니 작품 장면과 댓글
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R563.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): SNS 화면 캡처
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 휴대폰 화면 캡처 / — / 소품: 휴대폰 화면 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g8_48.webp (참고 갤러리 · 8부)
+그림 설명: 참고 R392의 구도·포즈·화풍 — 흰 배경 앞에서 검 손잡이에 손을 얹고 비스듬히 선 드레스 차림 여성의 단독 일러스트
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R392.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니메이션 셀 채색, 또렷하고 깔끔한 선, 파랑·흰색·금색 대비, 반짝이는 입자 효과
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인 중앙 배치, 세로로 긴 화면, 무릎 위까지 꽉 채운 구도, 몸은 약간 사선 / 약간 아래에서 올려다봄, 무릎 위 거의 전신 / 몸을 3/4 각도로 틀고 고개를 살짝 기울임, 한 손은 아래로 내려 검 손잡이에 얹고 다른 손은 옆으로 자연스럽게 내림 / 잔잔한 미소, 차분하고 기품 있는 시선으로 정면을 봄 / 무지 흰 배경 / 밝고 고른 정면 빛, 의상에 강한 하이라이트, 맑고 화사한 분위기 / 소품: 장식 검(손잡이 부분), 리본 머리장식, 금장 자수 드레스, 반짝이는 입자 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
