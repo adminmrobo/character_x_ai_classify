@@ -126,12 +126,12 @@ RESULT = {
 HOLD = {}
 REVIEW = {
  "m1_2b": "도장 안에 글자가 들어갔다", "m2_2b": "영어 'APPROVED' 글자", "m5_2b": "영어 글자 카드", "m5_1b": "영어 글자 액자",
- "g3_21": "시아가 담배를 든 연출(연기)", "g2_09": "맨다리로 앉은 모아 — 수위 확인 대상", "g6_45": "얇은 실내복 차림의 모아 — 수위 확인 대상",
- "g3_16": "박사와 시아가 끌어안는 연출", "g2_12": "인물 뒷모습을 강조한 구도",
+ "g3_21": "담배·연기 → 커피 컵으로 바꿀 예정(오른손과 왼쪽 위 작은 그림 두 곳)", "g2_09": "맨다리로 앉은 모아 — 수위 확인 대상", "g6_45": "얇은 실내복 차림의 모아 — 수위 확인 대상",
+ "g3_16": "박사가 시아를 끌어안는 연출 — 그대로 유지", "g2_12": "인물 뒷모습을 강조한 구도",
 }
 REDO = {
  "m5_1b": "Same image. Change only: the empty frame now holds a card with the Professor's simple face icon; no letters. Keep the same framing.",
  "m5_2b": "Same image. Change only: the new rule cards show simple colored geometric icons, clearly different from the old formula sheet; no letters. Keep the same framing.",
- "g3_21": "Replace the cigarette with a pen; no smoke.",
+ "g3_21": "Same image. Change only: in both her right hand and the small top-left inset, replace the cigarette with a white paper coffee cup; remove all smoke. Keep the same pose, outfit and framing.",
  "g6_45": "Cozy cardigan and long skirt, sitting on a sofa.",
 }
