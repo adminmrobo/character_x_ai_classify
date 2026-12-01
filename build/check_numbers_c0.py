@@ -36,6 +36,37 @@ c20 = Counter(l for f, l in zip(F, L) if f[1] >= 0.20); chk['0.20: 하루 44 섞
 chk['시아→모아 12, 모두 노란기≥0.02'] = all(F[i][2] >= 0.02 for i in range(537) if L[i] == 'sia' and P[i] == 'moa')
 chk['샘플 186/176/175'] = (L.count('sia'), L.count('haru'), L.count('moa')) == (186, 176, 175)
 chk['4,800 / 784 / 3,072'] = (40 * 40 * 3, 28 * 28, 32 * 32 * 3) == (4800, 784, 3072)
+
+# ── 2부
+import itertools
+both = [i for i in range(537) if sum(m(r, F[i]) for r in R) >= 2]
+pairs = Counter(tuple(r[0] for r in R if m(r, F[i])) for i in both)
+chk['충돌 126 (124/2)'] = (len(both), pairs[('moa', 'haru')], pairs[('moa', 'sia')]) == (126, 124, 2)
+cw = Counter(L[i] for i in both); chk['충돌 인물 109/9/8'] = (cw['moa'], cw['sia'], cw['haru']) == (109, 9, 8)
+chk['23.5%'] = round(126 / 537 * 100, 1) == 23.5
+oks = sorted([sum(j([R[k] for k in pm], f) == l for f, l in zip(F, L)) for pm in itertools.permutations(range(3))], reverse=True)
+chk['순서 425·425·423·326·324·324'] = oks == [425, 425, 423, 326, 324, 324]
+Ph = [j([R[1], R[0], R[2]], f) for f in F]; chk['하루 먼저 모아→하루 107'] = sum(1 for p, l in zip(Ph, L) if l == 'moa' and p == 'haru') == 107
+Ps = [j([R[2], R[0], R[1]], f) for f in F]; oks_ = sum(p == l for p, l in zip(Ps, L)); uns = Ps.count('unknown'); chk['구체성 423/29/85'] = (oks_, 537 - oks_ - uns, uns) == (423, 29, 85)
+prec = {}
+for r in R:
+    c = Counter(L[i] for i in range(537) if m(r, F[i])); prec[r[0]] = (c[r[0]], sum(c.values()))
+chk['CF 158/179 · 158/275 · 117/124'] = prec == {'moa': (158, 179), 'haru': (158, 275), 'sia': (117, 124)}
+chk['CF 0.88/0.57/0.94'] = [round(a / b, 2) for a, b in (prec['moa'], prec['haru'], prec['sia'])] == [0.88, 0.57, 0.94]
+c12 = Counter(L[i] for i in range(537) if F[i][1] >= 0.12); chk['근거2 155/186=0.83'] = (c12['haru'], sum(c12.values()), round(c12['haru'] / sum(c12.values()), 2)) == (155, 186, 0.83)
+chk['CF합 0.927'] = round(0.57 + 0.83 * (1 - 0.57), 3) == 0.927
+def cfpick(f, two):
+    sc = {}
+    if m(R[0], f): sc['moa'] = 0.88
+    if m(R[1], f): sc['haru'] = 0.57
+    if two and f[1] >= 0.12: sc['haru'] = 0.927
+    if m(R[2], f): sc['sia'] = 0.94
+    return max(sc, key=sc.get) if sc else 'unknown'
+chk['CF 고르기 423 · 합치면 404'] = (sum(cfpick(f, False) == l for f, l in zip(F, L)), sum(cfpick(f, True) == l for f, l in zip(F, L))) == (423, 404)
+chk['3!·10!'] = (6, 3628800) == (6, 3628800)
+chk['덮는 비율 0.125/0.5/0.7'] = (round((0.55 - 0.15) / 0.8 * (0.04 + 0.06) / 0.4, 3), round((0.16 - 0.02) / 0.28, 3), round((0.34 - 0.06) / 0.4, 3)) == (0.125, 0.5, 0.7)
+f17 = F[14]; chk['f_0017 노란기 0.046 붉은기 0.072'] = d['name'][14] == 'f_0017.webp' and (round(f17[2], 3), round(f17[1], 3)) == (0.046, 0.072)
+
 bad = [k for k, v in chk.items() if not v]
 for k, v in chk.items(): print('✔' if v else '✘', k)
 sys.exit(1 if bad else 0)

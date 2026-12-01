@@ -61,3 +61,9 @@ EP = dict(
 # 1부 본문(기준 페이지)
 import content_c0_p1 as _P1
 EP["parts"][0].update(cast=_P1.CAST, talk=_P1.TALK, goals=_P1.GOALS, points=_P1.POINTS, steps_rich=_P1.STEPS, steps_js="c0_steps.js", eval=_P1.EVAL, summary=_P1.SUMMARY, next=_P1.NEXT, kg=_P1.KG, bib=_P1.BIB)
+
+# 2부 본문
+import content_c0_p2 as _P2
+EP["parts"][1].update(talk=_P2.TALK, goals=_P2.GOALS, points=_P2.POINTS, steps_rich=_P2.STEPS, steps_js="c0_steps.js", eval=_P2.EVAL, summary=_P2.SUMMARY, next=_P2.NEXT, kg=_P2.KG, bib=_P2.BIB)
+EP["parts"][0]["map_lead"] = "아래 단계 1~4에서 하나씩 만들 규칙 판정기의 완성 모습을 먼저 봅니다. 낯선 말은 단계에서 차례로 풀어 갑니다."
+EP["parts"][1]["map_lead"] = "1부의 판정기에서 두 규칙 상자가 겹친 자리를 먼저 봅니다. 주황 테두리 얼굴이 이 부에서 다룰 '충돌'입니다."

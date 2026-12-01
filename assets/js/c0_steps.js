@@ -142,5 +142,68 @@
     draw();
   };
 
+
+  /* ── 2부 ── */
+  var PERM = [[0, 1, 2], [0, 2, 1], [1, 0, 2], [1, 2, 0], [2, 0, 1], [2, 1, 0]];
+  function scoreRules(R, pickFn) { var ok = 0, wr = 0, un = 0, mh = 0, pr = F.map(function (f, i) { var p = pickFn ? pickFn(f) : RC.judge(R, f); if (p === 'unknown') un++; else if (p === L[i]) ok++; else wr++; if (L[i] === 'moa' && p === 'haru') mh++; return p; });
+    return { ok: ok, wr: wr, un: un, mh: mh, pred: pr }; }
+  function ruleTxt(r) { return r[1].map(function (cn) { var nm = RC.FEAT[cn[0]], t = []; if (cn[1] > -0.99 && cn[1] !== 0) t.push(nm + ' ≥ ' + cn[1]); if (cn[2] < 0.99) t.push(nm + ' < ' + cn[2]); return t.join(' 그리고 '); }).join(' 그리고 '); }
+  function cardsRow(h, idx, cap) { var g = el('div', null, 'grid'); idx.forEach(function (i) { var f = el('figure'), im = el('img'); im.src = CARD + D.name[i]; f.appendChild(im); f.appendChild(el('figcaption', cap(i))); g.appendChild(f); }); h.appendChild(g); return g; }
+
+  /* 2-1 충돌 찾기 */
+  S.c0s_conflict = function (h) {
+    var o = out(h), R = D.rules, both = [], pair = {}, who = { haru: 0, sia: 0, moa: 0 }, per = R.map(function () { return 0; });
+    F.forEach(function (f, i) { var ms = []; R.forEach(function (r, k) { if (RC.match(r, f)) { ms.push(k); per[k]++; } }); if (ms.length >= 2) { both.push(i); who[L[i]]++; var key = ms.map(function (k) { return NM[R[k][0]]; }).join('·'); pair[key] = (pair[key] || 0) + 1; } });
+    o.innerHTML = '규칙마다 맞는 그림: ' + R.map(function (r, k) { return NM[r[0]] + ' 규칙 <b>' + per[k] + '</b>장'; }).join(' · ') +
+      '<br>두 규칙 이상이 함께 맞는 그림(충돌): <b>' + both.length + '</b>장 (' + Object.keys(pair).map(function (k) { return k + ' ' + pair[k] + '장'; }).join(', ') + ') — 537장의 ' + (both.length / N * 100).toFixed(1) + '%' +
+      '<br>충돌한 그림의 실제 인물: 모아 <b>' + who.moa + '</b> · 시아 <b>' + who.sia + '</b> · 하루 <b>' + who.haru + '</b>' + bar([[who.moa, COL.moa, '모아'], [who.sia, COL.sia, '시아'], [who.haru, COL.haru, '하루']]) +
+      '<span class="small">아래 카드는 충돌한 그림 중 일부입니다(실제 인물 · 함께 맞은 규칙).</span>';
+    var pick = both.filter(function (i, k) { return k % 9 === 0; }).slice(0, 14);
+    cardsRow(h, pick, function (i) { return NM[L[i]] + ' · ' + R.filter(function (r) { return RC.match(r, F[i]); }).map(function (r) { return NM[r[0]]; }).join('·'); });
+  };
+
+  /* 2-2 순서 여섯 가지 */
+  S.c0s_order6 = function (h) {
+    var o = out(h), c = ctl(h), cur = 0, NAMES = PERM.map(function (pm) { return pm.map(function (k) { return NM[D.rules[k][0]]; }).join(' → '); });
+    var all = PERM.map(function (pm) { return scoreRules(pm.map(function (k) { return D.rules[k]; })); });
+    var s = el('select'); NAMES.forEach(function (n, i) { var op = el('option', n); op.value = i; s.appendChild(op); }); var lb = el('label', '보는 순서 '); lb.appendChild(s); c.appendChild(lb);
+    s.addEventListener('change', function () { cur = +s.value; draw(); });
+    function draw() { var r = all[cur];
+      o.innerHTML = '순서 <b>' + NAMES[cur] + '</b>: 맞힘 <b>' + r.ok + '</b> · 틀림 <b>' + r.wr + '</b> · 모름 <b>' + r.un + '</b> · 모아를 하루로 판정 <b>' + r.mh + '</b>' + bar([[r.ok, '#0f8f84', '맞힘'], [r.wr, '#c9302c', '틀림'], [r.un, '#b9c0c8', '모름']]) +
+        '<table class="small"><tr><th>순서</th><th>맞힘</th><th>틀림</th><th>모름</th><th>모아 → 하루</th></tr>' + all.map(function (x, i) { return '<tr' + (i === cur ? ' style="background:#fff1e6"' : '') + '><td>' + NAMES[i] + '</td><td>' + x.ok + '</td><td>' + x.wr + '</td><td>' + x.un + '</td><td>' + x.mh + '</td></tr>'; }).join('') + '</table>' +
+        '<span class="small">어느 순서든 모름은 ' + r.un + '장으로 같습니다. 순서는 함께 맞은 그림을 누구에게 줄지만 바꿉니다.</span>'; }
+    draw();
+  };
+
+  /* 2-3 구체성 */
+  S.c0s_spec = function (h) {
+    var o = out(h), c = ctl(h), LO = [0.15, -0.06, -0.12], HI = [0.95, 0.34, 0.16], R = RC.copyRules ? RC.copyRules(D.rules) : JSON.parse(JSON.stringify(D.rules));
+    function vol(r) { var v = 1, parts = []; for (var k = 0; k < 3; k++) { var lo = LO[k], hi = HI[k]; r[1].forEach(function (cn) { if (cn[0] === k) { lo = Math.max(lo, cn[1]); hi = Math.min(hi, cn[2]); } }); var q = Math.max(0, hi - lo) / (HI[k] - LO[k]); v *= q; parts.push(q.toFixed(2)); } return [v, parts]; }
+    rng(c, '모아 노란기 기준', 0, 0.08, 0.01, 0.02, function (v) { R[0][1][0][1] = v; draw(); });
+    rng(c, '하루 붉은기 기준', 0, 0.2, 0.01, 0.06, function (v) { R[1][1][0][1] = v; draw(); });
+    function draw() { var vs = R.map(function (r) { return vol(r); }), idx = [0, 1, 2].sort(function (a, b) { return vs[a][0] - vs[b][0]; }), ord = idx.map(function (k) { return R[k]; }), r = scoreRules(ord);
+      var best = PERM.map(function (pm) { return scoreRules(pm.map(function (k) { return R[k]; })).ok; }).reduce(function (a, b) { return Math.max(a, b); });
+      o.innerHTML = '<table class="small"><tr><th>규칙</th><th>조건</th><th>밝기·붉은기·노란기 비율</th><th>덮는 비율</th></tr>' + R.map(function (rr, k) { return '<tr><td>' + NM[rr[0]] + '</td><td>' + ruleTxt(rr) + '</td><td>' + vs[k][1].join(' × ') + '</td><td><b>' + vs[k][0].toFixed(3) + '</b></td></tr>'; }).join('') + '</table>' +
+        '구체성 순서(작은 것부터): <b>' + idx.map(function (k) { return NM[R[k][0]]; }).join(' → ') + '</b> → 맞힘 <b>' + r.ok + '</b> · 틀림 <b>' + r.wr + '</b> · 모름 <b>' + r.un + '</b>' +
+        '<br>여섯 순서를 다 돌렸을 때 가장 좋은 맞힘: <b>' + best + '</b> — 구체성 순서와의 차이 ' + (best - r.ok) + '장'; }
+    draw();
+  };
+
+  /* 2-4 확신도 */
+  S.c0s_cf = function (h) {
+    var o = out(h), c = ctl(h), two = false, R = D.rules;
+    function prec(test, who) { var n = 0, k = 0; F.forEach(function (f, i) { if (test(f)) { n++; if (L[i] === who) k++; } }); return [k, n, k / n]; }
+    var P = { moa: prec(function (f) { return RC.match(R[0], f); }, 'moa'), haru: prec(function (f) { return RC.match(R[1], f); }, 'haru'), sia: prec(function (f) { return RC.match(R[2], f); }, 'sia') }, P2 = prec(function (f) { return f[1] >= 0.12; }, 'haru');
+    var CF = { moa: +P.moa[2].toFixed(2), haru: +P.haru[2].toFixed(2), sia: +P.sia[2].toFixed(2) }, CF2 = +P2[2].toFixed(2), CFH = +(CF.haru + CF2 * (1 - CF.haru)).toFixed(3);
+    var b = el('button', '하루 근거 하나 더 (붉은기 ≥ 0.12)'); b.type = 'button'; b.addEventListener('click', function () { two = !two; b.className = two ? 'on' : ''; draw(); }); c.appendChild(b);
+    function pickFn(f) { var sc = {}; if (RC.match(R[0], f)) sc.moa = CF.moa; if (RC.match(R[1], f)) sc.haru = CF.haru; if (two && f[1] >= 0.12) sc.haru = CFH; if (RC.match(R[2], f)) sc.sia = CF.sia; var best = 'unknown', v = -1; for (var k in sc) if (sc[k] > v) { v = sc[k]; best = k; } return best; }
+    function draw() { var r = scoreRules(null, pickFn);
+      o.innerHTML = '확신도(규칙이 맞힌 비율): 모아 ' + P.moa[0] + '/' + P.moa[1] + ' = <b>' + CF.moa + '</b> · 하루 ' + P.haru[0] + '/' + P.haru[1] + ' = <b>' + CF.haru + '</b> · 시아 ' + P.sia[0] + '/' + P.sia[1] + ' = <b>' + CF.sia + '</b>' +
+        (two ? '<br>하루 근거 2(붉은기 ≥ 0.12): ' + P2[0] + '/' + P2[1] + ' = <b>' + CF2 + '</b> → CF합 = ' + CF.haru + ' + ' + CF2 + ' × (1 − ' + CF.haru + ') = <b>' + CFH + '</b>' : '') +
+        '<br>충돌하면 확신도가 큰 쪽을 고름: 맞힘 <b>' + r.ok + '</b> · 틀림 <b>' + r.wr + '</b> · 모름 <b>' + r.un + '</b> · 모아를 하루로 판정 <b>' + r.mh + '</b>' + bar([[r.ok, '#0f8f84', '맞힘'], [r.wr, '#c9302c', '틀림'], [r.un, '#b9c0c8', '모름']]) +
+        '<span class="small">' + (two ? '근거 2는 근거 1(붉은기 ≥ 0.06) 안에 들어 있는 같은 붉은기입니다. 두 번 센 탓에 하루 확신도가 모아(' + CF.moa + ')를 넘어 모아 얼굴이 하루로 넘어갔습니다.' : '근거 하나씩만 쓰면 구체성 순서와 같은 결과입니다.') + '</span>'; }
+    draw();
+  };
+
   document.querySelectorAll('[data-step]').forEach(function (h) { var f = S[h.dataset.step]; if (f) f(h); });
 })();
