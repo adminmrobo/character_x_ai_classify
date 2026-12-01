@@ -77,3 +77,37 @@ EP["parts"][2]["recap"] = _RC.R3
 # 3부 본문
 import content_c0_p3 as _P3
 EP["parts"][2].update(talk=_P3.TALK, goals=_P3.GOALS, points=_P3.POINTS, steps_rich=_P3.STEPS, steps_js="c0_steps.js", extra_js=["c0_pixel_data.js"], eval=_P3.EVAL, summary=_P3.SUMMARY, next=_P3.NEXT, kg=_P3.KG, bib=_P3.BIB)
+
+# 4부 본문
+import content_c0_p4 as _P4
+EP["parts"][3].update(talk=_P4.TALK, goals=_P4.GOALS, points=_P4.POINTS, steps_rich=_P4.STEPS, steps_js="c0_steps.js", eval=_P4.EVAL, summary=_P4.SUMMARY, next=_P4.NEXT, kg=_P4.KG, bib=_P4.BIB)
+EP["parts"][3]["recap"] = _RC.R4
+
+# 5부 · 6부 본문
+import content_c0_p5 as _P5, content_c0_p6 as _P6
+EP["parts"][4].update(talk=_P5.TALK, goals=_P5.GOALS, points=_P5.POINTS, steps_rich=_P5.STEPS, steps_js="c0_steps.js", extra_js=["c0_split.js"], eval=_P5.EVAL, summary=_P5.SUMMARY, next=_P5.NEXT, kg=_P5.KG, bib=_P5.BIB, recap=_RC.R5)
+EP["parts"][5].update(talk=_P6.TALK, goals=_P6.GOALS, points=_P6.POINTS, steps_rich=_P6.STEPS, eval=_P6.EVAL, summary=_P6.SUMMARY, next=_P6.NEXT, kg=_P6.KG, bib=_P6.BIB, recap=_RC.R6)
+EP["parts"][5]["no_make"] = "연습장에는 원리 하나를 바꾼 비교 그림(B)이 없습니다. 위 네 작업대에서 직접 조작해 확인하고, 노트북으로 같은 계산을 코드로 따라가 보세요."
+
+# 편 목차 — 학습 목표, 이론과 적용, 전체 흐름
+EP["goals_ep"] = [
+ ("규칙 기반 판정의 구조(지식 베이스 · 추론 엔진 · 사용자 화면)를 캐릭터 판정기로 설명할 수 있다.", "1부"),
+ ("그림에서 잰 숫자(변수)로 IF-THEN 규칙을 쓰고, 규칙이 부딪칠 때 순서·구체성·확신도로 고를 수 있다.", "1·2부"),
+ ("규칙 기반의 세 한계 — 규칙 폭발 · 프레임 문제 · 지식 획득 병목 — 를 캐릭터 그림의 숫자로 보일 수 있다.", "3·4·5부"),
+ ("퍼지가 경계 문제를 어떻게 덜었고 무엇이 여전히 사람 몫인지 말할 수 있다.", "4부"),
+ ("규칙이 최선인 일과 학습이 필요한 일을 나누고, '어디에 선을 그을지'를 데이터에 맡기는 다음 걸음을 설명할 수 있다.", "5·6부"),
+]
+EP["reading"] = "읽는 순서: 1부 → 6부. 부마다 읽기 25~35분, 실험·퀴즈 10~15분. 연습장(6부)은 20분 안팎입니다. 수식 상자는 건너뛰어도 실험으로 따라갈 수 있습니다."
+EP["sources_ep"] = [
+ ("이론", "rule base에서 agent까지 · 1편 1장 '태엽 기계: 플로우차트와 rule base'", "https://adminmrobo.github.io/rulebase_to_agent/1-1_rulebase.html", "플로우차트, 물리 기호 시스템 가설, 전문가 시스템, IF-THEN·전방 추론·확신도, 탐색, 규칙 폭발·프레임 문제·지식 획득 병목, 퍼지"),
+ ("적용", "AI는 이미지를 어떻게 구분할까? · 미션 4-1 도미 vs 빙어", "https://adminmrobo.github.io/AI_image_classification/4-1_bream_smelt.html", "변수와 특징, 샘플·특징·타겟, 규칙 한 줄 찾기, 픽셀은 변수?"),
+ ("적용", "AI는 이미지를 어떻게 구분할까? · 미션 4-2 · 4-4", "https://adminmrobo.github.io/AI_image_classification/", "픽셀 거리의 함정(3부), 낮은 수준과 높은 수준 특징(5부)"),
+]
+EP["flow"] = [
+ ("1부 규칙 한 줄", "사람이 쓴 규칙으로 그림이 누구 것인지 가를 수 있나", "규칙 세 줄로 537장 중 425장. 이유가 한 줄로 보인다", "같은 그림에 두 규칙이 맞으면?"),
+ ("2부 충돌", "규칙이 부딪치면 어떻게 고르나", "순서·구체성·확신도 — 모두 사람이 정하고, 맞힘이 324~425로 흔들린다", "규칙을 늘리면 정할 것은 얼마나 느나?"),
+ ("3부 규칙 폭발", "규칙을 늘리면 얼마나 빨리 커지나", "경우는 곱으로, 짝은 제곱으로. 기계에게 맡기면 뜻 없는 점을 고른다", "규칙이 상상하지 못한 그림은?"),
+ ("4부 규칙 밖", "처음 보는 화풍은 어떻게 되나", "모름으로 버티지만, 넓히기·예외·퍼지 모두 다른 곳을 건드린다", "사람이 알아보는 방법을 그대로 옮기면?"),
+ ("5부 말로 못 하는 판단", "선생님의 판단을 규칙으로 옮길 수 있나", "다 옮길 수 없다. 규칙이 최선인 일은 따로 있고, 선의 자리는 데이터가 고를 수 있다", "직접 해 보기 → 연습장"),
+ ("6부 연습장", "네 작업대를 직접 넘을 수 있나", "1~5부를 손으로 확인한다", "짝 편 생성편 0 → 분류편 1(무엇을 볼지도 배우기)"),
+]

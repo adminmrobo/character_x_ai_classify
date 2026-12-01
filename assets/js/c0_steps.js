@@ -262,5 +262,130 @@
         '<span class="small">붉은 숫자 = 아무것도 안 보고 찍는 ' + P.base + '%보다 낮음. 그림의 주황 = 점 하나 규칙이 보는 자리, 청록 = 머리 영역.</span>'; }
   };
 
+
+  /* ── 4부 ── */
+  var NEWC = '../assets/faces_new/', STY = { ref: '참고 그림 화풍', watercolor: '수채화', retro80: '80년대 셀화', manga_bw: '흑백 만화', gloss: '광택 일러스트', rough: '러프 스케치', cg3d: '3D 렌더', semi: '반실사', chibi_sticker: '꼬마 스티커' };
+  function widenR(w) { return D.rules.map(function (r) { return [r[0], r[1].map(function (cn) { return [cn[0], cn[1] > -0.99 ? +(cn[1] - w).toFixed(4) : cn[1], cn[2] < 0.99 ? +(cn[2] + w).toFixed(4) : cn[2]]; })]; }); }
+  function sc3(R, FF, LL) { var ok = 0, wr = 0, un = 0; FF.forEach(function (f, i) { var p = RC.judge(R, f); if (p === 'unknown') un++; else if (p === LL[i]) ok++; else wr++; }); return [ok, wr, un]; }
+  var NF = D.new.map(function (x) { return x.f; }), NL = D.new.map(function (x) { return x.lab; });
+  /* 4-1 처음 보는 화풍 */
+  S.c0s_newstyle = function (h) {
+    var o = out(h), by = {}, tot = [0, 0, 0], bad = [];
+    D.new.forEach(function (x) { var p = RC.judge(D.rules, x.f), k = p === x.lab ? 0 : (p === 'unknown' ? 2 : 1); by[x.style] = by[x.style] || [0, 0, 0]; by[x.style][k]++; tot[k]++; if (k) bad.push([x, p]); });
+    o.innerHTML = '처음 보는 화풍 51장: 맞힘 <b>' + tot[0] + '</b> · 틀림 <b>' + tot[1] + '</b> · 모름 <b>' + tot[2] + '</b>' + bar([[tot[0], '#0f8f84', '맞힘'], [tot[1], '#c9302c', '틀림'], [tot[2], '#b9c0c8', '모름']]) +
+      '<table class="small"><tr><th>화풍</th><th>장수</th><th>맞힘</th><th>틀림</th><th>모름</th></tr>' + Object.keys(by).map(function (k) { var v = by[k]; return '<tr><td>' + (STY[k] || k) + '</td><td>' + (v[0] + v[1] + v[2]) + '</td><td>' + v[0] + '</td><td>' + v[1] + '</td><td>' + v[2] + '</td></tr>'; }).join('') + '</table>' +
+      '<span class="small">아래 카드: 모름·틀림으로 떨어진 그림 · (실제 인물 → 판정) · 붉은기</span>';
+    var g = el('div', null, 'grid'); bad.forEach(function (b) { var f = el('figure'), im = el('img'); im.src = NEWC + b[0].name; im.style.borderColor = b[1] === 'unknown' ? '#9aa5b1' : '#c9302c'; f.appendChild(im); f.appendChild(el('figcaption', (STY[b[0].style] || b[0].style) + '<br>' + NM[b[0].lab] + ' → ' + NM[b[1]] + ' · ' + b[0].f[1].toFixed(3))); g.appendChild(f); }); h.appendChild(g);
+  };
+  /* 4-2 넓히기 */
+  S.c0s_widen = function (h) {
+    var o = out(h), c = ctl(h), w = 0, WS = [0, 0.01, 0.02, 0.04, 0.06, 0.1];
+    rng(c, '넓힌 폭', 0, 0.1, 0.01, w, function (x) { w = +x.toFixed(2); draw(); });
+    function draw() { var R = widenR(w), a = sc3(R, F, L), b = sc3(R, NF, NL);
+      o.innerHTML = '모든 경계를 <b>' + w.toFixed(2) + '</b>만큼 바깥으로 넓힘<br>연구실 537장: 맞힘 <b>' + a[0] + '</b> · 틀림 <b>' + a[1] + '</b> · 모름 <b>' + a[2] + '</b>' + bar([[a[0], '#0f8f84', '맞힘'], [a[1], '#c9302c', '틀림'], [a[2], '#b9c0c8', '모름']]) +
+        '처음 보는 화풍 51장: 맞힘 <b>' + b[0] + '</b> · 틀림 <b>' + b[1] + '</b> · 모름 <b>' + b[2] + '</b>' + bar([[b[0], '#0f8f84', '맞힘'], [b[1], '#c9302c', '틀림'], [b[2], '#b9c0c8', '모름']]) +
+        '<table class="small"><tr><th>폭</th>' + WS.map(function (x) { return '<th>' + x + '</th>'; }).join('') + '</tr><tr><td>연구실 맞힘·틀림·모름</td>' + WS.map(function (x) { var r = sc3(widenR(x), F, L); return '<td' + (x === w ? ' style="background:#fff1e6"' : '') + '>' + r.join('·') + '</td>'; }).join('') + '</tr><tr><td>새 화풍</td>' + WS.map(function (x) { var r = sc3(widenR(x), NF, NL); return '<td' + (x === w ? ' style="background:#fff1e6"' : '') + '>' + r.join('·') + '</td>'; }).join('') + '</tr></table>'; }
+    draw();
+  };
+  /* 4-3 예외 규칙 */
+  S.c0s_except = function (h) {
+    var o = out(h), c = ctl(h), on = false, E1 = ['sia', [[0, 0.9, 1.0], [1, -1.0, 0.01]]], g = el('div', null, 'grid'); h.appendChild(g);
+    var b = el('button', '예외 규칙 켜기: IF 밝기 ≥ 0.9 그리고 붉은기 < 0.01 THEN 시아'); b.type = 'button'; b.addEventListener('click', function () { on = !on; b.className = on ? 'on' : ''; draw(); }); c.appendChild(b);
+    function draw() { var R = on ? [E1].concat(D.rules) : D.rules, a = sc3(R, F, L), base = F.map(function (f) { return RC.judge(D.rules, f); }), now = F.map(function (f) { return RC.judge(R, f); }), gain = [], loss = [];
+      F.forEach(function (f, i) { if (base[i] !== now[i]) { if (now[i] === L[i]) gain.push(i); else loss.push(i); } });
+      o.innerHTML = (on ? '예외 규칙 <b>켬</b>' : '예외 규칙 <b>끔</b>(1부 규칙 세 줄)') + ': 맞힘 <b>' + a[0] + '</b> · 틀림 <b>' + a[1] + '</b> · 모름 <b>' + a[2] + '</b>' + bar([[a[0], '#0f8f84', '맞힘'], [a[1], '#c9302c', '틀림'], [a[2], '#b9c0c8', '모름']]) +
+        (on ? '새로 맞힘 <b>' + gain.length + '</b>장(시아) · 새로 틀림 <b>' + loss.length + '</b>장(' + ['moa', 'haru'].map(function (w) { return NM[w] + ' ' + loss.filter(function (i) { return L[i] === w; }).length; }).join(' · ') + ')<br><span class="small">아래 카드: 초록 = 새로 맞힘, 빨강 = 새로 틀림. 규칙이 보는 것은 모자가 아니라 밝기와 붉은기입니다.</span>' : '<span class="small">버튼을 눌러 예외 규칙을 켜 보세요.</span>');
+      g.innerHTML = ''; if (on) gain.concat(loss).forEach(function (i) { var f = el('figure'), im = el('img'); im.src = CARD + D.name[i]; im.style.borderColor = L[i] === now[i] ? '#0f8f84' : '#c9302c'; f.appendChild(im); f.appendChild(el('figcaption', NM[L[i]] + ' → ' + NM[now[i]])); g.appendChild(f); }); }
+    draw();
+  };
+  /* 4-4 퍼지 */
+  S.c0s_fuzzy = function (h) {
+    var svgNS = 'http://www.w3.org/2000/svg', box = el('div'), o = out(h), c = ctl(h), w = 0.01; h.insertBefore(box, o);
+    function mge(x, t, w) { return Math.min(1, Math.max(0, (x - (t - w)) / (2 * w))); } function mlt(x, t, w) { return Math.min(1, Math.max(0, ((t + w) - x) / (2 * w))); }
+    function deg(r, f) { var v = 1; r[1].forEach(function (cn) { if (cn[1] > -0.99) v = Math.min(v, mge(f[cn[0]], cn[1], w)); if (cn[2] < 0.99) v = Math.min(v, mlt(f[cn[0]], cn[2], w)); }); return v; }
+    function fz(f) { var best = null, bv = -1; D.rules.forEach(function (r) { var v = deg(r, f); if (v > bv) { bv = v; best = r[0]; } }); return [bv >= 0.5 ? best : 'unknown', bv]; }
+    rng(c, '부드럽게 할 폭 w', 0.005, 0.03, 0.005, w, function (x) { w = x; draw(); });
+    function draw() { var W = 600, H = 170, x0 = 40, x1 = 580, lo = 0.02, hi = 0.10, X = function (v) { return x0 + (v - lo) / (hi - lo) * (x1 - x0); }, Y = function (m) { return 140 - m * 110; };
+      var hard = 'M' + X(lo) + ',' + Y(0) + ' L' + X(0.06) + ',' + Y(0) + ' L' + X(0.06) + ',' + Y(1) + ' L' + X(hi) + ',' + Y(1), pts = [];
+      for (var v = lo; v <= hi + 1e-9; v += 0.0005) pts.push(X(v).toFixed(1) + ',' + Y(mge(v, 0.06, w)).toFixed(1));
+      var g = '<svg class="flow" viewBox="0 0 ' + W + ' ' + H + '" xmlns="' + svgNS + '"><line x1="' + x0 + '" y1="' + Y(0) + '" x2="' + x1 + '" y2="' + Y(0) + '" stroke="#5c6b7a"/><text x="' + x1 + '" y="' + (Y(0) + 18) + '" font-size="11" text-anchor="end">붉은기</text>' +
+        [0.02, 0.04, 0.06, 0.08, 0.10].map(function (t) { return '<text x="' + X(t) + '" y="' + (Y(0) + 14) + '" font-size="10" text-anchor="middle">' + t.toFixed(2) + '</text>'; }).join('') +
+        '<text x="' + (x0 - 6) + '" y="' + (Y(1) + 4) + '" font-size="10" text-anchor="end">1</text><text x="' + (x0 - 6) + '" y="' + (Y(0) + 4) + '" font-size="10" text-anchor="end">0</text>' +
+        '<path d="' + hard + '" fill="none" stroke="#9aa5b1" stroke-width="2" stroke-dasharray="5 4"/><polyline points="' + pts.join(' ') + '" fill="none" stroke="#e86fa0" stroke-width="3"/>' +
+        [[0.0612, 'f_0019 0.0612'], [0.059, 'f_0375 0.059']].map(function (e, k) { var m = mge(e[0], 0.06, w); return '<circle cx="' + X(e[0]) + '" cy="' + Y(m) + '" r="5" fill="#93651a"/><text x="' + (X(e[0]) + (k ? -8 : 8)) + '" y="' + (Y(m) - 8) + '" font-size="11" text-anchor="' + (k ? 'end' : 'start') + '">' + e[1] + ' → ' + m.toFixed(2) + '</text>'; }).join('') +
+        '<text x="' + X(0.03) + '" y="' + Y(1) + '" font-size="11" fill="#9aa5b1">점선 = 딱 끊는 경계</text><text x="' + X(0.03) + '" y="' + (Y(1) + 16) + '" font-size="11" fill="#e86fa0">분홍 = 퍼지 소속 정도</text></svg>';
+      box.innerHTML = g; var ok = 0, wr = 0, un = 0, amb = 0;
+      F.forEach(function (f, i) { var r = fz(f); if (r[1] > 0 && r[1] < 1) amb++; if (r[0] === 'unknown') un++; else if (r[0] === L[i]) ok++; else wr++; });
+      o.innerHTML = '\'붉은기 ≥ 0.06\'의 소속 정도(폭 ' + w + '): f_0019(0.0612) → <b>' + mge(0.0612, 0.06, w).toFixed(2) + '</b> · f_0375(0.059) → <b>' + mge(0.059, 0.06, w).toFixed(2) + '</b> — 딱 끊으면 1과 0' +
+        '<br>퍼지 판정(가장 큰 정도, 0.5 미만이면 모름): 맞힘 <b>' + ok + '</b> · 틀림 <b>' + wr + '</b> · 모름 <b>' + un + '</b> · 경계 근처(가장 큰 정도가 1 미만) <b>' + amb + '</b>장' +
+        '<br><span class="small">딱 끊는 판정: 맞힘 425 · 틀림 27 · 모름 85. 퍼지는 판정을 거의 바꾸지 않고, 경계 근처 그림을 찾아 줍니다.</span>'; }
+    draw();
+  };
+
+
+  /* ── 5부 ── */
+  var RECIPE = { haru: ['분홍 머리', '정수리 번 2개', '앞머리 가운데 남색 줄', '파란 눈'], sia: ['흑발', '머리 장식 없음', '회색 눈', '작은 은색 귀걸이'], moa: ['베이지 머리', '흰 프릴 머리띠', '왼쪽 귀 위 흰 리본', '호박색 눈'] };
+  var MEAS = { '분홍 머리': true, '흑발': true, '베이지 머리': true };
+  /* 5-1 틀린 27장과 선생님이 보는 표시 */
+  S.c0s_tacit = function (h) {
+    var o = out(h), g = el('div', null, 'grid'), pred = F.map(function (f) { return RC.judge(D.rules, f); }), wr = [], cnt = {};
+    F.forEach(function (f, i) { if (pred[i] !== 'unknown' && pred[i] !== L[i]) { wr.push(i); var k = NM[L[i]] + ' → ' + NM[pred[i]]; cnt[k] = (cnt[k] || 0) + 1; } });
+    function show(i) { var r = RECIPE[L[i]];
+      o.innerHTML = (i == null ? '틀린 그림 <b>' + wr.length + '</b>장: ' + Object.keys(cnt).map(function (k) { return k + ' ' + cnt[k]; }).join(' · ') + '<br><span class="small">카드를 누르면 선생님이 보는 표시가 나옵니다.</span>' :
+        '<b>' + D.name[i] + '</b> · 실제 <b>' + NM[L[i]] + '</b> → 규칙 판정 <b>' + NM[pred[i]] + '</b> · ' + RC.why(D.rules, F[i]) +
+        '<table class="small"><tr><th>선생님이 보는 표시(' + NM[L[i]] + '의 고정값)</th><th>머리 영역 평균색으로 잴 수 있나</th></tr>' + r.map(function (t) { return '<tr><td>' + t + '</td><td>' + (MEAS[t] ? '<span class="pass">잴 수 있음 — 색</span>' : '<span class="fail">잴 수 없음 — 모양·위치</span>') + '</td></tr>'; }).join('') + '<tr><td>"어딘가 그 사람 같음"</td><td><span class="fail">말로도 적기 어려움</span></td></tr></table>'); }
+    wr.forEach(function (i) { var f = el('figure'), im = el('img'); im.src = CARD + D.name[i]; im.style.borderColor = '#c9302c'; im.style.cursor = 'pointer'; im.addEventListener('click', function () { show(i); }); f.appendChild(im); f.appendChild(el('figcaption', NM[L[i]] + ' → ' + NM[pred[i]])); g.appendChild(f); });
+    h.appendChild(g); show(null);
+  };
+  /* 5-2 내 규칙 한 줄 더하기 */
+  S.c0s_addrule = function (h) {
+    var o = out(h), c = ctl(h), who = 'sia', feat = 0, lo = 0.55, hi = 0.75, f2 = 1, hi2 = 0.04, use2 = true, pos = 'bottom';
+    function sel2(label, opts, v0, fn) { var l = el('label', label + ' '), s = el('select'); opts.forEach(function (o2) { var op = el('option', o2[1]); op.value = o2[0]; if (String(o2[0]) === String(v0)) op.selected = true; s.appendChild(op); }); s.addEventListener('change', function () { fn(s.value); }); l.appendChild(s); c.appendChild(l); return s; }
+    var sW = sel2('인물', [['sia', '시아'], ['moa', '모아'], ['haru', '하루']], who, function (v) { who = v; draw(); });
+    var sF = sel2('조건 1', [[0, '밝기'], [1, '붉은기'], [2, '노란기']], feat, function (v) { feat = +v; draw(); });
+    var rL = rng(c, '이상', -0.1, 1, 0.01, lo, function (v) { lo = v; draw(); }), rH = rng(c, '미만', -0.1, 1, 0.01, hi, function (v) { hi = v; draw(); });
+    var cb = el('input'); cb.type = 'checkbox'; cb.checked = use2; var lb2 = el('label'); lb2.appendChild(cb); lb2.appendChild(document.createTextNode(' 그리고 조건 2:')); c.appendChild(lb2); cb.addEventListener('change', function () { use2 = cb.checked; draw(); });
+    var sF2 = sel2('', [[0, '밝기'], [1, '붉은기'], [2, '노란기']], f2, function (v) { f2 = +v; draw(); }); var rH2 = rng(c, '미만', -0.1, 1, 0.01, hi2, function (v) { hi2 = v; draw(); });
+    sel2('넣을 자리', [['bottom', '맨 아래'], ['top', '맨 위']], pos, function (v) { pos = v; draw(); });
+    function preset(a) { who = a.who; feat = a.f; lo = a.lo; hi = a.hi; use2 = a.u; f2 = a.f2; hi2 = a.h2; sW.value = who; sF.value = feat; rL.value = lo; rL.nextSibling.textContent = lo; rH.value = hi; rH.nextSibling.textContent = hi; cb.checked = use2; sF2.value = f2; rH2.value = hi2; rH2.nextSibling.textContent = hi2; draw(); }
+    var b1 = el('button', '예시: 시아의 규칙'); b1.type = 'button'; b1.addEventListener('click', function () { preset({ who: 'sia', f: 0, lo: 0.55, hi: 0.75, u: true, f2: 1, h2: 0.04 }); }); c.appendChild(b1);
+    var b2 = el('button', '예시: 주판봇의 규칙'); b2.type = 'button'; b2.addEventListener('click', function () { preset({ who: 'sia', f: 1, lo: -0.1, hi: 0.03, u: true, f2: 2, h2: 0.02 }); }); c.appendChild(b2);
+    function draw() { var conds = [[feat, lo <= -0.1 ? -1.0 : lo, hi >= 1 ? 1.0 : hi]]; if (use2) conds.push([f2, -1.0, hi2]);
+      var rule = [who, conds], R = pos === 'top' ? [rule].concat(D.rules) : D.rules.concat([rule]), a = sc3(R, F, L), hit = 0, hw = { sia: 0, moa: 0, haru: 0 };
+      F.forEach(function (f, i) { if (RC.match(rule, f)) { hit++; hw[L[i]]++; } });
+      o.innerHTML = '내 규칙: <b>' + ruleTxt(rule) + ' → ' + NM[who] + '</b> (' + (pos === 'top' ? '맨 위' : '맨 아래') + ')<br>이 규칙에 맞는 그림 ' + hit + '장(시아 ' + hw.sia + ' · 모아 ' + hw.moa + ' · 하루 ' + hw.haru + ')' +
+        '<br>판정기 전체: 맞힘 <b>' + a[0] + '</b> · 틀림 <b>' + a[1] + '</b> · 모름 <b>' + a[2] + '</b> (규칙 더하기 전 425 · 27 · 85)' + bar([[a[0], '#0f8f84', '맞힘'], [a[1], '#c9302c', '틀림'], [a[2], '#b9c0c8', '모름']]) +
+        '<span class="small">맞힘 ' + (a[0] - 425 >= 0 ? '+' : '') + (a[0] - 425) + ' · 틀림 ' + (a[1] - 27 >= 0 ? '+' : '') + (a[1] - 27) + ' · 모름 ' + (a[2] - 85 >= 0 ? '+' : '') + (a[2] - 85) + '</span>'; }
+    draw();
+  };
+  /* 5-3 검수 일 나누기 */
+  S.c0s_sort = function (h) {
+    var JOBS = [['그림 파일 크기가 10MB를 넘는지', 'rule', '숫자 하나로 기준을 적을 수 있다'], ['그림 크기가 1600×900인지', 'rule', '가로·세로 숫자 비교'], ['파일 이름이 정한 규칙(cover_p1.webp 등)을 따르는지', 'rule', '글자 모양이 고정되어 있다'],
+      ['캡션에 금지어가 들어 있는지', 'rule', '목록과 글자를 맞춰 보면 된다'], ['머리색이 지정색 범위 안인지', 'rule', '색 숫자의 범위 — 단 조명·흑백에서는 어려워진다(4-1)'], ['그림 속 얼굴이 누구인지', 'learn', '이번 편 내내 규칙으로 다 적지 못했다'],
+      ['표정이 어색한지', 'learn', '사람이 보고 아는 일 — 기준을 숫자로 적기 어렵다'], ['어떤 화풍인지(수채화·셀화·반실사…)', 'learn', '화풍은 무늬와 붓 느낌의 묶음이라 규칙으로 적기 어렵다']];
+    var ans = {}, box = el('div'), o = out(h), c = ctl(h); h.insertBefore(box, o);
+    box.innerHTML = '<table class="small"><tr><th>검수 일</th><th>규칙</th><th>학습</th></tr>' + JOBS.map(function (j, i) { return '<tr><td>' + j[0] + '</td><td><input type="radio" name="sj' + i + '" value="rule"></td><td><input type="radio" name="sj' + i + '" value="learn"></td></tr>'; }).join('') + '</table>';
+    box.querySelectorAll('input').forEach(function (r) { r.addEventListener('change', function () { ans[r.name] = r.value; }); });
+    var b = el('button', '채점'); b.type = 'button'; c.appendChild(b);
+    b.addEventListener('click', function () { var ok = 0, lines = JOBS.map(function (j, i) { var a = ans['sj' + i], good = a === j[1]; if (good) ok++; return (good ? '<span class="pass">✔</span> ' : '<span class="fail">✘</span> ') + j[0] + ' — <b>' + (j[1] === 'rule' ? '규칙' : '학습') + '</b>: ' + j[2]; });
+      o.innerHTML = '맞힌 수 <b>' + ok + '/8</b><br>' + lines.join('<br>'); });
+    o.innerHTML = '일마다 규칙·학습 중 하나를 고르고 채점을 누르세요.';
+  };
+  /* 5-4 기준값을 데이터가 고르게 하기 */
+  S.c0s_learnline = function (h) {
+    var o = out(h), c = ctl(h), t = 0.06, TR = C0SPLIT.tr, TE = C0SPLIT.te, Y = L.map(function (l) { return l === 'haru'; });
+    function acc(ix, th) { var k = 0; ix.forEach(function (i) { if ((F[i][1] >= th) === Y[i]) k++; }); return k / ix.length; }
+    var vals = TR.map(function (i) { return F[i][1]; }).sort(function (a, b) { return a - b; }), best = 0.06, bv = -1;
+    for (var k = 1; k < vals.length; k++) { if (vals[k] === vals[k - 1]) continue; var m = (vals[k] + vals[k - 1]) / 2, a = acc(TR, m); if (a > bv) { bv = a; best = m; } }
+    var r = rng(c, '붉은기 기준값', 0, 0.25, 0.001, t, function (v) { t = v; draw(); });
+    var b = el('button', '데이터가 고르기'); b.type = 'button'; b.addEventListener('click', function () { t = +best.toFixed(4); r.value = t; r.nextSibling.textContent = t.toFixed(3); draw(); }); c.appendChild(b);
+    var b0 = el('button', '사람이 정한 0.06'); b0.type = 'button'; b0.addEventListener('click', function () { t = 0.06; r.value = t; r.nextSibling.textContent = '0.06'; draw(); }); c.appendChild(b0);
+    function draw() { var cnt = { haru: 0, moa: 0, sia: 0 }; F.forEach(function (f, i) { if (f[1] >= t) cnt[L[i]]++; });
+      o.innerHTML = '규칙: <b>붉은기 ≥ ' + t.toFixed(3) + '이면 하루</b> — 학습 ' + TR.length + '장 <b>' + (acc(TR, t) * 100).toFixed(1) + '%</b> · 시험 ' + TE.length + '장 <b>' + (acc(TE, t) * 100).toFixed(1) + '%</b>' +
+        '<br>537장 전체에서 하루라고 한 그림: 하루 ' + cnt.haru + ' · 모아 ' + cnt.moa + ' · 시아 ' + cnt.sia + bar([[cnt.haru, COL.haru, '하루'], [cnt.moa, COL.moa, '모아'], [cnt.sia, COL.sia, '시아']]) +
+        '<span class="small">데이터가 고른 기준값(학습 그림에서 가장 잘 맞음): ' + best.toFixed(4) + ' — 사람이 정한 0.06 대비 시험 ' + ((acc(TE, best) - acc(TE, 0.06)) * 100).toFixed(1) + '%p</span>'; }
+    draw();
+  };
+
   document.querySelectorAll('[data-step]').forEach(function (h) { var f = S[h.dataset.step]; if (f) f(h); });
 })();

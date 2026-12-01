@@ -85,6 +85,53 @@ Xp = _np.stack([_np.asarray(_I.open(os.path.join(R0, 'assets/faces', n)).convert
 g = Xp[:, 8, 38, 1]; La = _np.array(L)
 chk['(38,8) 초록 평균 하루 0.445 · 시아 0.926 · 모아 0.840'] = [round(float(g[La == w].mean()), 3) for w in ('haru', 'sia', 'moa')] == [0.445, 0.926, 0.84]
 
+
+# ── 4부
+NW = d['new']
+Pn = [j(R, x['f']) for x in NW]; okn = sum(p == x['lab'] for p, x in zip(Pn, NW)); unn = Pn.count('unknown')
+chk['새 화풍 38/1/12'] = (okn, 51 - okn - unn, unn) == (38, 1, 12)
+chk['새 화풍 모름 시아 9'] = Counter(x['lab'] for p, x in zip(Pn, NW) if p == 'unknown')['sia'] == 9
+bw = [(x['lab'], p) for p, x in zip(Pn, NW) if x['style'] == 'manga_bw']; chk['흑백 4장 중 모름 2(하루1·모아1)'] = sorted(l for l, p in bw if p == 'unknown') == ['haru', 'moa'] and len(bw) == 4
+def widen(w): return [[r[0], [[c[0], c[1] - w if c[1] > -0.99 else c[1], c[2] + w if c[2] < 0.99 else c[2]] for c in r[1]]] for r in R]
+def s3(rs, FF, LL):
+    P_ = [j(rs, f) for f in FF]; o = sum(p == l for p, l in zip(P_, LL)); u = P_.count('unknown'); return (o, len(FF) - o - u, u)
+NFv = [x['f'] for x in NW]; NLv = [x['lab'] for x in NW]
+chk['넓히기 0.01·0.02·0.04'] = (s3(widen(0.01), F, L), s3(widen(0.02), F, L), s3(widen(0.04), F, L)) == ((433, 27, 77), (436, 38, 63), (369, 157, 11))
+chk['넓히기 새 화풍 0.01·0.02·0.04'] = (s3(widen(0.01), NFv, NLv), s3(widen(0.02), NFv, NLv), s3(widen(0.04), NFv, NLv)) == ((41, 2, 8), (35, 11, 5), (23, 27, 1))
+E1 = ['sia', [[0, 0.9, 1.0], [1, -1.0, 0.01]]]
+chk['예외 규칙 433/37/67'] = s3([E1] + R, F, L) == (433, 37, 67) and s3(R + [E1], F, L) == (433, 37, 67)
+chk['예외 새 틀림 모아7·하루3'] = Counter(L[i] for i in range(537) if m(E1, F[i]) and L[i] != 'sia') == Counter({'moa': 7, 'haru': 3})
+chk['f_0019 0.0612 · f_0375 0.059'] = (d['name'][16], round(F[16][1], 4), d['name'][363], round(F[363][1], 3)) == ('f_0019.webp', 0.0612, 'f_0375.webp', 0.059)
+chk['소속 0.56 · 0.45'] = (round((0.0612 - 0.05) / 0.02, 2), round((0.059 - 0.05) / 0.02, 2)) == (0.56, 0.45)
+def mge(x, t, w): return min(1, max(0, (x - (t - w)) / (2 * w)))
+def mlt(x, t, w): return min(1, max(0, ((t + w) - x) / (2 * w)))
+def deg(r, f, w):
+    v = 1
+    for c in r[1]:
+        if c[1] > -0.99: v = min(v, mge(f[c[0]], c[1], w))
+        if c[2] < 0.99: v = min(v, mlt(f[c[0]], c[2], w))
+    return v
+def fz(f, w):
+    best, bv = None, -1
+    for r in R:
+        v = deg(r, f, w)
+        if v > bv: bv, best = v, r[0]
+    return (best if bv >= 0.5 else 'unknown'), bv
+for w_, exp in ((0.01, (425, 27, 85, 29)), (0.02, (424, 28, 85, 112))):
+    P_ = [fz(f, w_) for f in F]; o = sum(p[0] == l for p, l in zip(P_, L)); u = sum(p[0] == 'unknown' for p in P_); a = sum(1 for p in P_ if 0 < p[1] < 1)
+    chk[f'퍼지 w={w_}'] = (o, 537 - o - u, u, a) == exp
+# ── 5부
+P0 = [j(R, f) for f in F]
+chk['틀림 27 구성'] = Counter((l, p) for l, p in zip(L, P0) if p != l and p != 'unknown') == Counter({('sia', 'moa'): 12, ('haru', 'moa'): 9, ('haru', 'sia'): 3, ('moa', 'sia'): 2, ('sia', 'haru'): 1})
+SR = ['sia', [[0, 0.55, 0.75], [1, -1.0, 0.04]]]; JR = ['sia', [[1, -1.0, 0.03], [2, -1.0, 0.02]]]
+chk['시아 규칙 472/32/33 · 주판봇 480/54/3'] = (s3(R + [SR], F, L), s3(R + [JR], F, L)) == ((472, 32, 33), (480, 54, 3))
+import numpy as _n
+Fa = _n.array(F); y_ = _n.array([l == 'haru' for l in L]); idx_ = _n.random.default_rng(0).permutation(537); tr_, te_ = idx_[:269], idx_[269:]
+v_ = _n.unique(Fa[tr_, 1]); mids = (v_[1:] + v_[:-1]) / 2; accs = [((Fa[tr_, 1] >= t) == y_[tr_]).mean() for t in mids]; bt = mids[int(_n.argmax(accs))]
+chk['데이터 기준값 0.148 · 학습 92.9 · 시험 94.0'] = (round(bt, 3), round(max(accs) * 100, 1), round(((Fa[te_, 1] >= bt) == y_[te_]).mean() * 100, 1)) == (0.148, 92.9, 94.0)
+chk['사람 0.06 · 학습 71.7 · 시험 78.0'] = (round(((Fa[tr_, 1] >= 0.06) == y_[tr_]).mean() * 100, 1), round(((Fa[te_, 1] >= 0.06) == y_[te_]).mean() * 100, 1)) == (71.7, 78.0)
+chk['0.148: 하루 149 · 모아 8'] = Counter(_n.array(L)[Fa[:, 1] >= bt]) == Counter({'haru': 149, 'moa': 8})
+
 bad = [k for k, v in chk.items() if not v]
 for k, v in chk.items(): print('✔' if v else '✘', k)
 sys.exit(1 if bad else 0)
