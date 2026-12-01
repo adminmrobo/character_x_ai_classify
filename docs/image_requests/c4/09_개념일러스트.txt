@@ -1,0 +1,77 @@
+# 대화 09 · 개념 일러스트 · 6장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png, fruitfly_sprites_6.png, moa_anime_base.png, moa_sheet.png, jupanbot_ref_genspark_v0.png
+
+==================== il_01.webp (개념 일러스트 · 1부)
+그림 설명: 하루가 화이트보드에 포스트잇 여섯 장을 순서대로 붙이는 장면
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a bright inspection line in the lab: a conveyor of picture cards, whiteboards with colored sticky notes, tool racks, and red approval stamps; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: Haru arranging six colored sticky notes in a row on a whiteboard
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== il_02.webp (개념 일러스트 · 2부)
+그림 설명: 하루가 도구 다섯 개를 공구함에 정리하는 장면
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a bright inspection line in the lab: a conveyor of picture cards, whiteboards with colored sticky notes, tool racks, and red approval stamps; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: Haru organizing five instruments on a tool rack
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== il_03.webp (개념 일러스트 · 3부)
+그림 설명: 초파리가 돋보기와 설정집으로 두 번 확인하는 장면
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a bright inspection line in the lab: a conveyor of picture cards, whiteboards with colored sticky notes, tool racks, and red approval stamps; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the Fruit Fly checking a card with a magnifier then with a sketchbook
+Characters:
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== il_04.webp (개념 일러스트 · 4부)
+그림 설명: 모아가 두꺼운 검수 기록철에서 틀린 쪽지를 발견하는 장면
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a bright inspection line in the lab: a conveyor of picture cards, whiteboards with colored sticky notes, tool racks, and red approval stamps; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: Moa flipping through a thick binder and spotting a wrong note
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== il_05.webp (개념 일러스트 · 5부)
+그림 설명: 주판봇이 삭제 레버를 당기려는 순간 하루가 승인 도장을 내미는 장면
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a bright inspection line in the lab: a conveyor of picture cards, whiteboards with colored sticky notes, tool racks, and red approval stamps; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: AbaBot about to pull a red lever while Haru offers a stamp pad
+Characters:
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== il_06.webp (개념 일러스트 · 6부)
+그림 설명: 두 작업실 창구 사이로 그림 카드와 고칠 점 쪽지가 오가는 장면
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a bright inspection line in the lab: a conveyor of picture cards, whiteboards with colored sticky notes, tool racks, and red approval stamps; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: cards and notes passing through a window between two rooms
+Characters:
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+  - three small dark navy silhouette judges with white dot eyes (one with a pink side-ponytail bow, one with a beret and teal round glasses, one with a cat-ear hood and yellow pompoms)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
