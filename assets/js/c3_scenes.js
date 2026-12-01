@@ -1,6 +1,6 @@
 /* 분류편 3 · 강화학습 — 무엇부터 물어보고, 어떤 순서로 검수할까. 새로 작성. 자료: C2(특징·판별기), C3(빌드 때 실험) */
 (function () {
-  var D = C2, Z = D.z, Y = D.y, n = D.n, TE = D.te, NM = D.names, CARD = '../../assets/cards_a/', MOS = '../../assets/refs_mosaic/';
+  var D = C2, Z = D.z, Y = D.y, n = D.n, TE = D.te, NM = D.names, CARD = '../assets/cards_a/', MOS = '../assets/refs_mosaic/';
   var KO = { haru: '하루', sia: '시아', moa: '모아', doctor: '박사', fly: '초파리', bot: '주판봇', judges: '평가단' };
   var COL = { haru: '#e86fa0', sia: '#2b2f3a', moa: '#c9a77a', doctor: '#0f8f84', fly: '#2458d6', bot: '#b08900', judges: '#7a4fb5' };
   var lo = [9, 9, 9], hi = [-9, -9, -9]; Z.forEach(function (z) { for (var j = 0; j < 3; j++) { lo[j] = Math.min(lo[j], z[j]); hi[j] = Math.max(hi[j], z[j]); } });

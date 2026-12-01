@@ -1,6 +1,6 @@
 /* 분류편 5 · 자기 개선 — 자기 판정만 믿으면. 새로 작성. 자료: C2(특징), C5(빌드 때 돌린 가짜 이름표 세대 실험, 씨앗 5개 평균) */
 (function () {
-  var D = C2, E = C5, Z = D.z, NM = E.names, TEI = E.te, YT = E.y, CARD = '../../assets/cards_a/';
+  var D = C2, E = C5, Z = D.z, NM = E.names, TEI = E.te, YT = E.y, CARD = '../assets/cards_a/';
   var KO = { haru: '하루', sia: '시아', moa: '모아', doctor: '박사', fly: '초파리', bot: '주판봇', judges: '평가단' };
   var COL = { haru: '#e86fa0', sia: '#2b2f3a', moa: '#c9a77a', doctor: '#0f8f84', fly: '#2458d6', bot: '#b08900', judges: '#7a4fb5' };
   var lo = [9, 9, 9], hi = [-9, -9, -9]; Z.forEach(function (z) { for (var j = 0; j < 3; j++) { lo[j] = Math.min(lo[j], z[j]); hi[j] = Math.max(hi[j], z[j]); } });

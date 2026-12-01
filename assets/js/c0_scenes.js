@@ -1,6 +1,6 @@
 /* 분류편 0 · 규칙으로 가르기 — 3D 규칙 상자 장면과 연습장. 새로 작성. RuleCore(rule_core.js) 사용 */
 (function () {
-  var RC = RuleCore, D = RC.D, F = D.f, L = D.lab, n = F.length, P3 = F.map(RC.to3), CARD = '../../assets/faces/', NEWC = '../../assets/faces_new/';
+  var RC = RuleCore, D = RC.D, F = D.f, L = D.lab, n = F.length, P3 = F.map(RC.to3), CARD = '../assets/faces/', NEWC = '../assets/faces_new/';
   var NF = D.new.map(function (x) { return x.f; }), NL = D.new.map(function (x) { return x.lab; });
   var rc = Space3D.rng(3), CS = {}; while (Object.keys(CS).length < 140) CS[Math.floor(rc() * n)] = 1;
   var BOXC = { haru: '#e86fa0', sia: '#2b2f3a', moa: '#b08900' };

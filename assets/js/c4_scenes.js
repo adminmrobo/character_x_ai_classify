@@ -1,7 +1,7 @@
 /* 분류편 4 · 에이전트 — 검수 에이전트. 새로 작성. 자료: C2(특징·판별기·검출기), C4(검수 시험 묶음 80장)
    언어 모델을 부르지 않는다. 흐름은 코드(정해진 순서)로, 판단은 분류 2의 판별기·검출기와 이웃 찾기로 한다. */
 (function () {
-  var D = C2, Z = D.z, Y = D.y, n = D.n, TE = D.te, NM = D.names, CARD = '../../assets/cards_a/', MOS = '../../assets/refs_mosaic/';
+  var D = C2, Z = D.z, Y = D.y, n = D.n, TE = D.te, NM = D.names, CARD = '../assets/cards_a/', MOS = '../assets/refs_mosaic/';
   var KO = { haru: '하루', sia: '시아', moa: '모아', doctor: '박사', fly: '초파리', bot: '주판봇', judges: '평가단' };
   var B = C4.batch, NB = B.length;
   var lo = [9, 9, 9], hi = [-9, -9, -9]; Z.forEach(function (z) { for (var j = 0; j < 3; j++) { lo[j] = Math.min(lo[j], z[j]); hi[j] = Math.max(hi[j], z[j]); } });

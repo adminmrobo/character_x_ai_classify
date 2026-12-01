@@ -1,6 +1,6 @@
 /* 분류편 2 · 지도학습 — 판별기 만들기. 3D 장면과 연습장. 새로 작성. 자료: C2(c2_data.js), RULE_DATA(4부 나무) */
 (function () {
-  var D = C2, Z = D.z, Y = D.y, n = D.n, TE = D.te, NM = D.names, CARD = '../../assets/cards_a/', MOS = '../../assets/refs_mosaic/';
+  var D = C2, Z = D.z, Y = D.y, n = D.n, TE = D.te, NM = D.names, CARD = '../assets/cards_a/', MOS = '../assets/refs_mosaic/';
   var KO = { haru: '하루', sia: '시아', moa: '모아', doctor: '박사', fly: '초파리', bot: '주판봇', judges: '평가단' };
   var COL = { haru: '#e86fa0', sia: '#2b2f3a', moa: '#c9a77a', doctor: '#0f8f84', fly: '#2458d6', bot: '#b08900', judges: '#7a4fb5', not: '#9aa5b1' };
   var ZR = D.refs.z, RC = D.refs.card;
@@ -89,7 +89,7 @@
     var FF = RD.f, LL = RD.lab, tr = []; FF.forEach(function (f, i) { if (!te[i]) tr.push(i); });
     function draw() { var t = cart(FF, LL, tr, 0, depth, 3), okT = 0, okS = 0, nT = 0, nS = 0; FF.forEach(function (f, i) { var ok = pred(t, f) === LL[i]; if (te[i]) { nS++; if (ok) okS++; } else { nT++; if (ok) okT++; } });
       var LF = leaves(t, [-1, -1, -1], [2, 2, 2], []), rs = RuleCore.score(RD.rules, FF, LL);
-      g.sp.items = FF.map(function (f, i) { return { p: RuleCore.to3(f), img: '../../assets/faces/' + RD.name[i], card: i % 5 === 0, color: RuleCore.WHO[LL[i]][1], r: 3, op: 0.7, ring: pred(t, f) !== LL[i] ? '#c9302c' : null }; });
+      g.sp.items = FF.map(function (f, i) { return { p: RuleCore.to3(f), img: '../assets/faces/' + RD.name[i], card: i % 5 === 0, color: RuleCore.WHO[LL[i]][1], r: 3, op: 0.7, ring: pred(t, f) !== LL[i] ? '#c9302c' : null }; });
       g.sp.extras = function (api, layer) { if (layer === 'front') LF.forEach(function (lf) { RuleCore.drawBox(api, [lf.lab, [[0, lf.lo[0], lf.hi[0]], [1, lf.lo[1], lf.hi[1]], [2, lf.lo[2], lf.hi[2]]]], { haru: '#e86fa0', sia: '#2b2f3a', moa: '#b08900' }[lf.lab]); }); }; g.sp.render();
       g.out.innerHTML = '깊이 <b>' + depth + '</b> · 잎 ' + LF.length + '개 · 훈련 <b>' + pct(okT / nT) + '</b> · 시험 <b>' + pct(okS / nS) + '</b> — 분류 0의 사람이 쓴 규칙: 537장 중 ' + rs.ok + '장(' + pct(rs.ok / rs.n) + ', 모름 ' + rs.unknown + ')' +
         '<br><span class="small">' + treeText(t) + '</span>'; }

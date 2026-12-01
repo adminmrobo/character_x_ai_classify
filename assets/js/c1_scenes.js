@@ -1,6 +1,6 @@
 /* 분류편 1 · 3D 장면 — 참고 그림 567장(REFS). 카드는 모자이크 그림만 쓴다. */
 (function () {
-  var I = REFS.items, N = I.length, CARD = '../../assets/refs_mosaic/';
+  var I = REFS.items, N = I.length, CARD = '../assets/refs_mosaic/';
   var COL = ['#2458d6', '#e8590c', '#0f8f84', '#9c36b5', '#c9302c', '#b08900', '#5c6b7a', '#d6336c', '#2b8a3e', '#1098ad', '#7048e8', '#a0522d'];
   var rc = Space3D.rng(3), CARDSET = {}; while (Object.keys(CARDSET).length < 160) CARDSET[Math.floor(rc() * N)] = 1;
   var RES = I.map(function (x) { return [x.z[0] * 0.95, x.z[1] * 0.95, x.z[2] * 0.95]; }), PX = I.map(function (x) { return x.px; });
