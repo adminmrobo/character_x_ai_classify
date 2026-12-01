@@ -1,0 +1,42 @@
+# 대화 20 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png, R325.jpg, R442.jpg, sia_anime_base.png, sia_sheet.png, R423.jpg
+
+==================== g4_24.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R325의 구도·포즈·화풍 — 흰 배경 앞에서 치마 끝을 살짝 잡고 웃으며 서 있는 여성 전신 그림
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R325.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니메이션 셀 채색, 깔끔한 가는 선, 밝은 파스텔 톤, 그림자는 단순한 2단계
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인, 화면 중앙 배치, 세로로 긴 전신 비율 / 눈높이, 전신 / 정면으로 똑바로 서서 양손으로 치마 끝을 살짝 들어 올림, 다리를 가볍게 모음 / 입을 다문 채 부드럽게 웃음, 볼에 홍조 / 아무것도 없는 흰 배경 / 앞쪽에서 오는 고른 빛, 밝고 화사한 분위기 / 소품: 민트색 코르셋 원피스, 흰 프릴 페티코트, 흰색 분리형 긴 소매, 파란 구슬 머리 장식, 파란 스트랩 샌들 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g4_25.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R442의 구도·포즈·화풍 — 같은 붉은 머리 여성 인물의 헤어스타일 9종을 3x3 격자로 정리한 설정 시트
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R442.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니풍 셀 채색, 깔끔한 가는 선, 머리카락에 선명한 붉은 그라데이션, 밝고 채도 높은 색
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로형 3x3 격자에 흉상 9개, 컷마다 원형 삽화로 옆·뒷모습을 보여 주고 아래에 영문 이름표를 단다 / 눈높이 정면, 상반신(흉상) 거리, 원형 삽화는 옆·뒤 시점 / 모두 정면을 보고 서서 어깨를 편 흉상 자세, 큰 몸짓 없음 / 컷마다 다름(활짝 웃음, 윙크, 은은한 미소, 홍조, 놀람, 무표정) / 연한 크림색 단색 배경 / 정면에서 오는 평면적이고 부드러운 빛, 밝고 화사한 분위기 / 소품: 검은 리본, 머리끈 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g4_26.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R423의 구도·포즈·화풍 — 같은 은발 여성 인물의 다양한 표정을 흑백 만화 컷과 애니메이션 캡처로 모은 3x3 얼굴 클로즈업 모음
+
+Illustration, square 1:1.
+Use the attached reference image 'R423.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 흑백 만화(가는 선, 촘촘한 머리카락 선, 스크린톤 홍조)와 애니메이션 셀화(옅은 파랑 계열, 눈가 어두운 그림자 연출)를 섞음
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 정사각 3x3 격자 9컷, 컷마다 인물 1명이 화면 중앙을 가득 채움 / 대부분 눈높이, 일부는 살짝 아래 또는 위에서 봄. 얼굴~어깨 클로즈업 / 고개 기울이기, 검지를 입술에 대는 쉿 몸짓, 목도리를 양손으로 움켜쥠, 손으로 입가 가리기, 손등을 턱에 댐, 앞으로 몸을 기울여 노려봄 / 능청스러운 미소, 눈가에 그림자가 진 째려봄과 삐침, 깜짝 놀람, 장난스러운 윙크, 위압감 있는 무표정, 부끄러워 붉어진 얼굴 / 흰 만화 여백, 푸른 벽, 건물 외벽(흐림) / 만화 컷은 평면적인 밝은 빛. 애니 컷은 푸른 저녁빛이고 눈 위로 그림자를 드리워 위압감을 줌. 한 컷은 따뜻한 낮빛 / 소품: 머리 리본, 체크무늬 목도리, 니트 소매 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

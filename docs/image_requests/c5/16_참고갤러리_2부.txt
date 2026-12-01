@@ -1,0 +1,16 @@
+# 대화 16 · 참고 갤러리 · 1장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, R149.jpg
+
+==================== g2_15.webp (참고 갤러리 · 2부)
+그림 설명: 참고 R149의 구도·포즈·화풍 — 같은 여성 인물의 여러 각도 얼굴을 모은 캐릭터 시트
+
+Illustration, wide 16:9.
+Use the attached reference image 'R149.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니메이션풍 셀 채색, 연필 느낌의 가는 검은 선, 옅은 파스텔 색, 그림자는 최소한
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 왼쪽에 큰 상반신 1컷, 오른쪽에 얼굴 4컷 격자, 왼쪽 가장자리에 작은 색 견본 1컷, 가로로 긴 화면 / 큰 컷은 아래에서 올려다봄, 작은 컷은 내려다봄·옆모습·정면·올려다봄을 섞음, 상반신과 얼굴 위주 / 고개를 들거나 숙이거나 옆으로 돌린 각도 연구, 큰 컷은 턱을 들고 어깨를 편 자세 / 무심하고 담담함, 졸린 듯한 눈, 한 컷은 옅은 미소, 한 컷은 살짝 뾰로통함 / 흰 단색, 작은 견본 컷만 하늘색 / 흰 배경에 고르게 퍼진 부드러운 빛, 턱 아래와 목에만 옅은 그림자 / 소품: 붉은 막대 모양 귀걸이, 금색 테두리 짧은 망토, 검은 벨트, 줄무늬 안감 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

@@ -1,0 +1,42 @@
+# 대화 18 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, R410.jpg, moa_anime_base.png, moa_sheet.png, R167.jpg, R417.jpg
+
+==================== g3_19.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R410의 구도·포즈·화풍 — 짙은 파란 머리의 한 여성 인물이 다양한 표정을 짓는 애니메이션 장면 9컷 모음
+
+Illustration, square 1:1.
+Use the attached reference image 'R410.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): TV 애니메이션 셀화, 깔끔한 선, 머리카락의 푸른 단색 명암과 하이라이트, 개그 컷에서 데포르메 눈
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 3x3 격자, 정사각형 컷 9개에 한 인물을 각각 얼굴 중심으로 배치 / 대체로 눈높이, 일부 약간 아래·위에서 본 각도, 얼굴~상반신 클로즈업 / 고개 기울이기, 몸을 숙이기, 얼굴 앞으로 내밀기, 가방끈 잡기 등 일상적인 움직임 / 눈 감은 미소, 활짝 웃음, 찡그린 의심, 당황한 큰 눈, 시큰둥함, 입 벌린 웃음 등 감정 폭이 넓음 / 하늘, 나무 숲, 건물 외벽, 철제 계단 등 학교 주변 야외 / 주로 낮의 자연광, 밝은 하늘빛 컷과 그늘진 녹색·실내 컷이 섞임, 일부 강한 측광 / 소품: 셔츠와 리본 타이, 가방끈, 난간·계단 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g3_20.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R167의 구도·포즈·화풍 — 분홍 트윈테일 여성이 단색 배경 앞에서 뒷짐을 지고 미소 짓는 전신 서 있는 그림
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R167.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니메이션풍 셀 채색에 부드러운 그라데이션, 가는 선화, 머리카락과 구두의 광택 강조, 파스텔톤
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인 중앙 배치, 세로로 매우 긴 화면, 머리부터 신발까지 전신 / 눈높이에서 살짝 위, 전신 / 똑바로 선 채 양손을 등 뒤로 모음, 다리를 모으고 고개를 살짝 기울임 / 눈을 가늘게 뜬 부드럽고 상냥한 미소 / 민트색 단색 배경, 바닥 그림자만 있음 / 왼쪽 위에서 오는 부드러운 빛, 오른쪽 아래로 그림자, 밝고 차분한 분위기 / 소품: 리본 머리끈, 초커, 리본 넥타이, 로퍼 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g3_21.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R417의 구도·포즈·화풍 — 상자 위에 앉아 다리를 꼬고 담배를 든 무심한 표정의 여성, 아래에서 올려다본 구도
+
+Illustration, vertical 2:3.
+Use the attached reference image 'R417.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 깔끔한 셀 채색 기반 애니풍 일러스트, 가는 선화, 스타킹과 가죽의 광택을 강조한 부드러운 그라데이션
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로로 긴 화면, 인물 1명 중앙 배치. 앞으로 내민 다리가 화면을 크게 채움. 왼쪽 위에 다리를 꼰 모습을 확대한 작은 컷 삽입 / 아래에서 올려다봄, 전신, 원근이 강해 다리가 크게 보임 / 쌓인 상자에 걸터앉아 한쪽 무릎을 들어 발을 앞으로 내밂. 한 손은 상자를 짚고 다른 손은 담배를 든 채 옆으로 벌림. 부츠 한 짝은 벗겨져 바닥에 놓임 / 무표정하고 시큰둥함, 살짝 언짢은 기색(머리 위 엉킨 선 기호) / 무지 흰 배경, 바닥 그림자만 있음 / 흰 배경의 고른 정면광, 오른쪽 아래로 긴 그림자, 밝고 깨끗한 분위기 / 소품: 가죽 재킷, 초커, 검은 스타킹(찢어진 부분), 흰 롱부츠, 쌓인 플라스틱 상자, 벨트 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
