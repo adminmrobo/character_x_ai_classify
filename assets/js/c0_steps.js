@@ -239,7 +239,7 @@
     side.innerHTML = '<span class="small">열지도: 그 점 하나로 가장 잘 맞힐 때의 학습 맞힌 비율(' + (mn * 100).toFixed(0) + '% 어두움 ~ ' + (mx * 100).toFixed(0) + '% 밝음)<br>주황 = 기계가 고른 점 · 청록 = 1부의 머리 영역</span>';
     var g = el('div', null, 'grid'); P.test_idx.slice(0, 12).forEach(function (i) { var f = el('figure'), c2 = el('canvas'); c2.width = 40; c2.height = 40; var im = new Image(); im.onload = function () { var q = c2.getContext('2d'); q.drawImage(im, 0, 0, 40, 40); q.strokeStyle = '#e8590c'; q.lineWidth = 1; q.strokeRect(P.pixel[0] - 1.5, P.pixel[1] - 1.5, 3, 3); }; im.src = CARD + D.name[i]; f.appendChild(c2); f.appendChild(el('figcaption', NM[L[i]])); g.appendChild(f); }); h.appendChild(g);
     var r = P.res;
-    o.innerHTML = '기계가 고른 규칙: <b>점 (' + P.pixel[0] + ', ' + P.pixel[1] + ')의 ' + P.chname + ' ' + (P.dir < 0 ? '<' : '≥') + ' ' + P.t + '이면 하루</b> — 후보 최대 4,800 × ' + P.ntr + ' 중에서 학습 그림으로 고름' +
+    o.innerHTML = '기계가 고른 규칙: <b>점 (' + P.pixel[0] + ', ' + P.pixel[1] + ')의 ' + P.chname + ' ' + (P.dir < 0 ? '<' : '≥') + ' ' + P.t + '이면 하루</b> — 후보 최대 4,800 × ' + (P.ntr - 1) + ' = ' + (4800 * (P.ntr - 1)).toLocaleString() + '개 중에서 학습 그림으로 고름' +
       '<table class="small"><tr><th>규칙</th><th>학습 ' + P.ntr + '장</th><th>시험 ' + P.nte + '장</th></tr><tr><td>점 하나 규칙(기계가 고름)</td><td>' + r.pix.train + '%</td><td><b>' + r.pix.test + '%</b></td></tr><tr><td>머리 영역 붉은기 ≥ 0.06(1부, 사람이 고름)</td><td>' + r.reg.train + '%</td><td><b>' + r.reg.test + '%</b></td></tr><tr><td>아무것도 안 보고 \'하루 아님\'</td><td>—</td><td>' + P.base + '%</td></tr></table>' +
       '<span class="small">아래 카드: 시험 그림 몇 장과 기계가 고른 점(주황). 하루 그림에서는 번·머리카락, 다른 그림에서는 대개 흰 배경에 놓입니다.</span>';
   };
