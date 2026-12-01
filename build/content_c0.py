@@ -57,3 +57,7 @@ EP = dict(
        steps=[("규칙 작성대", "기준값 정하기 → 15/18"), ("충돌 해결대", "조건 더하기 → 충돌 0"), ("폭발 계산기", "'상관없음'으로 넓히기 → 50%"), ("예외 진단 데스크", "원인 고르기 → 5/5")],
        illust=["연구실 작업대 네 곳에서 하루·시아·모아·초파리가 각자 작업하는 장면"], code="연습장 계산을 노트북으로"),
  ])
+
+# 1부 본문(기준 페이지)
+import content_c0_p1 as _P1
+EP["parts"][0].update(goals=_P1.GOALS, points=_P1.POINTS, steps_rich=_P1.STEPS, steps_js="c0_steps.js", eval=_P1.EVAL, summary=_P1.SUMMARY, next=_P1.NEXT, kg=_P1.KG, bib=_P1.BIB)
