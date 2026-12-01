@@ -1,0 +1,43 @@
+# 대화 11 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, R151.jpg, moa_anime_base.png, moa_sheet.png, doctor_sheet.png, R169.jpg, R357.jpg
+
+==================== g1_01.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R151의 구도·포즈·화풍 — 아래에서 올려다본 구도의 SD 캐릭터가 시큰둥한 반쯤 감은 눈으로 위를 바라보는 짤 그림
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R151.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): SD(치비) 개그 만화체 셀 채색, 굵고 일정한 검은 외곽선, 단순한 2단 명암, 파스텔 톤 색감
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인, 얼굴과 상반신이 화면 아래쪽을 크게 채우고 위쪽은 하늘색 여백, 왼쪽 위에 말줄임표 효과, 거의 정사각형 비율 / 아래에서 올려다봄(강한 로우앵글), 얼굴~어깨 클로즈업 / 고개를 뒤로 젖혀 턱을 들고 위를 바라봄, 몸은 살짝 비스듬함 / 반쯤 감긴 눈에 무심하고 시큰둥한 표정, 아무 감흥 없는 무표정 개그 / 단색 하늘색 배경(SNS 게시물 화면 캡처 안에 있음) / 위쪽에서 오는 부드러운 정면광, 턱 아래 연한 그림자, 밝고 가벼운 분위기 / 소품: 물방울 모양 붉은 귀걸이, 금색 테두리 흰 코트, 붉은 보석 단추, 말줄임표 효과 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g1_02.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R169의 구도·포즈·화풍 — 게임에 몰두한 남성 뒤로 여성이 머리를 넘기며 서 있는 대비 장면
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R169.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 실사 사진(휴대폰 촬영), 약간 흐린 화질, 차분한 실내색에 보라·초록 게임 화면이 강조
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 좌측 대형 모니터, 우측 전경에 뒷모습 남성, 중경에 서 있는 여성, 세로 화면, 상단 자막 띠 / 앉은 사람 어깨 높이의 약간 위, 남성 뒤통수 근접 + 여성 무릎 위까지 / 남성은 헤드폰을 쓰고 마우스를 잡은 채 화면 응시, 여성은 한 손으로 귀 옆 머리를 넘기며 옆을 봄 / 여성은 무심하고 살짝 놀란 듯한 얼굴, 남성은 표정 안 보임(몰입) / 나무 질감 벽의 PC방·게임 공간 / 실내 형광등 위주의 평평한 빛, 모니터와 PC 케이스의 초록 발광 / 소품: 게이밍 모니터, 헤드폰, 마우스, PC 케이스(초록 LED), 줄무늬 넥타이, 벽 스위치 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g1_03.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R357의 구도·포즈·화풍 — 한쪽 무릎을 꿇고 저격총을 겨누는 여성 1인 게임 홍보 일러스트
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R357.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 고품질 애니 셀 채색, 깔끔한 선화, 부드러운 그라데이션, 흰 바탕에 녹색 포인트
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인 중앙 배치, 세로로 긴 화면, 대각선 녹색 띠 위에 인물과 총이 대각선으로 놓임 / 약간 위에서, 전신 / 한쪽 무릎을 꿇고 앉음, 양손으로 총을 대각선으로 들어 앞으로 겨눔, 고개를 살짝 기울임 / 차분하고 집중한 눈빛, 입을 살짝 벌림, 볼이 약간 붉음 / 모눈 흰 바탕, 대각선 녹색 띠, 인물 확대 이미지를 흐린 녹색으로 겹침 / 앞쪽 위에서 오는 고른 빛, 밝고 깨끗한 분위기 / 소품: 헤드셋 마이크, 체인 머리장식, 징 박힌 초커, 구슬 팔찌, 손가락 없는 장갑, 벨트와 체인 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

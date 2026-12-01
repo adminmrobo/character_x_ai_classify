@@ -1,0 +1,29 @@
+# 대화 13 · 참고 갤러리 · 2장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, R009.jpg, moa_anime_base.png, moa_sheet.png, R304.jpg
+
+==================== g1_07.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R009의 구도·포즈·화풍 — 창가에 손을 짚고 어깨 너머로 돌아보며 미소 짓는 긴 흑발 여성
+
+Illustration, vertical 2:3.
+Use the attached reference image 'R009.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니메이션 셀 채색, 깔끔한 선, 머리카락의 강한 광택, 남색 위주의 차분한 색
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로 화면에 1인을 중앙 배치, 오른쪽 창과 왼쪽 벽이 인물을 감싸는 구도 / 눈높이보다 약간 낮음, 비스듬한 뒷모습, 허벅지 위까지 보이는 거리 / 등을 돌린 채 상체를 틀어 뒤돌아봄, 한 손을 창틀에 짚음 / 부드럽고 차분한 미소, 시선은 관찰자 쪽 / 밝은 창이 있는 실내 벽면, 교실풍 / 창으로 들어오는 밝은 역광 낮빛, 실내는 부드러운 그림자 / 소품: 창문, 창틀 선반 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g1_08.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R304의 구도·포즈·화풍 — 창가 바닥에 무릎 꿇고 앉아 위를 올려다보며 미소 짓는 긴 금발 여성
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R304.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 반실사풍 애니 셀 채색, 가는 선, 머리카락·스타킹 광택 하이라이트, 따뜻한 색감
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인 중앙 배치, 세로로 긴 화면, 인물이 화면 대부분을 차지 / 위에서 내려다봄, 머리부터 무릎까지 / 바닥에 무릎 꿇고 앉아 두 손을 몸 옆 바닥에 짚고 고개를 들어 정면을 봄 / 입을 다문 잔잔한 미소, 볼 홍조, 부드러운 시선 / 고층 빌딩이 보이는 큰 유리창, 대리석 타일 바닥의 실내 / 뒤쪽 창에서 들어오는 밝은 역광, 머리 가장자리 빛번짐, 바닥 반사광, 화사한 분위기 / 소품: 목걸이, 귀걸이, 빨간 리본, 벨트, 화분, 서랍장 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

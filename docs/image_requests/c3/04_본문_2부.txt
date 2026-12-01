@@ -1,0 +1,66 @@
+# 대화 04 · 본문 · 6장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: fruitfly_sprites_6.png, jupanbot_ref_genspark_v0.png, haru_anime_base.png, haru_sheet.png
+
+==================== s2_1.webp (본문 · 2부)
+그림 설명: 레버 세 개, 어디가 이득인지 모른다
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a game training ground and an inspection line — slot machines with blank screens, conveyor belts of picture cards, score boards with dots only (no text, no numbers); calm cool colors on a white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: three slot machines with different colored levers and blank screens; AbaBot and the Fruit Fly stand in front, puzzled
+Characters:
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s2_2.webp (본문 · 2부)
+그림 설명: 늘 아는 최선만
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a game training ground and an inspection line — slot machines with blank screens, conveyor belts of picture cards, score boards with dots only (no text, no numbers); calm cool colors on a white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: AbaBot keeps pulling only the first lever, ignoring the other two machines covered in dust
+Characters:
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m2_1b.webp (직접 만들기 B · 2부)
+그림 설명: 다른 레버도 당겼다면
+(바로 위 s2_2.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 먼지가 사라졌나)
+
+Same image. Change only: AbaBot has pulled all three levers; no dust on any machine. Keep the same characters, framing, outfits and art style.
+
+==================== s2_3.webp (본문 · 2부)
+그림 설명: 열 번 중 한 번은 새 시도
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a game training ground and an inspection line — slot machines with blank screens, conveyor belts of picture cards, score boards with dots only (no text, no numbers); calm cool colors on a white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a strip of ten tickets, nine green and one orange; the orange one sends AbaBot to a different machine; the Fruit Fly cheers
+Characters:
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m2_2b.webp (직접 만들기 B · 2부)
+그림 설명: 모두 새 시도라면
+(바로 위 s2_3.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 표가 모두 주황인가)
+
+Same image. Change only: all ten tickets are orange. Keep the same characters, framing, outfits and art style.
+
+==================== s2_4.webp (본문 · 2부)
+그림 설명: 덜 골라 본 곳에 가산점
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a game training ground and an inspection line — slot machines with blank screens, conveyor belts of picture cards, score boards with dots only (no text, no numbers); calm cool colors on a white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: Haru sticks a small bonus star on the least-tried machine
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

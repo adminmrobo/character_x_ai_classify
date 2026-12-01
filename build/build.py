@@ -5,10 +5,11 @@ from site_builder import build, head, AUTHOR, E
 from content_c1 import EP as C1
 from content_c0 import EP as C0
 from content_c2 import EP as C2
-EPS = [C0, C1, C2]
+from content_c3 import EP as C3
+EPS = [C0, C1, C2, C3]
 for ep in EPS: build(ep, ROOT)
 rows = [("0", "RULE BASE — 규칙으로 가르기", "00_rule/"), ("1", "비지도·자기지도 — 모아서 정리하기", "01_unsupervised/"), ("2", "지도학습 — 판별기 만들기", "02_supervised/"),
-        ("3", "강화학습 — 무엇부터 물어보고 검수할까", None), ("4", "에이전트 — 검수 에이전트", None), ("5", "자기 개선 — 자기 판정만 믿으면", None)]
+        ("3", "강화학습 — 무엇부터 물어보고 검수할까", "03_reinforcement/"), ("4", "에이전트 — 검수 에이전트", None), ("5", "자기 개선 — 자기 판정만 믿으면", None)]
 h = [head("분류편 · 가르는 눈 — 캐릭터 × 인공지능", 0, []), '<main class="wrap"><div class="cover">트랙 표지 준비 중</div><span class="tag split">분류편 · 가르는 눈</span>',
      '<h1>모으고, 가르고, 검수한다</h1><p class="kicker">캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업</p>', f'<p class="by">{AUTHOR}</p>',
      '<div class="parts">' + "".join((f'<a href="{u}"><b>{n}편 · {E(t)}</b><span>열기</span></a>' if u else f'<a><b>{n}편 · {E(t)}</b><span>제작 예정</span></a>') for n, t, u in rows) + '</div>',

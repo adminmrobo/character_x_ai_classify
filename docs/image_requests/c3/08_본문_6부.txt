@@ -1,0 +1,67 @@
+# 대화 08 · 본문 · 6장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: doctor_sheet.png, jupanbot_ref_genspark_v0.png, fruitfly_sprites_6.png, haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png
+
+==================== s6_1.webp (본문 · 6부)
+그림 설명: 재는 것이 목표가 되면
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a game training ground and an inspection line — slot machines with blank screens, conveyor belts of picture cards, score boards with dots only (no text, no numbers); calm cool colors on a white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the Professor holds a gauge whose needle AbaBot is pushing with his finger
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s6_2.webp (본문 · 6부)
+그림 설명: 쉬운 실패만 찾는 검수기
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a game training ground and an inspection line — slot machines with blank screens, conveyor belts of picture cards, score boards with dots only (no text, no numbers); calm cool colors on a white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: AbaBot fills a basket with obviously broken cards from the easy lane only; the Fruit Fly looks at the untouched hard lane
+Characters:
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m6_1b.webp (직접 만들기 B · 6부)
+그림 설명: 골고루 본다면
+(바로 위 s6_2.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 세 줄에서 고루 꺼내나)
+
+Same image. Change only: AbaBot takes cards evenly from all three lanes. Keep the same characters, framing, outfits and art style.
+
+==================== s6_3.webp (본문 · 6부)
+그림 설명: 보상에 놓친 실패를 넣는다
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a game training ground and an inspection line — slot machines with blank screens, conveyor belts of picture cards, score boards with dots only (no text, no numbers); calm cool colors on a white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: Haru adds a red weight for missed hard cards onto a balance; the balance tips toward the even strategy; Sia nods
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m6_2b.webp (직접 만들기 B · 6부)
+그림 설명: 벌점이 없다면
+(바로 위 s6_3.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 저울이 반대로 기울었나)
+
+Same image. Change only: remove the red weight; the balance tips toward the easy strategy. Keep the same characters, framing, outfits and art style.
+
+==================== s6_4.webp (본문 · 6부)
+그림 설명: 사람이 가끔 직접 본다
+
+Illustration, wide 16:9.
+Art style: calm picture-book anime illustration, thin clean lines, muted cool palette (slate blue, sage, warm gray, cream), soft flat shading, lots of white space — like a page from an illustrated field guide.
+Mood: a game training ground and an inspection line — slot machines with blank screens, conveyor belts of picture cards, score boards with dots only (no text, no numbers); calm cool colors on a white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the three judges spot-check random cards from the line while the Professor watches
+Characters:
+  - three small dark navy silhouette judges with white dot eyes (one with a pink side-ponytail bow, one with a beret and teal round glasses, one with a cat-ear hood and yellow pompoms)
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
