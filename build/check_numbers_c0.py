@@ -120,7 +120,7 @@ def fz(f, w):
 for w_, exp in ((0.01, (425, 27, 85, 29)), (0.02, (424, 28, 85, 112))):
     P_ = [fz(f, w_) for f in F]; o = sum(p[0] == l for p, l in zip(P_, L)); u = sum(p[0] == 'unknown' for p in P_); a = sum(1 for p in P_ if 0 < p[1] < 1)
     chk[f'퍼지 w={w_}'] = (o, 537 - o - u, u, a) == exp
-# ── 5부
+# ── 6부(말로 못 하는 판단)
 P0 = [j(R, f) for f in F]
 chk['틀림 27 구성'] = Counter((l, p) for l, p in zip(L, P0) if p != l and p != 'unknown') == Counter({('sia', 'moa'): 12, ('haru', 'moa'): 9, ('haru', 'sia'): 3, ('moa', 'sia'): 2, ('sia', 'haru'): 1})
 SR = ['sia', [[0, 0.55, 0.75], [1, -1.0, 0.04]]]; JR = ['sia', [[1, -1.0, 0.03], [2, -1.0, 0.02]]]
@@ -131,6 +131,42 @@ v_ = _n.unique(Fa[tr_, 1]); mids = (v_[1:] + v_[:-1]) / 2; accs = [((Fa[tr_, 1] 
 chk['데이터 기준값 0.148 · 학습 92.9 · 시험 94.0'] = (round(bt, 3), round(max(accs) * 100, 1), round(((Fa[te_, 1] >= bt) == y_[te_]).mean() * 100, 1)) == (0.148, 92.9, 94.0)
 chk['사람 0.06 · 학습 71.7 · 시험 78.0'] = (round(((Fa[tr_, 1] >= 0.06) == y_[tr_]).mean() * 100, 1), round(((Fa[te_, 1] >= 0.06) == y_[te_]).mean() * 100, 1)) == (71.7, 78.0)
 chk['0.148: 하루 149 · 모아 8'] = Counter(_n.array(L)[Fa[:, 1] >= bt]) == Counter({'haru': 149, 'moa': 8})
+
+# ── 5부(주변이 바뀌면) — 얼굴 그림에서 다시 잰다
+from PIL import Image as _Im
+Xf = _n.stack([_n.asarray(_Im.open(os.path.join(R0, 'assets/faces', nm)).convert('RGB').resize((40, 40), _Im.BOX), dtype=_n.float64) / 255 for nm in d['name']])
+La = _n.array(L)
+def ft3(Z):
+    hh = Z[:, 2:12, 6:34, :].mean(axis=(1, 2)); return _n.stack([hh.mean(1), hh[:, 0] - hh[:, 1], hh[:, 1] - hh[:, 2]], 1)
+def sc(FF): P_ = [j(R, f) for f in FF]; o = sum(p == l for p, l in zip(P_, L)); u = P_.count('unknown'); return (o, len(FF) - o - u, u), P_
+Eh = Fa[:, 1] >= 0.06; Em = Fa[:, 2] >= 0.02
+chk['5-1 하루 158/176 · 158/275'] = (int((Eh & (La == 'haru')).sum()), int((La == 'haru').sum()), int(Eh.sum()), round(158 / 176, 3), round(158 / 275, 3)) == (158, 176, 275, 0.898, 0.575)
+chk['5-1 모아 158/175 · 158/179 · 시아12 하루9'] = (int((Em & (La == 'moa')).sum()), int(Em.sum()), int((Em & (La == 'sia')).sum()), int((Em & (La == 'haru')).sum()), round(158 / 175, 3), round(158 / 179, 3)) == (158, 179, 12, 9, 0.903, 0.883)
+chk['5-1 베이즈 0.903×0.326÷0.333'] = (round(175 / 537, 3), round(179 / 537, 3), round((158 / 175) * (175 / 537) / (179 / 537), 3)) == (0.326, 0.333, 0.883)
+lk_m, lk_h, lk_s = 158 / 175, 9 / 176, 12 / 186; oth = (lk_h * 176 + lk_s * 186) / 362
+def post(p): return lk_m * p / (lk_m * p + oth * (1 - p))
+chk['5-2 사전확률 0.241·0.450·0.634·0.984'] = (round(oth, 3), round(post(0.02), 3), round(post(0.05), 3), round(post(0.1), 3), round(post(0.8), 3)) == (0.058, 0.241, 0.45, 0.634, 0.984)
+chk['5-2 100장 1.806 · 5.684 → 0.241'] = (round(2 * lk_m, 3), round(oth, 4), round(98 * 0.058, 3), round(1.806 / (1.806 + 5.684), 3)) == (1.806, 0.058, 5.684, 0.241)
+WARM, COOL = _n.array([1.0, 0.82, 0.48]), _n.array([0.62, 0.80, 1.0])
+def lit_(lamp, t): return ft3(_n.clip(Xf * ((1 - t) + t * lamp), 0, 1))
+w15, _ = sc(lit_(WARM, 0.15)); w30, pw = sc(lit_(WARM, 0.3)); c30, pc = sc(lit_(COOL, 0.3))
+chk['5-3 따뜻한 빛 0.15·0.3 / 푸른 빛 0.3'] = (w15, w30, c30) == ((440, 67, 30), (333, 182, 22), (331, 33, 173))
+chk['5-3 시아 121 → 모아 · 맞던 시아 53·하루 39 · 맞던 모아 102 → 모름'] = (sum(1 for l, p in zip(L, pw) if l == 'sia' and p == 'moa'), sum(1 for l, a, b in zip(L, P0, pw) if l == a == 'sia' and b == 'moa'), sum(1 for l, a, b in zip(L, P0, pw) if l == a == 'haru' and b == 'moa'), sum(1 for l, a, b in zip(L, P0, pc) if l == a == 'moa' and b == 'unknown')) == (121, 53, 39, 102)
+chk['5-3 따뜻한 빛 30% 초록 0.946 · 파랑 0.844 · 예시 0.021'] = (round(0.7 + 0.3 * 0.82, 3), round(0.7 + 0.3 * 0.48, 3), round(0.38 * 0.946, 3), round(0.40 * 0.844, 3), round(round(0.38 * 0.946, 3) - round(0.40 * 0.844, 3), 3)) == (0.946, 0.844, 0.359, 0.338, 0.021)
+Zb = Xf.copy(); hr_ = Zb[:, 2:12, 6:34, :]; wm_ = hr_.min(axis=3) > 0.85; wf_ = wm_.reshape(537, -1).mean(1); hr_[wm_] = _n.array([1.0, 0.95, 0.70]); bgs, pb = sc(ft3(Zb))
+chk['5-3 배경 362·165·10 · 흰 점 24.3% · 508장'] = (bgs, round(float(wf_.mean()) * 100, 1), int((wf_ > 0).sum())) == ((362, 165, 10), 24.3, 508)
+chk['5-3 배경 바뀐 155 · 맞던 시아 66·하루 10 · 모름 모아 12'] = (sum(1 for a, b in zip(P0, pb) if a != b), sum(1 for a, b in zip(P0, pb) if a != b and b == 'moa'), sum(1 for l, a, b in zip(L, P0, pb) if l == a == 'sia' and b == 'moa'), sum(1 for l, a, b in zip(L, P0, pb) if l == a == 'haru' and b == 'moa'), sum(1 for l, a, b in zip(L, P0, pb) if l == 'moa' and a == 'unknown' and b == 'moa')) == (155, 155, 66, 10, 12)
+need_ = []
+for i in range(537):
+    if L[i] != 'haru' or P0[i] != 'haru': continue
+    a_ = Xf[i, 2:12, 6:34, :].reshape(-1, 3); yy = a_[:, 1] - a_[:, 2]; g_ = _n.sort(1 - yy)[::-1]; cum = yy.mean() + _n.cumsum(g_) / 280; need_.append(int(_n.argmax(cum >= 0.02)) + 1)
+need_ = _n.array(need_)
+chk['5-4 하루 150장 · 9~26 · 가운데 16 · 평균 15.9'] = (len(need_), int(need_.min()), int(need_.max()), int(_n.median(need_)), round(float(need_.mean()), 1)) == (150, 9, 26, 16, 15.9)
+chk['5-4 비율 3.2~9.3% · 0.6~1.6%'] = (round(9 / 280 * 100, 1), round(26 / 280 * 100, 1), round(9 / 1600 * 100, 1), round(26 / 1600 * 100, 1)) == (3.2, 9.3, 0.6, 1.6)
+k57 = d['name'].index('f_0457.webp'); a_ = Xf[k57, 2:12, 6:34, :].reshape(-1, 3); yy = a_[:, 1] - a_[:, 2]; g_ = _n.sort(1 - yy)[::-1]
+chk['5-4 f_0457 −0.0564 · 21.39 · 1.345 · 17개 22.23 → 0.023 · 16개 0.0184'] = (round(float(yy.mean()), 4), round(float((0.02 - yy.mean()) * 280), 2), round(float(g_[0]), 3), round(float(g_[:17].sum()), 2), round(float(yy.mean() + g_[:17].sum() / 280), 3), round(float(yy.mean() + g_[:16].sum() / 280), 4)) == (-0.0564, 21.39, 1.345, 22.23, 0.023, 0.0184)
+chk['5-3 숲속 카페 모아 노란기 0.099 · 모아 중 13장'] = (GA_ := json.loads(open(os.path.join(R0, 'assets/js/c0_gallery_data.js')).read().split('var C0GAL=')[1].rstrip(';\n')))['g3_28']['faces'][0]['f'][2] == 0.099 and int((Fa[La == 'moa', 2] > 0.099).sum()) == 13
+chk['5-3 교실 복도 시아 → 모아 0.033'] = (GA_['g6_55']['faces'][0]['who'], GA_['g6_55']['faces'][0]['f']) == ('moa', [0.357, 0.06, 0.033])
 
 
 # ── 그림으로 보는 예(받은 그림 58장)
