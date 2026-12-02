@@ -653,7 +653,7 @@
         g += '<rect x="' + x + '" y="' + (150 - b) + '" width="' + (Wd / nb - 1) + '" height="' + b + '" fill="#9aa5b1" opacity=".55"/><rect x="' + x + '" y="' + (150 - a) + '" width="' + (Wd / nb - 1) + '" height="' + a + '" fill="' + COL[w[0]] + '" opacity=".7"/>'; }
       [lo, (lo + hi) / 2, hi].forEach(function (v, j) { g += '<text x="' + (X0 + j * Wd / 2) + '" y="168" font-size="11" text-anchor="middle">' + v.toFixed(2) + '</text>'; });
       box.innerHTML = g + '</svg>';
-      o.innerHTML = '<b>' + NM[w[0]] + '</b> 얼굴 ' + A.length + '장은 ' + w[4] + '이 10장 중 8장꼴로 <b>' + q(A, 0.1).toFixed(3) + ' ~ ' + q(A, 0.9).toFixed(3) + '</b> 사이에 있습니다(한가운데 ' + q(A, 0.5).toFixed(3) + ').' +
+      o.innerHTML = '<b>' + NM[w[0]] + '</b> 얼굴 ' + A.length + '장은 ' + w[4] + '가 10장 중 8장꼴로 <b>' + q(A, 0.1).toFixed(3) + ' ~ ' + q(A, 0.9).toFixed(3) + '</b> 사이에 있습니다(한가운데 ' + q(A, 0.5).toFixed(3) + ').' +
         '<br><span class="muted">다른 두 사람 ' + B.length + '장은 ' + q(B, 0.1).toFixed(3) + ' ~ ' + q(B, 0.9).toFixed(3) + ' 사이입니다.</span>' +
         '<br>' + NM[w[0]] + ' 얼굴 한 장과 다른 사람 얼굴 한 장을 아무렇게나 뽑아 ' + w[4] + '를 견주면, <b>100번 중 ' + Math.round(auc * 100) + '번</b>은 ' + NM[w[0]] + ' 쪽이 더 ' + (w[3] > 0 ? '큽니다' : '어둡습니다') + '(AUC ' + auc.toFixed(2) + ').' +
         '<br><span class="small">100번 중 50번이면 낱말과 숫자가 상관없는 것이고, 100번이면 두 무리가 완전히 갈리는 것입니다. 색 막대 = ' + NM[w[0]] + ', 회색 = 다른 두 사람. 막대가 겹친 자리가 규칙이 틀리거나 모름이 되는 자리입니다.</span>'; }
