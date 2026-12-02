@@ -226,6 +226,25 @@ from collections import Counter as _C
 chk['박사 깨끗한 10장: 시아 1 · 모아 5 · 모름 4'] = _C(x['judge'] for x in VTD['doctor'] if not x['bad']) == _C({'moa': 5, 'unknown': 4, 'sia': 1}) and sum(x['bad'] for x in VTD['doctor']) == 3
 chk['4¹¹ = 4,194,304'] = 4 ** 11 == 4194304
 
+# ── 낱말과 숫자의 대응 근거
+def _auc(a, b): a = _n.array(a); b = _n.array(b); return float((a[:, None] > b[None, :]).mean() + 0.5 * (a[:, None] == b[None, :]).mean())
+chk['근거 AUC 0.90 · 0.92 · 0.81'] = (round(_auc(Fa[La == 'haru', 1], Fa[La != 'haru', 1]), 2), round(_auc(Fa[La == 'moa', 2], Fa[La != 'moa', 2]), 2), round(_auc(-Fa[La == 'sia', 0], -Fa[La != 'sia', 0]), 2)) == (0.9, 0.92, 0.81)
+chk['근거 하루 붉은기 0.180 · 0.065~0.236 · 다른 0.006~0.114'] = (round(float(_n.median(Fa[La == 'haru', 1])), 3), round(float(_n.percentile(Fa[La == 'haru', 1], 10)), 3), round(float(_n.percentile(Fa[La == 'haru', 1], 90)), 3), round(float(_n.percentile(Fa[La != 'haru', 1], 10)), 3), round(float(_n.percentile(Fa[La != 'haru', 1], 90)), 3)) == (0.18, 0.065, 0.236, 0.006, 0.114)
+chk['근거 모아 노란기 0.042 · 0.023~0.096 · 다른 −0.060~−0.002'] = (round(float(_n.median(Fa[La == 'moa', 2])), 3), round(float(_n.percentile(Fa[La == 'moa', 2], 10)), 3), round(float(_n.percentile(Fa[La == 'moa', 2], 90)), 3), round(float(_n.percentile(Fa[La != 'moa', 2], 10)), 3), round(float(_n.percentile(Fa[La != 'moa', 2], 90)), 3)) == (0.042, 0.023, 0.096, -0.06, -0.002)
+chk['근거 시아 밝기 0.445 · 0.336~0.698 · 다른 0.522~0.812'] = (round(float(_n.median(Fa[La == 'sia', 0])), 3), round(float(_n.percentile(Fa[La == 'sia', 0], 10)), 3), round(float(_n.percentile(Fa[La == 'sia', 0], 90)), 3), round(float(_n.percentile(Fa[La != 'sia', 0], 10)), 3), round(float(_n.percentile(Fa[La != 'sia', 0], 90)), 3)) == (0.445, 0.336, 0.698, 0.522, 0.812)
+import re as _re
+_IT = {x['key']: x for x in json.load(open(os.path.join(R0, 'docs/image_requests/c0/items.json')))}
+_W = _re.compile(r'노을|석양|햇살|역광|주황빛|따뜻한 (?:빛|조명|색감|분위기|자연광|햇빛)|황금빛'); _Cl = _re.compile(r'하늘색 (?:배경|스튜디오|그라데이션)|푸른 (?:빛|조명)|야경|네온|차가운 (?:빛|조명|색감)|밤')
+def _grp(ch):
+    g = {'w': [], 'n': []}
+    for k, v in GA.items():
+        if _IT[k].get('chars') != [ch] or not v['faces']: continue
+        t = (_re.search(r'Scene: (.*)', _IT[k]['prompt']) or [0, ''])[1]; w = bool(_W.search(t)); c = bool(_Cl.search(t))
+        if w and not c: g['w'].append(v['faces'][0]['f'][2])
+        elif not w and not c: g['n'].append(v['faces'][0]['f'][2])
+    return (len(g['w']), round(float(_n.median(g['w'])), 3), len(g['n']), round(float(_n.median(g['n'])), 3))
+chk['근거 조명 낱말: 모아 6·0.049/11·0.046 · 시아 6·−0.019/11·−0.010 · 하루 2·0.017/5·−0.022'] = (_grp('moa'), _grp('sia'), _grp('haru')) == ((6, 0.049, 11, 0.046), (6, -0.019, 11, -0.01), (2, 0.017, 5, -0.022))
+
 bad = [k for k, v in chk.items() if not v]
 for k, v in chk.items(): print('✔' if v else '✘', k)
 sys.exit(1 if bad else 0)
