@@ -531,5 +531,45 @@
     draw();
   });
 
+
+  /* ── 판정기 한눈에 보기: 이미지 → 벡터화 → 글 → 기준 → 판정 ── */
+  var PIPE_FACES = [['f_0030.webp', '하루'], ['f_0006.webp', '시아'], ['f_0017.webp', '모아'], ['f_0004.webp', '박사 · 평상복', [0.544, 0.019, -0.005]], ['f_0176.webp', '박사 · 노란 안전모', [0.871, 0.045, 0.147]], ['f_0104.webp', '시아 · 흰 모자']];
+  function words(f) {
+    return [f[0] < 0.45 ? '어두운 머리' : f[0] < 0.65 ? '중간 밝기 머리' : '밝은 머리(또는 흰 모자·배경)',
+            f[1] >= 0.12 ? '붉은 기가 강함(분홍)' : f[1] >= 0.06 ? '붉은 기가 조금 있음' : '붉은 기 거의 없음',
+            f[2] >= 0.02 ? '노르스름함(베이지)' : f[2] > -0.02 ? '색 기울기 없음(검정·회색)' : '푸르스름함(남색 섞임)']; }
+  var RULE_WORDS = { moa: '노르스름하면(노란기 ≥ 0.02) → 모아', haru: '붉은 기가 조금이라도 있으면(붉은기 ≥ 0.06) → 하루', sia: '어둡고 붉은 기가 거의 없으면(밝기 < 0.55, 붉은기 < 0.04) → 시아' };
+  var PATH = (function () { var c = {}; F.forEach(function (f, i) { var w = RC.judge(D.rules, f); c[w] = c[w] || { moa: 0, haru: 0, sia: 0 }; c[w][L[i]]++; }); return c; })();
+  S.c0s_pipe = function (h) {
+    var c = ctl(h), grid = el('div', null, 'pipe'), note = el('p', null, 'small'), stage = 0, timer = null, cur = 0, px = null, f = null;
+    h.insertBefore(grid, c); h.appendChild(note);
+    var T = ['① 이미지 — 숫자의 격자', '② 벡터화 — 필터가 훑어 더한다', '③ 글 — 벡터를 말로', '④ 기준 — 규칙을 차례로', '⑤ 판정 — 이름과 점수'];
+    var box = T.map(function (t) { var b = el('div', null, 'pcard'); b.appendChild(el('h4', t)); var body = el('div'); b.appendChild(body); grid.appendChild(b); return body; });
+    var cv = el('canvas'); cv.width = 160; cv.height = 160; cv.className = 'mcv'; cv.style.width = '100%'; cv.style.height = 'auto'; box[0].appendChild(cv); var nb = el('div', null, 'small'); box[0].appendChild(nb);
+    var s = el('select'); PIPE_FACES.forEach(function (x, k) { var op = el('option', x[1] + ' ' + x[0].replace('.webp', '')); op.value = k; s.appendChild(op); }); var lb = el('label', '그림 '); lb.appendChild(s); c.appendChild(lb);
+    var bp = el('button', '▶ 처음부터 차례로'); bp.type = 'button'; c.appendChild(bp); var bn = el('button', '다음 단계'); bn.type = 'button'; c.appendChild(bn);
+    s.addEventListener('change', function () { cur = +s.value; load(); }); bp.addEventListener('click', play); bn.addEventListener('click', function () { if (timer) { clearInterval(timer); timer = null; } stage = Math.min(5, stage + 1); render(); });
+    function load() { var im = new Image(); im.onload = function () { var t = document.createElement('canvas'); t.width = 40; t.height = 40; var x = t.getContext('2d'); x.drawImage(im, 0, 0, 40, 40); px = x.getImageData(0, 0, 40, 40).data;
+        var r = 0, g = 0, b = 0; for (var y = 2; y < 12; y++) for (var xx = 6; xx < 34; xx++) { var k = (y * 40 + xx) * 4; r += px[k]; g += px[k + 1]; b += px[k + 2]; } r /= 280 * 255; g /= 280 * 255; b /= 280 * 255; f = [(r + g + b) / 3, r - g, g - b]; var ix = D.name.indexOf(PIPE_FACES[cur][0]); if (ix >= 0) f = F[ix]; else if (PIPE_FACES[cur][2]) f = PIPE_FACES[cur][2]; play(); }; /* 숫자는 빌드 때 잰 값(1-2와 같은 값)을 쓰고, 화면 그림만 브라우저에서 그린다 */ im.src = CARD + PIPE_FACES[cur][0]; }
+    function play() { if (timer) clearInterval(timer); stage = 1; render(); timer = setInterval(function () { stage++; render(); if (stage >= 5) { clearInterval(timer); timer = null; } }, 1300); }
+    function render() { if (!px) return;
+      grid.querySelectorAll('.pcard').forEach(function (b, k) { b.className = 'pcard' + (k < stage ? ' on' : '') + (k === stage - 1 ? ' now' : ''); });
+      var x = cv.getContext('2d'); x.imageSmoothingEnabled = false; for (var k = 0; k < 1600; k++) { x.fillStyle = 'rgb(' + px[k * 4] + ',' + px[k * 4 + 1] + ',' + px[k * 4 + 2] + ')'; x.fillRect((k % 40) * 4, Math.floor(k / 40) * 4, 4, 4); }
+      if (stage >= 2) { x.strokeStyle = '#e8590c'; x.lineWidth = 2; x.strokeRect(6 * 4, 2 * 4, 28 * 4, 10 * 4); }
+      var k0 = (5 * 40 + 18) * 4; nb.innerHTML = '40 × 40 × 3색 = 숫자 <b>4,800</b>개<br>점 (18, 5)의 빨강·초록·파랑 = ' + px[k0] + ' · ' + px[k0 + 1] + ' · ' + px[k0 + 2];
+      box[1].innerHTML = stage < 2 ? '' : '<table class="small"><tr><th>필터</th><th>빨강</th><th>초록</th><th>파랑</th></tr><tr><td>밝기</td><td>⅓</td><td>⅓</td><td>⅓</td></tr><tr><td>붉은기</td><td>+1</td><td>−1</td><td>0</td></tr><tr><td>노란기</td><td>0</td><td>+1</td><td>−1</td></tr></table>' +
+        '<p class="small">주황 테두리(머리 자리 10×28 = 280점)를 훑으며 필터 값을 곱해 더하고 280으로 나눈다:<br><code>v = (1/280) Σ<sub>점</sub> Σ<sub>색</sub> I(점, 색) × K(색)</code></p>' +
+        ['밝기', '붉은기', '노란기'].map(function (n, j) { var v = f[j], w = Math.min(100, Math.abs(v) * (j ? 400 : 100)); return '<div class="small">' + n + ' <b>' + v.toFixed(3) + '</b><div class="sbar"><span style="width:' + w + '%;background:' + ['#7a8796', '#e86fa0', '#c9a77a'][j] + '"></span></div></div>'; }).join('');
+      box[2].innerHTML = stage < 3 ? '' : '<p>"' + words(f).join(', ') + '"</p><p class="small">숫자 세 개를 정해 둔 구간으로 잘라 말로 옮겼습니다. 프롬프트의 \'pink hair\'·\'ash-beige hair\'·\'jet-black hair\'와 비교해 보세요. 번·리본·안경은 이 말에 나오지 않습니다.</p>';
+      var hit = RC.judge(D.rules, f);
+      box[3].innerHTML = stage < 4 ? '' : D.rules.map(function (r, k) { var ok = RC.match(r, f), first = r[0] === hit; return '<div class="prule ' + (first ? 'hit' : ok ? 'ok' : '') + '">' + (k + 1) + '. ' + RULE_WORDS[r[0]] + (first ? ' <b>← 여기서 멈춤</b>' : ok ? ' (맞지만 앞 규칙이 먼저)' : ' — 아님') + '</div>'; }).join('') + (hit === 'unknown' ? '<div class="prule hit">아무것도 안 맞음 → 모름</div>' : '');
+      if (stage >= 5) { var c3 = PATH[hit], tot = c3.moa + c3.haru + c3.sia;
+        box[4].innerHTML = '<p style="font-size:20px;margin:4px 0"><b>' + NM[hit] + '</b></p><p class="small">' + RC.why(D.rules, f) + '</p><p class="small">이 길로 \'' + NM[hit] + '\' 판정을 받은 ' + tot + '장의 실제 인물:</p>' +
+          ['haru', 'sia', 'moa'].map(function (w) { var p = c3[w] / tot; return '<div class="small">' + NM[w] + ' ' + (p * 100).toFixed(1) + '%<div class="sbar"><span style="width:' + (p * 100) + '%;background:' + COL[w] + '"></span></div></div>'; }).join('') +
+          (PIPE_FACES[cur][1].indexOf('박사') === 0 ? '<p class="small fail">규칙에 \'박사\'가 없어서, 박사는 숫자가 가까운 다른 사람이 되거나 모름이 됩니다.</p>' : ''); } else box[4].innerHTML = '';
+      note.innerHTML = '영상 속 CNN도 같은 다섯 단계입니다. 다른 점은 둘입니다. ② 필터를 사람이 아니라 데이터가 배우고(3×3 합성곱 필터 여러 장, 풀링, 여러 층), ④ 기준도 데이터가 정합니다. 그 모습은 분류 2(지도학습)에서 직접 만듭니다. 여기서는 필터 셋과 기준 세 줄을 모두 사람이 정했습니다.'; }
+    load();
+  };
+
   document.querySelectorAll('[data-step]').forEach(function (h) { var f = S[h.dataset.step]; if (f) f(h); });
 })();
