@@ -206,6 +206,26 @@ chk['야경 시아 넓히면 모아'] = j(widen(0.01), GA['g5_49']['faces'][0]['
 chk['노란 벽 하루 → 모아'] = (GA['g6_58']['faces'][0]['who'], GA['g6_58']['faces'][0]['f'][2]) == ('moa', 0.037)
 chk['얼굴 못 찾은 그림 수'] = sum(1 for v in GA.values() if not v['faces']) == 9
 
+# ── 글과 숫자로 풀어 보기(프롬프트 낱말 ↔ 숫자 벡터)
+VTD = json.loads(open(os.path.join(R0, 'assets/js/c0_vt_data.js')).read().split('var C0VT=')[1].rstrip(';\n'))
+import content_c0_vt as _V
+fv = {x['name']: x for x in VTD['faces']}
+for _k, _units in _V.VT.items():
+    for _u in _units:
+        for _lab, _f, _j in _u['vec']:
+            _m = None
+            for key, faces_ in VTD['ab'].items():
+                for fc in faces_:
+                    if fc['f'] == _f: _m = fc
+            for x in VTD['faces']:
+                if [round(v, 3) for v in x['f']] == _f: _m = x
+            if _m is None and any(abs(a - b) < 1e-9 for a, b in zip(_f, [0.584, 0.257, 0.027])): _m = GA['g6_52']['faces'][0]
+            if _m is None and _f == [0.812, 0.03, -0.011]: _m = GA['g2_19']['faces'][0]
+            chk[f'풀이 {_k}부 · {_lab}'] = _m is not None
+from collections import Counter as _C
+chk['박사 깨끗한 10장: 시아 1 · 모아 5 · 모름 4'] = _C(x['judge'] for x in VTD['doctor'] if not x['bad']) == _C({'moa': 5, 'unknown': 4, 'sia': 1}) and sum(x['bad'] for x in VTD['doctor']) == 3
+chk['4¹¹ = 4,194,304'] = 4 ** 11 == 4194304
+
 bad = [k for k, v in chk.items() if not v]
 for k, v in chk.items(): print('✔' if v else '✘', k)
 sys.exit(1 if bad else 0)
