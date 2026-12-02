@@ -245,6 +245,14 @@ def _grp(ch):
     return (len(g['w']), round(float(_n.median(g['w'])), 3), len(g['n']), round(float(_n.median(g['n'])), 3))
 chk['근거 조명 낱말: 모아 6·0.049/11·0.046 · 시아 6·−0.019/11·−0.010 · 하루 2·0.017/5·−0.022'] = (_grp('moa'), _grp('sia'), _grp('haru')) == ((6, 0.049, 11, 0.046), (6, -0.019, 11, -0.01), (2, 0.017, 5, -0.022))
 
+# ── 6-4 시험 점수의 흔들림 · 분포 막대가 중심극한정리로 생긴 것이 아님
+import math as _m
+_se = _m.sqrt(0.78 * 0.22 / 268); _se2 = _m.sqrt(0.94 * 0.06 / 268)
+chk['6-4 표준오차 0.025 · 73.0~83.0% · 91.2~96.8%'] = (round(_se, 3), round((0.78 - 1.96 * _se) * 100, 1), round((0.78 + 1.96 * _se) * 100, 1), round((0.94 - 1.96 * _se2) * 100, 1), round((0.94 + 1.96 * _se2) * 100, 1)) == (0.025, 73.0, 83.0, 91.2, 96.8)
+_Y = Xf[:, 2:12, 6:34, 1] - Xf[:, 2:12, 6:34, 2]
+_r = [round(float(_n.corrcoef(_Y[La == c][:, :, :-1].ravel(), _Y[La == c][:, :, 1:].ravel())[0, 1]), 2) for c in ('haru', 'moa', 'sia')]
+chk['옆 점 상관 0.96~0.99'] = min(_r) >= 0.96 and max(_r) <= 0.99
+
 bad = [k for k, v in chk.items() if not v]
 for k, v in chk.items(): print('✔' if v else '✘', k)
 sys.exit(1 if bad else 0)
