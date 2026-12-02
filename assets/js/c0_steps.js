@@ -641,7 +641,7 @@
 
   /* 풀이 — 낱말과 숫자의 대응: 설정 낱말별 축의 분포와 AUC */
   S.c0s_wordev = function (h) {
-    var c = ctl(h), o = out(h), box = el('div'); h.insertBefore(box, o); var W = [['haru', 1, 'pink hair → 붉은기', 1], ['moa', 2, 'ash-beige hair → 노란기', 1], ['sia', 0, 'jet-black hair → 밝기(어두울수록)', -1]], k = 0;
+    var c = ctl(h), o = out(h), box = el('div'); h.insertBefore(box, o); var W = [['haru', 1, 'pink hair → 붉은기', 1, '붉은기'], ['moa', 2, 'ash-beige hair → 노란기', 1, '노란기'], ['sia', 0, 'jet-black hair → 밝기(어두울수록)', -1, '밝기']], k = 0;
     var s = el('select'); W.forEach(function (w, i) { var op = el('option', w[2]); op.value = i; s.appendChild(op); }); var lb = el('label', '설정 낱말 '); lb.appendChild(s); c.appendChild(lb); s.addEventListener('change', function () { k = +s.value; draw(); });
     function q(a, p) { var b = a.slice().sort(function (x, y) { return x - y; }), i = (b.length - 1) * p, lo = Math.floor(i); return b[lo] + (b[Math.min(lo + 1, b.length - 1)] - b[lo]) * (i - lo); }
     function draw() { var w = W[k], A = [], B = []; F.forEach(function (f, i) { (L[i] === w[0] ? A : B).push(f[w[1]]); });
@@ -653,9 +653,10 @@
         g += '<rect x="' + x + '" y="' + (150 - b) + '" width="' + (Wd / nb - 1) + '" height="' + b + '" fill="#9aa5b1" opacity=".55"/><rect x="' + x + '" y="' + (150 - a) + '" width="' + (Wd / nb - 1) + '" height="' + a + '" fill="' + COL[w[0]] + '" opacity=".7"/>'; }
       [lo, (lo + hi) / 2, hi].forEach(function (v, j) { g += '<text x="' + (X0 + j * Wd / 2) + '" y="168" font-size="11" text-anchor="middle">' + v.toFixed(2) + '</text>'; });
       box.innerHTML = g + '</svg>';
-      o.innerHTML = '<b>' + NM[w[0]] + '</b>(' + A.length + '장) 가운데값 <b>' + q(A, 0.5).toFixed(3) + '</b>, 10~90% ' + q(A, 0.1).toFixed(3) + '~' + q(A, 0.9).toFixed(3) + ' · <span class="muted">다른 두 사람(' + B.length + '장) ' + q(B, 0.1).toFixed(3) + '~' + q(B, 0.9).toFixed(3) + '</span>' +
-        '<br>AUC <b>' + auc.toFixed(2) + '</b> — 아무렇게나 한 장씩 뽑았을 때 ' + NM[w[0]] + '의 값이 다른 사람보다 ' + (w[3] > 0 ? '클' : '작을') + ' 확률. 0.5면 낱말과 숫자가 상관없고, 1이면 완전히 갈린다.' +
-        '<br><span class="small">색 막대 = ' + NM[w[0]] + ', 회색 = 다른 두 사람(각자 비율로 그림). 겹친 자리가 규칙이 틀리거나 모름이 되는 자리입니다.</span>'; }
+      o.innerHTML = '<b>' + NM[w[0]] + '</b> 얼굴 ' + A.length + '장은 ' + w[4] + '이 10장 중 8장꼴로 <b>' + q(A, 0.1).toFixed(3) + ' ~ ' + q(A, 0.9).toFixed(3) + '</b> 사이에 있습니다(한가운데 ' + q(A, 0.5).toFixed(3) + ').' +
+        '<br><span class="muted">다른 두 사람 ' + B.length + '장은 ' + q(B, 0.1).toFixed(3) + ' ~ ' + q(B, 0.9).toFixed(3) + ' 사이입니다.</span>' +
+        '<br>' + NM[w[0]] + ' 얼굴 한 장과 다른 사람 얼굴 한 장을 아무렇게나 뽑아 ' + w[4] + '를 견주면, <b>100번 중 ' + Math.round(auc * 100) + '번</b>은 ' + NM[w[0]] + ' 쪽이 더 ' + (w[3] > 0 ? '큽니다' : '어둡습니다') + '(AUC ' + auc.toFixed(2) + ').' +
+        '<br><span class="small">100번 중 50번이면 낱말과 숫자가 상관없는 것이고, 100번이면 두 무리가 완전히 갈리는 것입니다. 색 막대 = ' + NM[w[0]] + ', 회색 = 다른 두 사람. 막대가 겹친 자리가 규칙이 틀리거나 모름이 되는 자리입니다.</span>'; }
     draw();
   };
 
