@@ -83,8 +83,30 @@ faces = [dict(i=i, name=N[i], f=[round(float(v), 4) for v in F0[i]], need=int(ne
               px=[int(v) for v in np.round(X[i] * 255).astype(np.uint8).reshape(-1)]) for i in pick]
 adv = dict(n=int(len(ok_h)), med=int(np.median(need)), mn=int(need.min()), mx=int(need.max()), mean=round(float(need.mean()), 1),
            le3=int((need <= 3).sum()), le5=int((need <= 5).sum()), verified=int(chk_ok), hist=hist, faces=faces)
+
+# 6) 흰 점 기준 보정(white patch, Land의 레티넥스 계열): 얼굴 그림 전체의 채널별 99번째 백분위를 빛으로 어림해 나눈다
+def wpatch(Z):
+    est = np.percentile(Z.reshape(len(Z), -1, 3), 99, axis=1); est = est / est.max(1, keepdims=True)
+    return np.clip(Z / est[:, None, None, :], 0, 1)
+P99 = np.percentile(X.reshape(len(X), -1, 3), 99, axis=1)
+wp = {}
+for nm, lamp in LAMP.items():
+    wp[nm] = [score(judge(feats(wpatch(np.clip(X * ((1 - t) + t * lamp), 0, 1))))) for t in ts]
+wp['orig'] = score(judge(feats(wpatch(X)))); Fbw = feats(wpatch(Z)); wp['bg'] = score(judge(Fbw))
+# 7) 모든 점을 조금씩(L∞): 머리 자리 280점의 초록 +ε, 파랑 −ε (0~1로 자름) — 맞게 판정된 하루 150장마다 뒤집히는 가장 작은 ε
+epsl = []
+for i in ok_h:
+    a = X[i, 2:12, 6:34, :]; lo, hi = 0.0, 0.5
+    for _ in range(40):
+        m = (lo + hi) / 2; b = a.copy(); b[..., 1] = np.clip(b[..., 1] + m, 0, 1); b[..., 2] = np.clip(b[..., 2] - m, 0, 1)
+        if (b[..., 1] - b[..., 2]).mean() >= 0.02: hi = m
+        else: lo = m
+    epsl.append(hi)
+epsl = np.array(epsl)
+adv['linf'] = dict(mn=round(float(epsl.min()) * 255, 1), med=round(float(np.median(epsl)) * 255, 1), mx=round(float(epsl.max()) * 255, 1),
+                   faces=[float(np.ceil(float(epsl[list(ok_h).index(f['i'])]) * 2550) / 10) for f in faces])
 HM = X[:, 2:12, 6:34, :].mean(axis=(1, 2))
-out = dict(rgb=[[round(float(v), 5) for v in r] for r in HM], fbg=[[round(float(v), 4) for v in r] for r in Fb], base=base, cond=cond, prior=prior, light=light, ts=ts, lamp={k: [float(x) for x in v] for k, v in LAMP.items()}, bg=bg, adv=adv)
+out = dict(p99=[[round(float(v), 5) for v in r] for r in P99], fbgw=[[round(float(v), 4) for v in r] for r in Fbw], wp=wp, rgb=[[round(float(v), 5) for v in r] for r in HM], fbg=[[round(float(v), 4) for v in r] for r in Fb], base=base, cond=cond, prior=prior, light=light, ts=ts, lamp={k: [float(x) for x in v] for k, v in LAMP.items()}, bg=bg, adv=adv)
 open(os.path.join(R0, 'assets/js/c0_shift_data.js'), 'w').write('/* build/make_c0_shift.py로 생성 */\nvar C0SH=' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n')
 pr = {k: v for k, v in out.items() if k not in ('light', 'adv', 'prior', 'rgb', 'fbg')}
 print(json.dumps(pr, ensure_ascii=False))
@@ -92,7 +114,7 @@ print('prior', prior['rows'], prior['lik'])
 for nm in light:
     print(nm, [(r['t'], r['ok'], r['bad'], r['unk']) for r in light[nm]])
 print('warm t=.3 by', light['warm'][6]['by']); print('cool t=.3 by', light['cool'][6]['by'])
-print('adv', {k: v for k, v in adv.items() if k != 'faces'}, [(f['name'], f['f'], f['need']) for f in faces])
+print('wp', wp['orig'], wp['bg'], [(nm, wp[nm][6]) for nm in LAMP]); print('adv', {k: v for k, v in adv.items() if k != 'faces'}, [(f['name'], f['f'], f['need']) for f in faces])
 # 풀이용 교차표(원래 판정 → 바뀐 판정)
 def cross(P):
     from collections import Counter

@@ -168,6 +168,26 @@ chk['5-4 f_0457 −0.0564 · 21.39 · 1.345 · 17개 22.23 → 0.023 · 16개 0.
 chk['5-3 숲속 카페 모아 노란기 0.099 · 모아 중 13장'] = (GA_ := json.loads(open(os.path.join(R0, 'assets/js/c0_gallery_data.js')).read().split('var C0GAL=')[1].rstrip(';\n')))['g3_28']['faces'][0]['f'][2] == 0.099 and int((Fa[La == 'moa', 2] > 0.099).sum()) == 13
 chk['5-3 교실 복도 시아 → 모아 0.033'] = (GA_['g6_55']['faces'][0]['who'], GA_['g6_55']['faces'][0]['f']) == ('moa', [0.357, 0.06, 0.033])
 
+# ── 5부 보완: 오즈 꼴 · 사전확률 보정 · 흰 점 기준 보정 · 모든 점 공격
+LSv = (158 / 175) / (21 / 362); po_ = 175 / 362; q_ = LSv * po_
+chk['5-1 LS 15.56 · 사전 오즈 0.483 · 사후 7.52 → 0.883'] = (round(LSv, 2), round(po_, 3), round(q_, 2), round(q_ / (1 + q_), 3)) == (15.56, 0.483, 7.52, 0.883)
+r_ = (0.02 / 0.98) / ((175 / 537) / (362 / 537)); q2 = (158 / 21) * r_
+chk['5-2 오즈 비 0.0422 → 0.318 → 0.241'] = (round(r_, 4), round(q2, 3), round(q2 / (1 + q2), 3)) == (0.0422, 0.318, 0.241)
+def wpatch(Z):
+    est = _n.percentile(Z.reshape(len(Z), -1, 3), 99, axis=1); est = est / est.max(1, keepdims=True); return _n.clip(Z / est[:, None, None, :], 0, 1)
+chk['5-3 보정: 원래 422 · 따뜻 0.3 → 422 · 푸른 0.3 → 423 · 배경 360'] = (sc(ft3(wpatch(Xf)))[0][0], sc(ft3(wpatch(Xf * (0.7 + 0.3 * WARM))))[0][0], sc(ft3(wpatch(Xf * (0.7 + 0.3 * COOL))))[0][0], sc(ft3(wpatch(Zb)))[0][0]) == (422, 422, 423, 360)
+eps_ = []
+for i in range(537):
+    if L[i] != 'haru' or P0[i] != 'haru': continue
+    a_ = Xf[i, 2:12, 6:34, :]; lo, hi = 0.0, 0.5
+    for _ in range(40):
+        m_ = (lo + hi) / 2; b_ = a_.copy(); b_[..., 1] = _n.clip(b_[..., 1] + m_, 0, 1); b_[..., 2] = _n.clip(b_[..., 2] - m_, 0, 1)
+        if (b_[..., 1] - b_[..., 2]).mean() >= 0.02: hi = m_
+        else: lo = m_
+    eps_.append(hi)
+eps_ = _n.array(eps_) * 255
+chk['5-4 모든 점 ε 4.0~15.0 · 가운데 8.7 · f_0457 약 10'] = (round(float(eps_.min()), 1), round(float(eps_.max()), 1), round(float(_n.median(eps_)), 1), round((0.02 + 0.0564) / 2, 3), round((0.02 + 0.0564) / 2 * 255, 1)) == (4.0, 15.0, 8.7, 0.038, 9.7)
+
 
 # ── 그림으로 보는 예(받은 그림 58장)
 GA = json.loads(open(os.path.join(R0, 'assets/js/c0_gallery_data.js')).read().split('var C0GAL=')[1].rstrip(';\n'))
