@@ -29,7 +29,7 @@ for i, s in enumerate([
 
 BODY = {
  1: [("규칙 한 줄 — 이러면 이렇다", ["haru", "teacher"], "the Drawing Teacher points at a blackboard with a single big arrow from a pink color swatch to a small portrait frame (no letters); Haru nods holding a notebook"),
-     ("머리 영역의 색을 실제로 잰다", ["sia", "fly"], "Sia holds a large clear ruler-shaped color meter over the top part of a face drawing on a desk; a small glowing color swatch appears on the meter; the Fruit Fly reads it"),
+     ("머리 자리의 색을 실제로 잰다", ["sia", "fly"], "Sia holds a large clear ruler-shaped color meter over the top part of a face drawing on a desk; a small glowing color swatch appears on the meter; the Fruit Fly reads it"),
      ("아무 규칙에도 안 맞으면 '모름'", ["bot", "moa"], "AbaBot drops a strange picture card into a gray tray marked only with a question-mark-shaped empty frame (no text); Moa watches curiously"),
      ("규칙의 장점 — 까닭이 바로 보인다", ["doctor", "haru"], "the Professor holds a picture card and a single rule card side by side, a glowing thread connecting the color swatch on the rule card to the hair in the picture; Haru smiles")],
  2: [("두 규칙이 같은 그림에 걸린다", ["sia", "moa"], "two overlapping colored transparent boxes on a table, one pink and one golden; a picture card sits exactly in the overlap; Sia and Moa both point at it"),

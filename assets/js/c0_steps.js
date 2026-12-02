@@ -24,7 +24,7 @@
     rng(c, '기준값', 0, 0.25, 0.01, t, function (v) { t = v; draw(); }); draw();
   };
 
-  /* 1-2 머리 영역 재기: 얼굴 그림을 캔버스에 그려 직접 평균을 낸다 */
+  /* 1-2 머리 자리 재기: 얼굴 그림을 캔버스에 그려 직접 평균을 낸다 */
   S.c0s_measure = function (h) {
     var row = el('div', null, 'mrow'), cv = el('canvas'), o = out(h), c = ctl(h), pick = 27; cv.width = 200; cv.height = 200; cv.className = 'mcv'; row.appendChild(cv); h.insertBefore(row, o);
     var ex = [[27, '하루 f_0030'], [3, '시아 f_0006'], [1, '모아 f_0002'], [99, '시아 f_0104(흰 모자)'], [0, '시아 f_0001']];
@@ -236,11 +236,11 @@
     var x = cv.getContext('2d'), mn = 1, mx = 0; P.heat.forEach(function (v) { mn = Math.min(mn, v); mx = Math.max(mx, v); });
     for (var k = 0; k < 1600; k++) { var t = (P.heat[k] - mn) / (mx - mn), g = Math.round(255 * t); x.fillStyle = 'rgb(' + g + ',' + g + ',' + Math.round(g * 0.8 + 40) + ')'; x.fillRect((k % 40) * 6, Math.floor(k / 40) * 6, 6, 6); }
     x.strokeStyle = '#e8590c'; x.lineWidth = 3; x.strokeRect(P.pixel[0] * 6 - 2, P.pixel[1] * 6 - 2, 10, 10); x.strokeStyle = '#0f8f84'; x.lineWidth = 2; x.strokeRect(6 * 6, 2 * 6, 28 * 6, 10 * 6);
-    side.innerHTML = '<span class="small">열지도: 그 점 하나로 가장 잘 맞힐 때의 학습 맞힌 비율(' + (mn * 100).toFixed(0) + '% 어두움 ~ ' + (mx * 100).toFixed(0) + '% 밝음)<br>주황 = 기계가 고른 점 · 청록 = 1부의 머리 영역</span>';
+    side.innerHTML = '<span class="small">열지도: 그 점 하나로 가장 잘 맞힐 때의 학습 맞힌 비율(' + (mn * 100).toFixed(0) + '% 어두움 ~ ' + (mx * 100).toFixed(0) + '% 밝음)<br>주황 = 기계가 고른 점 · 청록 = 1부의 머리 자리</span>';
     var g = el('div', null, 'grid'); P.test_idx.slice(0, 12).forEach(function (i) { var f = el('figure'), c2 = el('canvas'); c2.width = 40; c2.height = 40; var im = new Image(); im.onload = function () { var q = c2.getContext('2d'); q.drawImage(im, 0, 0, 40, 40); q.strokeStyle = '#e8590c'; q.lineWidth = 1; q.strokeRect(P.pixel[0] - 1.5, P.pixel[1] - 1.5, 3, 3); }; im.src = CARD + D.name[i]; f.appendChild(c2); f.appendChild(el('figcaption', NM[L[i]])); g.appendChild(f); }); h.appendChild(g);
     var r = P.res;
     o.innerHTML = '기계가 고른 규칙: <b>점 (' + P.pixel[0] + ', ' + P.pixel[1] + ')의 ' + P.chname + ' ' + (P.dir < 0 ? '<' : '≥') + ' ' + P.t + '이면 하루</b> — 후보 최대 4,800 × ' + (P.ntr - 1) + ' = ' + (4800 * (P.ntr - 1)).toLocaleString() + '개 중에서 학습 그림으로 고름' +
-      '<table class="small"><tr><th>규칙</th><th>학습 ' + P.ntr + '장</th><th>시험 ' + P.nte + '장</th></tr><tr><td>점 하나 규칙(기계가 고름)</td><td>' + r.pix.train + '%</td><td><b>' + r.pix.test + '%</b></td></tr><tr><td>머리 영역 붉은빛 ≥ 0.06(1부, 사람이 고름)</td><td>' + r.reg.train + '%</td><td><b>' + r.reg.test + '%</b></td></tr><tr><td>아무것도 안 보고 \'하루 아님\'</td><td>—</td><td>' + P.base + '%</td></tr></table>' +
+      '<table class="small"><tr><th>규칙</th><th>학습 ' + P.ntr + '장</th><th>시험 ' + P.nte + '장</th></tr><tr><td>점 하나 규칙(기계가 고름)</td><td>' + r.pix.train + '%</td><td><b>' + r.pix.test + '%</b></td></tr><tr><td>머리 자리 붉은빛 ≥ 0.06(1부, 사람이 고름)</td><td>' + r.reg.train + '%</td><td><b>' + r.reg.test + '%</b></td></tr><tr><td>아무것도 안 보고 \'하루 아님\'</td><td>—</td><td>' + P.base + '%</td></tr></table>' +
       '<span class="small">아래 카드: 시험 그림 몇 장과 기계가 고른 점(주황). 하루 그림에서는 번·머리카락, 다른 그림에서는 대개 흰 배경에 놓입니다.</span>';
   };
   /* 3-4 옮겨 보기 */
@@ -257,9 +257,9 @@
       q.strokeStyle = '#e8590c'; q.lineWidth = 3; q.strokeRect(P.pixel[0] * 5 - 2, P.pixel[1] * 5 - 2, 9, 9); q.strokeStyle = '#0f8f84'; q.lineWidth = 2; q.strokeRect(30, 10, 140, 50);
       var rows = P.shifts.map(function (s, i) { return '<td' + (s === dv ? ' style="background:#fff1e6"' : '') + '>' + (s > 0 ? '+' : '') + s + '</td>'; }).join('');
       function line(arr) { return P.shifts.map(function (s, i) { return '<td' + (s === dv ? ' style="background:#fff1e6"' : '') + (arr[i] < P.base ? ' class="fail"' : '') + '>' + arr[i] + '</td>'; }).join(''); }
-      o.innerHTML = (axis === 'dx' ? '좌우' : '위아래') + '로 <b>' + (dv > 0 ? '+' : '') + dv + '</b>점 옮긴 시험 그림 ' + P.nte + '장: 점 하나 규칙 <b>' + a + '%</b> · 머리 영역 규칙 <b>' + b2 + '%</b> · 기준 맞힘 ' + P.base + '%' +
-        '<table class="small"><tr><th>옮긴 점</th>' + rows + '</tr><tr><td>점 하나</td>' + line(P.res.pix[axis]) + '</tr><tr><td>머리 영역</td>' + line(P.res.reg[axis]) + '</tr></table>' +
-        '<span class="small">붉은 숫자 = 아무것도 안 보고 찍는 ' + P.base + '%보다 낮음. 그림의 주황 = 점 하나 규칙이 보는 자리, 청록 = 머리 영역.</span>'; }
+      o.innerHTML = (axis === 'dx' ? '좌우' : '위아래') + '로 <b>' + (dv > 0 ? '+' : '') + dv + '</b>점 옮긴 시험 그림 ' + P.nte + '장: 점 하나 규칙 <b>' + a + '%</b> · 머리 자리 규칙 <b>' + b2 + '%</b> · 기준 맞힘 ' + P.base + '%' +
+        '<table class="small"><tr><th>옮긴 점</th>' + rows + '</tr><tr><td>점 하나</td>' + line(P.res.pix[axis]) + '</tr><tr><td>머리 자리</td>' + line(P.res.reg[axis]) + '</tr></table>' +
+        '<span class="small">붉은 숫자 = 아무것도 안 보고 찍는 ' + P.base + '%보다 낮음. 그림의 주황 = 점 하나 규칙이 보는 자리, 청록 = 머리 자리.</span>'; }
   };
 
 
@@ -333,7 +333,7 @@
     function show(i) { var r = RECIPE[L[i]];
       o.innerHTML = (i == null ? '틀린 그림 <b>' + wr.length + '</b>장: ' + Object.keys(cnt).map(function (k) { return k + ' ' + cnt[k]; }).join(' · ') + '<br><span class="small">카드를 누르면 선생님이 보는 표시가 나옵니다.</span>' :
         '<b>' + D.name[i] + '</b> · 실제 <b>' + NM[L[i]] + '</b> → 규칙 판정 <b>' + NM[pred[i]] + '</b> · ' + RC.why(D.rules, F[i]) +
-        '<table class="small"><tr><th>선생님이 보는 표시(' + NM[L[i]] + '의 고정값)</th><th>머리 영역 평균색으로 잴 수 있나</th></tr>' + r.map(function (t) { return '<tr><td>' + t + '</td><td>' + (MEAS[t] ? '<span class="pass">잴 수 있음 — 색</span>' : '<span class="fail">잴 수 없음 — 모양·위치</span>') + '</td></tr>'; }).join('') + '<tr><td>"어딘가 그 사람 같음"</td><td><span class="fail">말로도 적기 어려움</span></td></tr></table>'); }
+        '<table class="small"><tr><th>선생님이 보는 표시(' + NM[L[i]] + '의 고정값)</th><th>머리 자리 평균색으로 잴 수 있나</th></tr>' + r.map(function (t) { return '<tr><td>' + t + '</td><td>' + (MEAS[t] ? '<span class="pass">잴 수 있음 — 색</span>' : '<span class="fail">잴 수 없음 — 모양·위치</span>') + '</td></tr>'; }).join('') + '<tr><td>"어딘가 그 사람 같음"</td><td><span class="fail">말로도 적기 어려움</span></td></tr></table>'); }
     wr.forEach(function (i) { var f = el('figure'), im = el('img'); im.src = CARD + D.name[i]; im.style.borderColor = '#c9302c'; im.style.cursor = 'pointer'; im.addEventListener('click', function () { show(i); }); f.appendChild(im); f.appendChild(el('figcaption', NM[L[i]] + ' → ' + NM[pred[i]])); g.appendChild(f); });
     h.appendChild(g); show(null);
   };

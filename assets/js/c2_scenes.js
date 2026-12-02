@@ -85,7 +85,7 @@
   var RD = typeof RULE_DATA !== 'undefined' ? RULE_DATA : null;
   function faceSplit() { var r = Space3D.rng(5), m = RD.f.length, idx = []; for (var i = 0; i < m; i++) idx.push(i); for (i = m - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)), t = idx[i]; idx[i] = idx[j]; idx[j] = t; } var te = {}; idx.slice(0, 160).forEach(function (i) { te[i] = 1; }); return te; }
   S.c2_tree = function (host) {
-    if (!RD) return; var g = scaffold(host, '분류 0의 세 숫자(머리 영역 색)로 나무를 배운다 — 사람이 쓴 규칙과 비교', RuleCore.FEAT), depth = 2, te = faceSplit();
+    if (!RD) return; var g = scaffold(host, '분류 0의 세 숫자(머리 자리 색)로 나무를 배운다 — 사람이 쓴 규칙과 비교', RuleCore.FEAT), depth = 2, te = faceSplit();
     var FF = RD.f, LL = RD.lab, tr = []; FF.forEach(function (f, i) { if (!te[i]) tr.push(i); });
     function draw() { var t = cart(FF, LL, tr, 0, depth, 3), okT = 0, okS = 0, nT = 0, nS = 0; FF.forEach(function (f, i) { var ok = pred(t, f) === LL[i]; if (te[i]) { nS++; if (ok) okS++; } else { nT++; if (ok) okT++; } });
       var LF = leaves(t, [-1, -1, -1], [2, 2, 2], []), rs = RuleCore.score(RD.rules, FF, LL);
@@ -150,7 +150,7 @@
       var accB = ok / tei.length; B.out.innerHTML = '고른 축 ' + ax.map(function (a) { return a + 1; }).join(' · ') + ' → 시험 정확도 <b>' + pct(accB) + '</b> (모두 "아님"이라고 하면 ' + pct(D.R.lr_haru.base) + ')'; pass('b', tB && accB >= 0.9, B.out, '기준: 90% 이상 — 560가지 조합 중 몇 개만 넘습니다'); }
     [0, 1, 2].forEach(function (j) { sel(B.ctl, '축 ' + (j + 1), Array.apply(null, { length: 16 }).map(function (_, a) { return [a, '특징 축 ' + (a + 1)]; }), ax[j], function (v) { ax[j] = +v; tB = true; drawB(); }); }); drawB();
     /* 3. 나무 작업대 */
-    var C = board('3. 나무 작업대', '머리 영역 색 세 숫자로 질문 나무를 배워, 깊이 3 이하에서 시험 80% 이상', 'blue'), dC = 1, leafC = 3, tC = false;
+    var C = board('3. 나무 작업대', '머리 자리 색 세 숫자로 질문 나무를 배워, 깊이 3 이하에서 시험 80% 이상', 'blue'), dC = 1, leafC = 3, tC = false;
     function drawC() { if (!RD) return; var te = faceSplit(), tr = []; RD.f.forEach(function (f, i) { if (!te[i]) tr.push(i); }); var t = cart(RD.f, RD.lab, tr, 0, dC, leafC), ok = 0, ns = 0;
       RD.f.forEach(function (f, i) { if (te[i]) { ns++; if (pred(t, f) === RD.lab[i]) ok++; } }); C.out.innerHTML = '깊이 ' + dC + ' · 잎 하나에 최소 ' + leafC + '장 → 시험 <b>' + pct(ok / ns) + '</b>'; pass('c', tC && dC <= 3 && ok / ns >= 0.8, C.out, '기준: 깊이 3 이하, 80% 이상'); }
     rng(C.ctl, '깊이', 1, 6, 1, 1, function (x) { dC = x; tC = true; drawC(); }); rng(C.ctl, '잎 하나의 최소 장수', 1, 40, 1, 3, function (x) { leafC = x; tC = true; drawC(); }); drawC();

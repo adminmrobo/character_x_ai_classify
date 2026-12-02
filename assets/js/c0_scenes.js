@@ -19,7 +19,7 @@
 
   /* 1부: 규칙 = 조건과 결과 */
   S.c0_rule = function (host) {
-    var g = scaffold(host, '얼굴 537장을 머리 영역의 세 숫자로 놓고, 사람이 쓴 규칙 상자로 가르기'), on = [true, true, true], pick = 0;
+    var g = scaffold(host, '얼굴 537장을 머리 자리의 세 숫자로 놓고, 사람이 쓴 규칙 상자로 가르기'), on = [true, true, true], pick = 0;
     function cur() { return D.rules.filter(function (r, i) { return on[i]; }); }
     function draw() { var rules = cur(), s = RC.score(rules, F, L);
       g.sp.items = cards(s.pred, { ring: function (i) { return i === pick ? '#e8590c' : (s.pred[i] !== L[i] ? (s.pred[i] === 'unknown' ? '#9aa5b1' : '#c9302c') : null); }, card: function (i) { return i === pick || !!CS[i]; } });
@@ -98,7 +98,7 @@
     /* 4. 예외 진단 데스크 */
     var E = board('4. 예외 진단 데스크', '규칙이 틀린 처음 보는 화풍 얼굴 다섯 장 — 가장 그럴듯한 원인 고르기', 'blue');
     var CASES = [['c1_r2_03.webp', 'a'], ['g1_g3_13.webp', 'b'], ['c1_r1_01.webp', 'c'], ['g1_g4_18.webp', 'd'], ['g1_g7_34.webp', 'e']];
-    var OPT = [['', '고르세요'], ['a', '흑백 그림이라 머리색 숫자가 없다'], ['b', '분홍 배경이 머리 영역에 섞여 다른 인물의 색이 되었다'], ['c', '옅게 칠한 화풍이라 기준값을 살짝 넘었다'], ['d', '머리 위의 밝은 창·하늘이 머리 영역에 들어갔다(얼굴 자리 어긋남)'], ['e', '흰 머리띠와 밝은 머리색이 머리 영역을 하얗게 만들었다']];
+    var OPT = [['', '고르세요'], ['a', '흑백 그림이라 머리색 숫자가 없다'], ['b', '분홍 배경이 머리 자리에 섞여 다른 인물의 색이 되었다'], ['c', '옅게 칠한 화풍이라 기준값을 살짝 넘었다'], ['d', '머리 위의 밝은 창·하늘이 머리 자리에 들어갔다(얼굴 자리 어긋남)'], ['e', '흰 머리띠와 밝은 머리색이 머리 자리를 하얗게 만들었다']];
     var ans = {}, gE = el('div', null, 'grid'); E.b.insertBefore(gE, E.out);
     function drawE() { var ok = CASES.filter(function (c, i) { return ans[i] === c[1]; }).length; E.out.innerHTML = '맞힌 원인 <b>' + ok + '</b>/5'; pass('d', ok === 5, E.out, '기준: 5/5'); }
     CASES.forEach(function (c, i) { var x = D.new.filter(function (q) { return q.name === c[0]; })[0], pred = RC.judge(D.rules, x.f), f = el('figure'), im = el('img'); im.src = NEWC + c[0]; f.appendChild(im);

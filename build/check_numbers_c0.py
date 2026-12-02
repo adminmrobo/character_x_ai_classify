@@ -75,10 +75,10 @@ chk['2^40 ≈ 1조 1천억'] = 1.09e12 < 2 ** 40 < 1.1e12
 chk['짝 3/45/4,950/190 · 나무 1,365'] = ([n * (n - 1) // 2 for n in (3, 10, 100, 20)], sum(4 ** k for k in range(6))) == ([3, 45, 4950, 190], 1365)
 chk['후보 4,800 × 268'] = 4800 * 268 == 1286400 and px['ntr'] == 269 and px['nte'] == 268
 chk['고른 점 (38,8) 초록 0.563'] = (px['pixel'], px['chname'], px['t']) == ([38, 8], '초록', 0.563)
-chk['점 하나 87.4/85.4 · 머리 영역 71.7/78.4 · 기준 68.3'] = (px['res']['pix']['train'], px['res']['pix']['test'], px['res']['reg']['train'], px['res']['reg']['test'], px['base']) == (87.4, 85.4, 71.7, 78.4, 68.3)
+chk['점 하나 87.4/85.4 · 머리 자리 71.7/78.4 · 기준 68.3'] = (px['res']['pix']['train'], px['res']['pix']['test'], px['res']['reg']['train'], px['res']['reg']['test'], px['base']) == (87.4, 85.4, 71.7, 78.4, 68.3)
 sh = px['shifts']; P_ = px['res']
 chk['좌 3점 64.6 · 좌 4점 62.7'] = (P_['pix']['dx'][sh.index(-3)], P_['pix']['dx'][sh.index(-4)]) == (64.6, 62.7)
-chk['머리 영역 좌우 77.2~81.3 · 위 4점 69.8'] = (min(P_['reg']['dx']), max(P_['reg']['dx']), P_['reg']['dy'][sh.index(-4)]) == (77.2, 81.3, 69.8)
+chk['머리 자리 좌우 77.2~81.3 · 위 4점 69.8'] = (min(P_['reg']['dx']), max(P_['reg']['dx']), P_['reg']['dy'][sh.index(-4)]) == (77.2, 81.3, 69.8)
 import numpy as _np
 from PIL import Image as _I
 Xp = _np.stack([_np.asarray(_I.open(os.path.join(R0, 'assets/faces', n)).convert('RGB').resize((40, 40)), dtype=_np.float32) / 255 for n in d['name']])
