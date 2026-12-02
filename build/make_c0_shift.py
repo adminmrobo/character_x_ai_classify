@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """분류편 0 · 5부 '주변이 바뀌면 규칙이 무너진다' 실험 자료 — 얼굴 537장으로 실제로 계산한다
 1) 조건부 확률: 규칙 조건 E가 맞았을 때 그 인물일 확률 P(인물 | E) — 베이즈 정리로 다시 계산
-2) 사진 묶음의 구성(사전확률)을 바꾸면 같은 규칙의 P(모아 | 노란기 ≥ 0.02)가 어떻게 바뀌나
+2) 사진 묶음의 구성(사전확률)을 바꾸면 같은 규칙의 P(모아 | 노란빛 ≥ 0.02)가 어떻게 바뀌나
 3) 조명을 바꾸면(같은 얼굴에 따뜻한 빛·푸른 빛을 섞으면) 맞힘·틀림·모름이 어떻게 바뀌나 — 학습 때와 다른 분포
 4) 배경 바꾸기: 머리 자리에 섞인 흰 배경 점만 연노랑으로 칠하면 판정이 어떻게 바뀌나
 5) 적대적 공격: 하루 얼굴의 머리 자리(280점)에 노란 점 몇 개를 찍어야 '모아'로 뒤집히나(가장 효과 큰 점부터)
@@ -76,7 +76,7 @@ for i, k in zip(ok_h, need):
     Zi = X[i].copy(); a = Zi[2:12, 6:34, :].reshape(-1, 3); gain = 1.0 - (a[:, 1] - a[:, 2]); o = np.argsort(-gain)[:k]
     a[o] = YEL; Zi[2:12, 6:34, :] = a.reshape(10, 28, 3); chk_ok += judge(feats(Zi[None]))[0] == 'moa'
 hist = [int((need == k).sum()) for k in range(int(need.max()) + 1)]
-# 패널용 하루 얼굴 4장(붉은기가 가장 또렷한 것·보통·기준 가까운 것) 40×40 픽셀
+# 패널용 하루 얼굴 4장(붉은빛이 가장 또렷한 것·보통·기준 가까운 것) 40×40 픽셀
 order = ok_h[np.argsort(F0[ok_h, 1])]
 pick = [int(order[-1]), int(order[len(order) // 2]), int(order[2]), int(order[len(order) // 4])]
 faces = [dict(i=i, name=N[i], f=[round(float(v), 4) for v in F0[i]], need=int(need[list(ok_h).index(i)]),

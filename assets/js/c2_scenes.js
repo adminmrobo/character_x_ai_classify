@@ -80,7 +80,7 @@
     return { f: best.f, t: best.t, l: cart(X, Yv, idx.filter(function (i) { return X[i][best.f] < best.t; }), depth + 1, maxD, minLeaf), r: cart(X, Yv, idx.filter(function (i) { return X[i][best.f] >= best.t; }), depth + 1, maxD, minLeaf) }; }
   function pred(t, x) { while (!t.leaf) t = x[t.f] < t.t ? t.l : t.r; return t.leaf; }
   function leaves(t, lo_, hi_, out) { if (t.leaf) { out.push({ lab: t.leaf, lo: lo_, hi: hi_, n: t.n }); return out; } var h = hi_.slice(); h[t.f] = t.t; leaves(t.l, lo_, h, out); var l = lo_.slice(); l[t.f] = t.t; leaves(t.r, l, hi_, out); return out; }
-  function treeText(t, ind) { ind = ind || ''; if (t.leaf) return ind + '→ <b>' + ({ haru: '하루', sia: '시아', moa: '모아' })[t.leaf] + '</b> (' + t.n + '장)<br>'; var F = ['밝기', '붉은기', '노란기'];
+  function treeText(t, ind) { ind = ind || ''; if (t.leaf) return ind + '→ <b>' + ({ haru: '하루', sia: '시아', moa: '모아' })[t.leaf] + '</b> (' + t.n + '장)<br>'; var F = ['밝기', '붉은빛', '노란빛'];
     return ind + F[t.f] + ' &lt; ' + t.t.toFixed(3) + ' ?<br>' + treeText(t.l, ind + '&nbsp;&nbsp;예 ') + treeText(t.r, ind + '&nbsp;&nbsp;아니오 '); }
   var RD = typeof RULE_DATA !== 'undefined' ? RULE_DATA : null;
   function faceSplit() { var r = Space3D.rng(5), m = RD.f.length, idx = []; for (var i = 0; i < m; i++) idx.push(i); for (i = m - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)), t = idx[i]; idx[i] = idx[j]; idx[j] = t; } var te = {}; idx.slice(0, 160).forEach(function (i) { te[i] = 1; }); return te; }

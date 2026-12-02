@@ -26,7 +26,7 @@
       g.sp.extras = function (api, layer) { if (layer === 'front') rules.forEach(function (r) { RC.drawBox(api, r, BOXC[r[0]]); }); }; g.sp.render();
       g.grid.innerHTML = ''; fig(g.grid, CARD + D.name[pick], '고른 얼굴 · 실제 ' + RC.WHO[L[pick]][0], '#e8590c');
       g.out.innerHTML = '<span class="small">규칙(위에서부터 차례로 봄)</span><br>' + ruleText(rules) + '<br>' + line3(s) +
-        '<br>고른 얼굴: 밝기 ' + F[pick][0].toFixed(3) + ' · 붉은기 ' + F[pick][1].toFixed(3) + ' · 노란기 ' + F[pick][2].toFixed(3) + ' — <b>' + RC.why(rules, F[pick]) + '</b>'; }
+        '<br>고른 얼굴: 밝기 ' + F[pick][0].toFixed(3) + ' · 붉은빛 ' + F[pick][1].toFixed(3) + ' · 노란빛 ' + F[pick][2].toFixed(3) + ' — <b>' + RC.why(rules, F[pick]) + '</b>'; }
     D.rules.forEach(function (r, i) { chk(g.ctl, RC.WHO[r[0]][0] + ' 규칙', true, function (c) { on[i] = c; draw(); }); });
     rng(g.ctl, '얼굴 번호', 0, n - 1, 1, 0, function (v) { pick = v; draw(); }); draw();
   };
@@ -80,14 +80,14 @@
     var A = board('1. 규칙 작성대', '규칙의 기준값을 직접 정해 시험 얼굴 18장 중 15장 이상 맞히기 — 규칙 세 줄로 이 시험지에서 낼 수 있는 가장 높은 점수가 15장입니다(규칙의 천장)', 'blue'), ra = RC.copyRules(D.rules), touched = false;
     ra[0][1][0][1] = 0.12; ra[1][1][0][1] = 0.12; ra[2][1][0][2] = 0.4;   /* 일부러 어긋난 시작값 */
     function drawA() { var s = RC.score(ra, TF, TL); A.out.innerHTML = ruleText(ra) + '<br>시험 18장: 맞힘 <b>' + s.ok + '</b> · 틀림 ' + s.wrong + ' · 모름 ' + s.unknown; pass('a', touched && s.ok >= 15, A.out, '기준: 15장 이상(직접 조작해야 판정)'); }
-    [['모아: 노란기 ≥', 0, 0, 1], ['하루: 붉은기 ≥', 1, 0, 1], ['시아: 밝기 <', 2, 0, 2], ['시아: 붉은기 <', 2, 1, 2]].forEach(function (q) {
+    [['모아: 노란빛 ≥', 0, 0, 1], ['하루: 붉은빛 ≥', 1, 0, 1], ['시아: 밝기 <', 2, 0, 2], ['시아: 붉은빛 <', 2, 1, 2]].forEach(function (q) {
       rng(A.ctl, q[0], q[0].indexOf('밝기') > 0 ? 0.3 : -0.02, q[0].indexOf('밝기') > 0 ? 0.8 : 0.2, 0.01, ra[q[1]][1][q[2]][q[3]], function (x) { ra[q[1]][1][q[2]][q[3]] = x; touched = true; drawA(); }); });
     drawA();
     /* 2. 충돌 해결대 */
     var B = board('2. 충돌 해결대', '조건을 더해 두 규칙이 함께 맞는 그림을 0장으로, 맞힘은 420장 이상 유지(연구실 얼굴 537장)', 'blue'), ex = [false, false, false];
     function drawB() { var r = RC.copyRules(D.rules); if (ex[0]) r[1][1].push([2, -1, 0.02]); if (ex[1]) r[2][1].push([2, -1, 0.02]); if (ex[2]) r[2][1].push([0, 0, 0.3]);
       var s = RC.score(r, F, L); B.out.innerHTML = ruleText(r) + '<br>' + line3(s); pass('b', (ex[0] || ex[1] || ex[2]) && s.conflict === 0 && s.ok >= 420, B.out, '기준: 함께 맞는 그림 0장, 맞힘 420 이상'); }
-    chk(B.ctl, '하루 규칙에 "노란기 < 0.02" 더하기', false, function (c) { ex[0] = c; drawB(); }); chk(B.ctl, '시아 규칙에 "노란기 < 0.02" 더하기', false, function (c) { ex[1] = c; drawB(); }); chk(B.ctl, '시아 규칙에 "밝기 ≥ 0.3" 더하기', false, function (c) { ex[2] = c; drawB(); }); drawB();
+    chk(B.ctl, '하루 규칙에 "노란빛 < 0.02" 더하기', false, function (c) { ex[0] = c; drawB(); }); chk(B.ctl, '시아 규칙에 "노란빛 < 0.02" 더하기', false, function (c) { ex[1] = c; drawB(); }); chk(B.ctl, '시아 규칙에 "밝기 ≥ 0.3" 더하기', false, function (c) { ex[2] = c; drawB(); }); drawB();
     /* 3. 폭발 계산기 */
     var C = board('3. 폭발 계산기', '특징 5개 × 값 4가지(1,024가지), 규칙 예산 100개. 규칙 하나가 정하는 특징 수를 줄여(나머지는 "상관없음") 덮는 비율 50% 이상 만들기', 'green'), sfix = 5, tC = false;
     function drawC() { var each = Math.pow(4, 5 - sfix), cov = Math.min(1, 100 * each / 1024), q = Math.pow(sfix / 5, 2), pc = Math.pow(q * 0.25 + (1 - q), 5);
@@ -102,7 +102,7 @@
     var ans = {}, gE = el('div', null, 'grid'); E.b.insertBefore(gE, E.out);
     function drawE() { var ok = CASES.filter(function (c, i) { return ans[i] === c[1]; }).length; E.out.innerHTML = '맞힌 원인 <b>' + ok + '</b>/5'; pass('d', ok === 5, E.out, '기준: 5/5'); }
     CASES.forEach(function (c, i) { var x = D.new.filter(function (q) { return q.name === c[0]; })[0], pred = RC.judge(D.rules, x.f), f = el('figure'), im = el('img'); im.src = NEWC + c[0]; f.appendChild(im);
-      f.appendChild(el('figcaption', RC.WHO[x.lab][0] + ' → 판정 ' + RC.WHO[pred][0] + '<br><small>밝기 ' + x.f[0].toFixed(3) + ' · 붉은기 ' + x.f[1].toFixed(3) + ' · 노란기 ' + x.f[2].toFixed(3) + '</small>'));
+      f.appendChild(el('figcaption', RC.WHO[x.lab][0] + ' → 판정 ' + RC.WHO[pred][0] + '<br><small>밝기 ' + x.f[0].toFixed(3) + ' · 붉은빛 ' + x.f[1].toFixed(3) + ' · 노란빛 ' + x.f[2].toFixed(3) + '</small>'));
       var s = el('select'); OPT.forEach(function (o) { var op = el('option', o[1]); op.value = o[0]; s.appendChild(op); }); s.addEventListener('change', function () { ans[i] = s.value; drawE(); }); f.appendChild(s); gE.appendChild(f); });
     drawE();
     var sum = el('p', '합격한 작업대: <b id="bench-sum">' + Object.keys(done).length + '/4</b>', 'small'); wrap.insertBefore(sum, wrap.firstChild);

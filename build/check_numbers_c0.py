@@ -17,7 +17,7 @@ chk['425/27/85'] = (ok, len(F) - ok - un, un) == (425, 27, 85)
 P2 = [j(R, f, 'sia') for f in F]; ok2 = sum(p == l for p, l in zip(P2, L)); chk['시아 기본값 481/56'] = (ok2, 537 - ok2) == (481, 56)
 chk['79.1/89.6'] = (round(425 / 537 * 100, 1), round(481 / 537 * 100, 1)) == (79.1, 89.6)
 chk['5.0/10.4'] = (round(27 / 537 * 100, 1), round(56 / 537 * 100, 1)) == (5.0, 10.4)
-c = Counter(l for f, l in zip(F, L) if f[1] >= 0.06); chk['붉은기 0.06: 275=158+107+10'] = (sum(c.values()), c['haru'], c['moa'], c['sia']) == (275, 158, 107, 10)
+c = Counter(l for f, l in zip(F, L) if f[1] >= 0.06); chk['붉은빛 0.06: 275=158+107+10'] = (sum(c.values()), c['haru'], c['moa'], c['sia']) == (275, 158, 107, 10)
 rem = list(range(537)); seq = []
 for r in R:
     hit = [i for i in rem if m(r, F[i])]; rem = [i for i in rem if not m(r, F[i])]; seq.append((len(hit), Counter(L[i] for i in hit)))
@@ -33,7 +33,7 @@ f = F[27]; chk['f_0030'] = d['name'][27] == 'f_0030.webp' and [round(x, 3) for x
 Rr, G, B = 0.648, 0.449, 0.490; chk['f_0030 RGB 역산'] = (round((Rr + G + B) / 3, 3), round(Rr - G, 3), round(G - B, 3)) == (0.529, 0.199, -0.041)
 chk['f_0104 0.966'] = d['name'][99] == 'f_0104.webp' and round(F[99][0], 3) == 0.966
 c20 = Counter(l for f, l in zip(F, L) if f[1] >= 0.20); chk['0.20: 하루 44 섞임 0'] = (c20['haru'], c20['moa'] + c20['sia']) == (44, 0)
-chk['시아→모아 12, 모두 노란기≥0.02'] = all(F[i][2] >= 0.02 for i in range(537) if L[i] == 'sia' and P[i] == 'moa')
+chk['시아→모아 12, 모두 노란빛≥0.02'] = all(F[i][2] >= 0.02 for i in range(537) if L[i] == 'sia' and P[i] == 'moa')
 chk['샘플 186/176/175'] = (L.count('sia'), L.count('haru'), L.count('moa')) == (186, 176, 175)
 chk['4,800 / 784 / 3,072'] = (40 * 40 * 3, 28 * 28, 32 * 32 * 3) == (4800, 784, 3072)
 
@@ -65,7 +65,7 @@ def cfpick(f, two):
 chk['CF 고르기 423 · 합치면 404'] = (sum(cfpick(f, False) == l for f, l in zip(F, L)), sum(cfpick(f, True) == l for f, l in zip(F, L))) == (423, 404)
 chk['3!·10!'] = (6, 3628800) == (6, 3628800)
 chk['덮는 비율 0.125/0.5/0.7'] = (round((0.55 - 0.15) / 0.8 * (0.04 + 0.06) / 0.4, 3), round((0.16 - 0.02) / 0.28, 3), round((0.34 - 0.06) / 0.4, 3)) == (0.125, 0.5, 0.7)
-f17 = F[14]; chk['f_0017 노란기 0.046 붉은기 0.072'] = d['name'][14] == 'f_0017.webp' and (round(f17[2], 3), round(f17[1], 3)) == (0.046, 0.072)
+f17 = F[14]; chk['f_0017 노란빛 0.046 붉은빛 0.072'] = d['name'][14] == 'f_0017.webp' and (round(f17[2], 3), round(f17[1], 3)) == (0.046, 0.072)
 
 
 # ── 3부
@@ -165,7 +165,7 @@ chk['5-4 하루 150장 · 9~26 · 가운데 16 · 평균 15.9'] = (len(need_), i
 chk['5-4 비율 3.2~9.3% · 0.6~1.6%'] = (round(9 / 280 * 100, 1), round(26 / 280 * 100, 1), round(9 / 1600 * 100, 1), round(26 / 1600 * 100, 1)) == (3.2, 9.3, 0.6, 1.6)
 k57 = d['name'].index('f_0457.webp'); a_ = Xf[k57, 2:12, 6:34, :].reshape(-1, 3); yy = a_[:, 1] - a_[:, 2]; g_ = _n.sort(1 - yy)[::-1]
 chk['5-4 f_0457 −0.0564 · 21.39 · 1.345 · 17개 22.23 → 0.023 · 16개 0.0184'] = (round(float(yy.mean()), 4), round(float((0.02 - yy.mean()) * 280), 2), round(float(g_[0]), 3), round(float(g_[:17].sum()), 2), round(float(yy.mean() + g_[:17].sum() / 280), 3), round(float(yy.mean() + g_[:16].sum() / 280), 4)) == (-0.0564, 21.39, 1.345, 22.23, 0.023, 0.0184)
-chk['5-3 숲속 카페 모아 노란기 0.099 · 모아 중 13장'] = (GA_ := json.loads(open(os.path.join(R0, 'assets/js/c0_gallery_data.js')).read().split('var C0GAL=')[1].rstrip(';\n')))['g3_28']['faces'][0]['f'][2] == 0.099 and int((Fa[La == 'moa', 2] > 0.099).sum()) == 13
+chk['5-3 숲속 카페 모아 노란빛 0.099 · 모아 중 13장'] = (GA_ := json.loads(open(os.path.join(R0, 'assets/js/c0_gallery_data.js')).read().split('var C0GAL=')[1].rstrip(';\n')))['g3_28']['faces'][0]['f'][2] == 0.099 and int((Fa[La == 'moa', 2] > 0.099).sum()) == 13
 chk['5-3 교실 복도 시아 → 모아 0.033'] = (GA_['g6_55']['faces'][0]['who'], GA_['g6_55']['faces'][0]['f']) == ('moa', [0.357, 0.06, 0.033])
 
 # ── 5부 보완: 오즈 꼴 · 사전확률 보정 · 흰 점 기준 보정 · 모든 점 공격
@@ -199,7 +199,7 @@ fa_ = GA['g1_06']['faces'][0]['f']; fb_ = GA['g5_47']['faces'][0]['f']
 ta = _np.array(GA['g1_06']['thumb']) / 255; tb = _np.array(GA['g5_47']['thumb']) / 255
 chk['1-1 비교 0.195 · 0.042'] = (round(float(_np.abs(ta - tb).mean()), 3), round(sum(abs(a - b) for a, b in zip(fa_, fb_)) / 3, 3)) == (0.195, 0.042)
 chk['1-1 평균색·흰 배경'] = (GA['g1_06']['mean'], GA['g5_47']['mean'], GA['g5_47']['white']) == ([0.779, 0.647, 0.549], [0.883, 0.818, 0.764], 0.376)
-chk['노을 하루 → 모아(노란기 0.027)'] = (GA['g6_52']['faces'][0]['who'], GA['g6_52']['faces'][0]['f'][2]) == ('moa', 0.027)
+chk['노을 하루 → 모아(노란빛 0.027)'] = (GA['g6_52']['faces'][0]['who'], GA['g6_52']['faces'][0]['f'][2]) == ('moa', 0.027)
 chk['흑백 4컷 얼굴 3 · 모두 모름'] = [f['who'] for f in GA['g1_02']['faces']] == ['unknown'] * 3
 chk['하루 시트 경계 0.060'] = GA['g6_50']['faces'][0]['f'][1] == 0.06 and GA['g6_50']['faces'][0]['who'] == 'unknown'
 chk['야경 시아 넓히면 모아'] = j(widen(0.01), GA['g5_49']['faces'][0]['f']) == 'moa'
@@ -229,8 +229,8 @@ chk['4¹¹ = 4,194,304'] = 4 ** 11 == 4194304
 # ── 낱말과 숫자의 대응 근거
 def _auc(a, b): a = _n.array(a); b = _n.array(b); return float((a[:, None] > b[None, :]).mean() + 0.5 * (a[:, None] == b[None, :]).mean())
 chk['근거 AUC 0.90 · 0.92 · 0.81'] = (round(_auc(Fa[La == 'haru', 1], Fa[La != 'haru', 1]), 2), round(_auc(Fa[La == 'moa', 2], Fa[La != 'moa', 2]), 2), round(_auc(-Fa[La == 'sia', 0], -Fa[La != 'sia', 0]), 2)) == (0.9, 0.92, 0.81)
-chk['근거 하루 붉은기 0.180 · 0.065~0.236 · 다른 0.006~0.114'] = (round(float(_n.median(Fa[La == 'haru', 1])), 3), round(float(_n.percentile(Fa[La == 'haru', 1], 10)), 3), round(float(_n.percentile(Fa[La == 'haru', 1], 90)), 3), round(float(_n.percentile(Fa[La != 'haru', 1], 10)), 3), round(float(_n.percentile(Fa[La != 'haru', 1], 90)), 3)) == (0.18, 0.065, 0.236, 0.006, 0.114)
-chk['근거 모아 노란기 0.042 · 0.023~0.096 · 다른 −0.060~−0.002'] = (round(float(_n.median(Fa[La == 'moa', 2])), 3), round(float(_n.percentile(Fa[La == 'moa', 2], 10)), 3), round(float(_n.percentile(Fa[La == 'moa', 2], 90)), 3), round(float(_n.percentile(Fa[La != 'moa', 2], 10)), 3), round(float(_n.percentile(Fa[La != 'moa', 2], 90)), 3)) == (0.042, 0.023, 0.096, -0.06, -0.002)
+chk['근거 하루 붉은빛 0.180 · 0.065~0.236 · 다른 0.006~0.114'] = (round(float(_n.median(Fa[La == 'haru', 1])), 3), round(float(_n.percentile(Fa[La == 'haru', 1], 10)), 3), round(float(_n.percentile(Fa[La == 'haru', 1], 90)), 3), round(float(_n.percentile(Fa[La != 'haru', 1], 10)), 3), round(float(_n.percentile(Fa[La != 'haru', 1], 90)), 3)) == (0.18, 0.065, 0.236, 0.006, 0.114)
+chk['근거 모아 노란빛 0.042 · 0.023~0.096 · 다른 −0.060~−0.002'] = (round(float(_n.median(Fa[La == 'moa', 2])), 3), round(float(_n.percentile(Fa[La == 'moa', 2], 10)), 3), round(float(_n.percentile(Fa[La == 'moa', 2], 90)), 3), round(float(_n.percentile(Fa[La != 'moa', 2], 10)), 3), round(float(_n.percentile(Fa[La != 'moa', 2], 90)), 3)) == (0.042, 0.023, 0.096, -0.06, -0.002)
 chk['근거 시아 밝기 0.445 · 0.336~0.698 · 다른 0.522~0.812'] = (round(float(_n.median(Fa[La == 'sia', 0])), 3), round(float(_n.percentile(Fa[La == 'sia', 0], 10)), 3), round(float(_n.percentile(Fa[La == 'sia', 0], 90)), 3), round(float(_n.percentile(Fa[La != 'sia', 0], 10)), 3), round(float(_n.percentile(Fa[La != 'sia', 0], 90)), 3)) == (0.445, 0.336, 0.698, 0.522, 0.812)
 import re as _re
 _IT = {x['key']: x for x in json.load(open(os.path.join(R0, 'docs/image_requests/c0/items.json')))}
