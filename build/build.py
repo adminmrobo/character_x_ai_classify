@@ -9,10 +9,38 @@ from content_c3 import EP as C3
 from content_c4 import EP as C4
 from content_c5 import EP as C5
 EPS = [C0, C1, C2, C3, C4, C5]
+import big_builder
+from big_builder import build_big
+import big_c12, big_c345
+BIGS = {**big_c12.BIG, **big_c345.BIG}; EPXS = {**big_c12.EPX, **big_c345.EPX}; CBS = {**big_c12.CB, **big_c345.CB}
+big_builder.JOURNEY = [
+    ("make", "x", "그림을 숫자로", "분류 1", "미리 배운 눈 · 특징"),
+    ("make", "g", "겹침 · 튀는 그림 거르기", "분류 1", "지문 · 이상 점수"),
+    ("make", "b", "경계로 판정", "분류 2", "판별기 · 확률"),
+    ("make", "o", "무엇부터 볼까", "분류 3", "검수 순서"),
+    ("make", "a", "묶어서 검수 · 보고", "분류 4", "에이전트 고리 · 승인"),
+    ("learn", "s", "이름표 없이 정리", "분류 1", "무리 · 자기지도"),
+    ("learn", "l", "사람 이름표로 배우기", "분류 2", "경계 · 평가"),
+    ("learn", "q", "물어볼 그림 고르기", "분류 3", "능동학습 · 보상"),
+    ("learn", "f", "스스로 다시 배우기", "분류 5", "가짜 이름표"),
+]
+big_builder.JT.update(make="그림 한 장을 판정할 때 — 들어온 그림이 '하루 · 다른 인물 · 외부 그림'으로 가려지기까지", learn="판별기가 배울 때 — 그림과 이름표로 미리",
+                      mid="↑ 배운 결과(특징 · 경계 · 순서)를 판정할 때 꺼내 쓴다", name="그림 한 장의 여행",
+                      note="진한 상자가 이 부에서 다루는 곳입니다. 위 줄은 그림 한 장을 판정할 때마다 일어나는 일, 아래 줄은 판별기를 만들 때 미리 배워 두는 일입니다. 실제 서비스마다 짜임은 다르고 대부분 공개되지 않았습니다. 이 그림은 널리 알려진 방법을 기준으로 합니다.")
+for _s, _b in BIGS.items():
+    big_builder.ALL[int(_s[1:])] = big_builder.labmap(None, _b)
+big_builder.TRACK = "분류"
 for ep in EPS:
-    ep.setdefault("wip", ep["slug"] != "c0")
+    ep["wip"] = False
+    if ep["slug"] in BIGS:
+        for i, p in enumerate(ep["parts"], 1):
+            if CBS[ep["slug"]].get(i):
+                p["body"] = {k: (v[0], v[1]) for k, v in CBS[ep["slug"]][i].items()}
+        ep["gallery_cats"] = ep["fill_empty"] = True
     build(ep, ROOT)
-DONE = {"0"}   # 본문까지 완성된 편(나머지는 뼈대만 있어 '제작 중'으로 표시)
+    if ep["slug"] in BIGS:
+        build_big(ep, ROOT, BIGS[ep["slug"]], EPXS[ep["slug"]])
+DONE = {"0", "1", "2", "3", "4", "5"}   # 본문까지 완성된 편
 rows = [("0", "RULE BASE — 규칙으로 가르기", "00_rule/"), ("1", "비지도·자기지도 — 모아서 정리하기", "01_unsupervised/"), ("2", "지도학습 — 판별기 만들기", "02_supervised/"),
         ("3", "강화학습 — 무엇부터 물어보고 검수할까", "03_reinforcement/"), ("4", "에이전트 — 검수 에이전트", "04_agent/"), ("5", "자기 개선 — 자기 판정만 믿으면", "05_self_improve/")]
 _tc = os.path.join(ROOT, "assets", "img", "c1", "cover_track.webp")

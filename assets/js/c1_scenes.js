@@ -117,9 +117,23 @@
   };
   /* 6부: 자기지도(준비 중) */
   S.c1_selfsup = function (host) {
-    var g = scaffold(host, '자기지도 실험 장면(준비 중)');
-    g.sp.items = I.map(function (x, i) { return item(i, RES[i], '#9aa5b1', { card: false }); }); g.sp.render();
-    g.out.innerHTML = '같은 그림의 두 조각을 가깝게 두는 작은 실험은 확인 뒤 돌려서, 배운 특징으로 이 지도를 다시 그립니다.';
+    if (typeof C1SS === 'undefined') { host.textContent = '자료를 불러오지 못했습니다.'; return; }
+    var g = scaffold(host, '연구실 얼굴 550장 — 픽셀 주성분 지도와 자기지도로 배운 특징 지도', ['축 1', '축 2', '축 3']), mode = 'self', u = 1;
+    var CC = { haru: '#d6336c', sia: '#3d3d52', moa: '#b08900', doctor: '#7048e8' }, NM = { haru: '하루', sia: '시아', moa: '모아', doctor: '박사' };
+    function draw() {
+      var A = C1SS.pixel, B = C1SS.self;
+      g.sp.items = C1SS.lab.map(function (w, i) { var a = A[i], b = B[i], t = mode === 'self' ? u : 1 - u; return { p: [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t], img: '../assets/faces/f_' + ('000' + (i + 1)).slice(-4) + '.webp', card: i % 4 === 0, color: CC[w], r: 3 }; });
+      g.sp.render();
+      var r = C1SS.res, P = r.pixel, S2 = r.self;
+      g.out.innerHTML = '<table class="small"><tr><th></th><th>흔든 두 장 맞히기<br><small>시험 ' + r.n_te + '장 중 짝 찾기</small></th><th>같은 인물 이웃<br><small>1-NN 시험 정확도</small></th><th>무리 4개 순도</th></tr>'
+        + '<tr><td>픽셀 주성분 16축</td><td>' + P.match + '%</td><td>' + P.knn + '%</td><td>' + P.purity + '%</td></tr>'
+        + '<tr><td><b>자기지도 특징 16축</b></td><td><b>' + S2.match + '%</b></td><td>' + S2.knn + '%</td><td>' + S2.purity + '%</td></tr></table>'
+        + '<p>이름표 없이 배운 특징은 <b>흔든 같은 얼굴을 알아보는 힘</b>이 ' + P.match + '% → ' + S2.match + '%로 크게 늘었습니다. 그러나 <b>같은 인물끼리 모으는 힘</b>은 나아지지 않았습니다(' + P.knn + '% → ' + S2.knn + '%). 배운 문제(같은 그림 맞히기)와 우리가 원하는 일(인물 가르기)이 다르면 이런 일이 생깁니다 — 결과를 있는 그대로 적습니다.</p>';
+    }
+    var b1 = btn(g.ctl, '자기지도 특징 지도', function () { mode = 'self'; anim(); }), b2 = btn(g.ctl, '픽셀 지도', function () { mode = 'pixel'; anim(); });
+    function anim() { var t0 = performance.now(); u = 0; (function f(t) { u = Math.min(1, (t - t0) / 700); draw(); if (u < 1) requestAnimationFrame(f); })(t0); }
+    legend(host, Object.keys(CC).map(function (k) { return [CC[k], NM[k] + ' (색은 채점용 · 학습에는 쓰지 않음)']; }));
+    draw();
   };
   /* 7부: 무리 이름 */
   S.c1_names = function (host) {
