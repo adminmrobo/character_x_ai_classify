@@ -11,6 +11,9 @@ from content_c5 import EP as C5
 EPS = [C0, C1, C2, C3, C4, C5]
 import big_builder
 from big_builder import build_big
+import site_builder as _SB
+_SB.EPLIST = [("0 규칙", "00_rule", "분류편"), ("1 모아서 정리", "01_unsupervised", "분류편"), ("2 판별기", "02_supervised", "분류편"), ("3 묻는 순서", "03_reinforcement", "분류편"),
+              ("4 검수 에이전트", "04_agent", "분류편"), ("5 자기 개선", "05_self_improve", "분류편")]
 import big_c12, big_c345
 BIGS = {**big_c12.BIG, **big_c345.BIG}; EPXS = {**big_c12.EPX, **big_c345.EPX}; CBS = {**big_c12.CB, **big_c345.CB}
 big_builder.JOURNEY = [
@@ -52,3 +55,8 @@ h = [head("분류편 · 가르는 눈 — 캐릭터 × 인공지능", 0, []), '<
      '<p>읽는 순서: 분류 0 → 생성 0 → 분류 1 → 생성 1 → … · <a href="https://adminmrobo.github.io/character_x_ai/">시리즈 첫 화면</a> · <a href="https://adminmrobo.github.io/character_x_ai_generate/">생성편</a></p></main></body></html>']
 open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write("".join(h))
 print("built")
+# 빌드가 지운 지식 색인과 외국어판 언어 고르기를 다시 덧붙인다(ahnboat_translations가 덧붙인 것)
+import subprocess as _sp
+for _cmd in (["kg/reapply.py", ROOT], ["tools/reapply_i18n.py"]):
+    if os.path.exists(os.path.join(ROOT, _cmd[0])):
+        _r = _sp.run([sys.executable, os.path.join(ROOT, _cmd[0])] + _cmd[1:], capture_output=True, text=True); print(_r.stdout.strip()[-120:])
