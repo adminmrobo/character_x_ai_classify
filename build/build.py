@@ -40,6 +40,8 @@ for ep in EPS:
             if CBS[ep["slug"]].get(i):
                 p["body"] = {k: (v[0], v[1]) for k, v in CBS[ep["slug"]][i].items()}
         ep["gallery_cats"] = ep["fill_empty"] = True
+    if ep["slug"] == "c0":
+        ep["gallery_cats"] = True   # 0편 목차에도 참고 갤러리(단계로 보기)를 모아 보인다 — 같은 그림은 부마다 '그림으로 보는 예'에도 실림
     build(ep, ROOT)
     if ep["slug"] in BIGS:
         build_big(ep, ROOT, BIGS[ep["slug"]], EPXS[ep["slug"]])
@@ -57,6 +59,6 @@ open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write("".join(h))
 print("built")
 # 빌드가 지운 지식 색인과 외국어판 언어 고르기를 다시 덧붙인다(ahnboat_translations가 덧붙인 것)
 import subprocess as _sp
-for _cmd in (["kg/reapply.py", ROOT], ["tools/reapply_i18n.py"]):
+for _cmd in (["kg/reapply.py", ROOT], ["tools/reapply_i18n.py"], ["build/make_gsteps_review.py"]):
     if os.path.exists(os.path.join(ROOT, _cmd[0])):
         _r = _sp.run([sys.executable, os.path.join(ROOT, _cmd[0])] + _cmd[1:], capture_output=True, text=True); print(_r.stdout.strip()[-120:])

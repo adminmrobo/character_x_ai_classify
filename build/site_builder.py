@@ -234,6 +234,7 @@ GASPECT = [("구도", r"격자|\d컷|컷 |컷마다|모음|콜라주|시트|일�
            ("제스처", r"손을|손으로|팔을|두 팔|브이|만지|안은|안고|들고|받쳐|잡은|대 보는|가린|든 "),
            ("포즈", r"전신|서 있|선 |서서|앉|쪼그려|무릎|기대|입상")]
 GSTEP_LEAD = {
+    "c0": ("닮음 점수", "0편의 판정기는 그림의 짜임을 보지 않습니다. 얼굴을 찾은 뒤 머리 자리의 색 세 숫자(밝기·붉은빛·노란빛)만 재서 규칙에 맞춰 봅니다. 사람은 첫 장의 구도·표정 선만 보고도 무슨 그림인지 짐작하지만, 규칙 판정기는 넷째 장처럼 색이 거의 돌아와야 판정할 수 있습니다. 사람이 먼저 보는 것과 규칙이 보는 것이 다르다는 점을 견주어 보세요."),
     "c1": ("닮음 점수", "1편의 판별기는 이름표 없이 비슷한 그림끼리 묶습니다. 묶을 때 쓰는 단서는 그림 전체가 아니라 <b>짜임</b>(윤곽·구도·얼굴 자리)입니다. 첫 장은 그 짜임만 남긴 그림이고, 이것만으로도 같은 무리를 찾을 수 있는지 생각해 보세요."),
     "c2": ("닮음 점수", "판별기는 이름표 붙은 그림에서 경계를 배웁니다. 노이즈가 걷힐수록 경계를 가를 단서(표정·포즈·배경)가 하나씩 살아나는 것을 눈으로 따라가 보세요. 둘째·셋째 장처럼 단서가 덜 보이는 그림이 판별기가 가장 헷갈리는 그림입니다."),
     "c3": ("보상", "<b>한 줄이 강화학습 한 판입니다.</b> 지금 그림이 <b>상태</b>, 다음 그림으로 한 단계 넘어가는 일이 <b>행동</b>, 그림 아래 숫자가 <b>보상</b>입니다. "
@@ -244,12 +245,26 @@ GSTEP_LEAD = {
 }
 
 
+def _gjson(name):
+    import json
+    f = os.path.join(os.path.dirname(os.path.abspath(__file__)), name)
+    return json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
+
+
+GFACES = _gjson("gsteps_faces.json")        # build/make_gsteps_faces.py가 만든 얼굴 자리
+GOVERRIDE = _gjson("gsteps_override.json")  # 점검 페이지에서 고른 기준 {편: {키: 기준}} — 자동 판정보다 먼저
+
+
 def gaspect(x):
     import re
-    for n, rx in GASPECT:
-        if re.search(rx, x["alt"]):
-            return n
-    return "표정" if gcat(x) == "인물 초상" else "구도"
+    o = GOVERRIDE.get(IMG.get("ep") or "", {}).get(x["key"])
+    if o:
+        return o
+    a = next((n for n, rx in GASPECT if re.search(rx, x["alt"])), None) or ("표정" if gcat(x) == "인물 초상" else "구도")
+    fc = GFACES.get(IMG.get("ep") or "", {}).get(x["key"], [])
+    if a == "표정" and len(fc) == 1 and fc[0][3] < .1:   # 얼굴이 그림 높이의 10%보다 작은 한 사람 그림은 표정보다 몸 전체가 보이므로 포즈로
+        return "포즈"
+    return a
 
 
 def gal_lead():
@@ -257,20 +272,21 @@ def gal_lead():
     return (f'<div class="three gsteps-lead"><p><b>단계로 보기</b> — 그림마다 다섯 장을 나란히 놓았습니다. 왼쪽 첫 장은 원본을 거의 지우고 그 그림의 <b>기준 하나</b>'
             f'(구도 · 표정 · 제스처 · 동작 · 주변 배경 · 포즈)만 진하게 남긴 그림, 둘째 장은 그 위에 인물 자리를 노이즈로 채운 그림, 셋째·넷째 장은 노이즈를 차례로 걷어 낸 그림, 오른쪽 끝이 실제 그림입니다.</p>'
             f'<p>{lead}</p>'
-            f'<p class="small"><b>주의할 점</b> — 진한 선은 밝기 차이로 자동으로 뽑은 선이라 사람이 잡는 구도선과 다를 수 있습니다. 가운데 세 장은 완성 그림에 노이즈를 섞어 만든 설명용 그림이며, 생성 도구가 실제로 거친 중간 단계가 아닙니다. '
+            f'<p class="small"><b>주의할 점</b> — 진한 선은 밝기 차이로 자동으로 뽑은 선이고, 얼굴 자리는 얼굴 찾기 도구(애니풍 얼굴 찾기, 못 찾으면 실사 얼굴 찾기)로 미리 찾아 둔 것이라 사람이 잡는 구도선과 다를 수 있습니다. 가운데 세 장은 완성 그림에 노이즈를 섞어 만든 설명용 그림이며, 생성 도구가 실제로 거친 중간 단계가 아닙니다. '
             f'그림 아래 {E(lab)}는 완성 그림과 얼마나 닮았는지를 0~1로 잰 예시값입니다. 그림을 작은 조각으로 나눠 조각마다 밝기·대비·짜임이 얼마나 같은지 재고 평균 낸 <b>닮음 지수</b>(SSIM)를 썼고, 완성 그림이면 1입니다. 실제 강화학습에서는 정답 그림 없이 판별기나 사람의 선호가 점수를 줍니다.</p>'
             f'<p><button type="button" class="gsteps-toggle">완성 그림만 보기</button></p></div>')
 
 
 def gal_grouped(xs):
     """참고 갤러리를 분류별로 묶어 보인다 — 그림마다 기준 하나에서 완성까지 다섯 단계로 펼친다(assets/js/gal_steps.js)"""
+    import json
     lab = GSTEP_LEAD.get(IMG.get("ep") or "", ("닮음 점수", ""))[0]
     h = [gal_lead()]
     for n, _ in GCAT:
         g = [x for x in xs if gcat(x) == n]
         if g:
             h.append(f'<h3 class="gcat">{E(n)} <small>{len(g)}장</small></h3><div class="gal gsteps" data-score="{E(lab)}">'
-                     + "".join(img_slot(x["key"], x["alt"], x["use"]).replace('<figure class="pic"', f'<figure class="pic" data-aspect="{gaspect(x)}" data-seed="{E(x["key"])}"', 1) for x in g) + "</div>")
+                     + "".join(img_slot(x["key"], x["alt"], x["use"]).replace('<figure class="pic"', f'<figure class="pic" data-aspect="{gaspect(x)}" data-seed="{E(x["key"])}" data-faces="{E(json.dumps(GFACES.get(IMG.get("ep") or "", {}).get(x["key"], []), separators=(",", ":")))}"', 1) for x in g) + "</div>")
     h.append('<script src="../assets/js/gal_steps.js" defer></script>')
     return "".join(h)
 
@@ -489,7 +505,7 @@ def index_page(ep):
         used = set(ep.get("moved") or {})        # 빈자리에 옮겨 쓴 그림도 갤러리에는 그대로 남긴다
         gl = [x for x in (ep.get("items") or []) if x["use"] in ("참고 갤러리", "갤러리 다시 그리기") and x["key"] not in (ep.get("hold") or {}) and x["key"] not in used]
         if gl:
-            h.append('<h2 id="gallery">참고 갤러리 — 분류별로 모아 보기</h2><p class="small">부마다 흩어져 있던 참고 갤러리 그림을 분류별로 모았습니다. 같은 그림은 각 부 페이지에도 분류별로 실려 있습니다.'
+            h.append('<h2 id="gallery">참고 갤러리 — 분류별로 모아 보기</h2><p class="small">' + ("이 편의 참고 갤러리 그림을 분류별로 모았습니다. 같은 그림은 각 부의 '그림으로 보는 예'에서 판정기로 직접 재 봅니다." if ep["slug"] == "c0" else "부마다 흩어져 있던 참고 갤러리 그림을 분류별로 모았습니다. 같은 그림은 각 부 페이지에도 분류별로 실려 있습니다.")
                      + (f' {ep["gallery_note"]}' if ep.get("gallery_note") else "") + '</p>' + gal_grouped(gl))
     fixed = [x for x in (ep.get("items") or []) if x["use"] == "개념 일러스트" and x["part"] == 0]
     if fixed:
